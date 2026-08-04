@@ -19,10 +19,10 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+source-git-commit: a078d71b94db7f81b4aa702c11be587f95fefc51
 workflow-type: tm+mt
-source-wordcount: 2345
-ht-degree: 84%
+source-wordcount: 2557
+ht-degree: 78%
 
 ---
 
@@ -40,7 +40,34 @@ Antes de establecer la configuración de CloudFront, asegúrese de que dispone d
 * Una clave de API de Edge Optimize recuperada de la interfaz de usuario de Adobe Brand Visibility. Para ver los pasos, consulte [Recuperar las claves de API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Opcional) Para probar el enrutamiento de ensayo, consulte [Clave de API de ensayo](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
-## Paso 1: Crear el origen de optimización de Edge
+## Opciones de configuración
+
+Existen dos formas de configurar Cloud Front para optimizar en Edge:
+
+* [**Opción 1: configuración guiada en Adobe Brand Visibility (recomendada)**](#option-1-guided-setup-in-adobe-brand-visibility): use Adobe Brand Visibility para implementar la configuración de enrutamiento.
+* [**Opción 2: configuración manual**](#option-2-manual-setup): configure el enrutamiento en la consola de AWS.
+
+## Opción 1: configuración guiada en Adobe Brand Visibility
+
+1. Abra **Configuración de CDN** para la dirección URL que desee configurar.
+2. En **Implementar optimizaciones en agentes de IA**, seleccione **Habilitar** si es necesario.
+3. Seleccione **Implementar enrutamiento en CloudFront (Beta)**.
+4. Introduzca el ID de cuenta de AWS de 12 dígitos que contiene la distribución de Cloud Front.
+5. Utilice el vínculo generado por Adobe Brand Visibility para crear la función del conector. Si no es administrador de AWS, copie y comparta el vínculo con alguien que pueda crear la función.
+6. Seleccione el comportamiento de distribución, origen existente y caché de CloudFront que desea configurar.
+7. Revise los cambios propuestos y, a continuación, siga los pasos guiados para implementar y verificar la configuración.
+
+![Implementar enrutamiento en CloudFront desde Adobe Brand Visibility](/help/assets/optimize-at-edge/cloudfront-llmo-ui-deploy-via-automation.png)
+
+>[!NOTE]
+>
+>La configuración guiada está disponible como función de acceso anticipado para cuentas de elegibles. Para obtener ayuda para la incorporación, comuníquese con el equipo de cuenta de Adobe o envíe un correo electrónico a [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+
+## Opción 2: configuración manual
+
+Siga estos pasos para configurar CloudFront manualmente.
+
+### Paso 1: Crear el origen de optimización de Edge
 
 **Navegación:** Consola de AWS > CloudFront > Distribuciones > [Su distribución] > Pestaña Orígenes
 
@@ -66,7 +93,7 @@ Antes de establecer la configuración de CloudFront, asegúrese de que dispone d
 
 ![Creación de origen de Cloudfront](/help/assets/optimize-at-edge/cloudfront-origin-creation.png)
 
-## Paso 2: Crear una función de solicitud de visor
+### Paso 2: Crear una función de solicitud de visor
 
 **Navegación:** Consola de AWS > CloudFront > Funciones
 
@@ -88,7 +115,7 @@ Antes de establecer la configuración de CloudFront, asegúrese de que dispone d
 ![Creación de funciones de Cloudfront](/help/assets/optimize-at-edge/cloudfront-function-creation.png)
 
 
-## Paso 3: Configurar la política de caché
+### Paso 3: Configurar la política de caché
 
 **Navegación:** Consola de AWS > CloudFront > Distribuciones > [Su distribución] > Comportamientos
 
@@ -98,7 +125,7 @@ Verifique la directiva de la caché actualmente asociada a su comportamiento. Ha
 * **Escenario B (directiva personalizada):** Verá **Directiva de caché** seleccionada con un nombre de directiva que usted o su equipo crearon (no una directiva proporcionada por AWS).
 * **Escenario C (directiva administrada):** Verá **Directiva de caché** seleccionada con un nombre proporcionado por AWS como `CachingOptimized`, `CachingDisabled` o `CachingOptimizedForUncompressedObjects`; no se pueden editar.
 
-### Escenario A: configuración de caché heredada
+#### Escenario A: configuración de caché heredada
 
 Si su comportamiento utiliza la configuración de caché heredada:
 
@@ -119,7 +146,7 @@ Si su comportamiento utiliza la configuración de caché heredada:
 
 4. Haga clic en **Guardar cambios**.
 
-### Escenario B: no heredado con una directiva de caché personalizada
+#### Escenario B: no heredado con una directiva de caché personalizada
 
 Si su comportamiento ya utiliza una directiva de caché personalizada (una que usted creó, no una directiva administrada por AWS):
 
@@ -129,7 +156,7 @@ Si su comportamiento ya utiliza una directiva de caché personalizada (una que u
 
 2. Haga clic en **Editar**.
 
-3. Se recomienda establecer **TTL mínimo** en `0`. Sin embargo, si el TTL mínimo actual ya es muy corto, es posible que no necesite cambiarlo.
+3. Se recomienda establecer **TTL mínimo** en `0`. Sin embargo, si su TTL mínimo actual ya es muy corto, es posible que no necesite cambiarlo.
    ![Configuración de TTL de la directiva de caché](/help/assets/optimize-at-edge/cloudfront-cache-policy-ttl.png)
 
 4. En **Configuración de clave de caché** > **Encabezados**, junto con sus inclusiones existentes, añada `x-edgeoptimize-config` y `x-edgeoptimize-url`.
@@ -137,7 +164,7 @@ Si su comportamiento ya utiliza una directiva de caché personalizada (una que u
 
 5. Haga clic en **Guardar cambios**.
 
-### Escenario C: no heredado con una directiva de caché administrada (AWS)
+#### Escenario C: no heredado con una directiva de caché administrada (AWS)
 
 Si su comportamiento utiliza una directiva de caché administrada por AWS (por ejemplo, `CachingOptimized`), no podrá editarla. Debe crear una nueva directiva de caché personalizada que replique la configuración de la directiva administrada existente y añada los encabezados de Edge Optimize encima.
 
@@ -185,12 +212,12 @@ Si su comportamiento utiliza una directiva de caché administrada por AWS (por e
    3. Elija `edgeoptimize-cache` en la lista desplegable.
    4. Haga clic en **Guardar cambios**.
 
-## Paso 4: Crear la función Lambda@Edge (solicitud de origen y respuesta)
+### Paso 4: Crear la función Lambda@Edge (solicitud de origen y respuesta)
 
 >[!IMPORTANT]
 >Las funciones de Lambda@Edge **deben crearse en la región `us-east-1` (Virginia del norte)**. Se trata de un requisito de AWS. Aunque la función se crea en `us-east-1`, AWS la replica automáticamente en todas las ubicaciones perimetrales de CloudFront en todo el mundo, de modo que se ejecute en la ubicación perimetral más cercana al visor. Asegúrese de que se encuentra en la región `us-east-1` de la consola de AWS antes de continuar.
 
-### Creación de la función Lambda
+#### Creación de la función Lambda
 
 **Navegación:** Consola de AWS > Lambda
 
@@ -210,7 +237,7 @@ Si su comportamiento utiliza una directiva de caché administrada por AWS (por e
 
 7. Anote el **nombre de función de ejecución** que aparece en **Configuración** > **Permisos** (por ejemplo, `edgeoptimize-origin-role-xxxxx`). Esto es necesario en los pasos siguientes.
 
-### Actualizar la directiva de confianza del rol de ejecución
+#### Actualizar la directiva de confianza del rol de ejecución
 
 La función creada automáticamente solo confía en `lambda.amazonaws.com`. Para Lambda@Edge, también debe añadir `edgelambda.amazonaws.com`.
 
@@ -225,7 +252,7 @@ La función creada automáticamente solo confía en `lambda.amazonaws.com`. Para
 >[!WARNING]
 >El principal del servicio `edgelambda.amazonaws.com` es **obligatorio** para Lambda@Edge. Sin él, CloudFront no puede invocar la función en ubicaciones perimetrales.
 
-### Corregir la directiva de permisos Registros de CloudWatch
+#### Corregir la directiva de permisos Registros de CloudWatch
 
 La función creada automáticamente viene con una directiva `AWSLambdaBasicExecutionRole` configurada para Lambda normal, que tiene la región y el nombre de grupo de registro incorrectos para Lambda@Edge. Tiene que actualizarla.
 
@@ -242,7 +269,7 @@ La función creada automáticamente viene con una directiva `AWSLambdaBasicExecu
 >[!WARNING]
 >La región de ARN debe ser `*`: Lambda@Edge se ejecuta en la ubicación perimetral más cercana al visor, por lo que los registros se escriben en CloudWatch en la región de la ubicación perimetral (por ejemplo, `ap-south-1`, `eu-west-1`), no necesariamente en `us-east-1`. El grupo de registros usa un nombre con prefijo de región: `/aws/lambda/us-east-1.FUNCTION_NAME`, donde `us-east-1` es siempre la región de inicio de la función.
 
-### Corregir el vínculo de registros de CloudWatch
+#### Corregir el vínculo de registros de CloudWatch
 
 De manera predeterminada, el acceso directo **Ver registros de CloudWatch** en la consola Lambda vincula a `/aws/lambda/FUNCTION_NAME` en `us-east-1`, el grupo de registro incorrecto para Lambda@Edge. Configure un grupo de registro personalizado para que el vínculo apunte a la ruta correcta.
 
@@ -263,7 +290,7 @@ De manera predeterminada, el acceso directo **Ver registros de CloudWatch** en l
 >[!NOTE]
 >Incluso después de esta corrección, el vínculo **Ver registros de CloudWatch** abre el nombre de grupo de registro correcto, pero es posible que no muestre datos si se encuentra en la región incorrecta. Los registros de Lambda@Edge se escriben en la región de Edge que proporcionó la solicitud (por ejemplo, `eu-west-1`, `ap-south-1`), no en `us-east-1`. Aún debe cambiar a la región correcta en Cloud Watch para ver los registros.
 
-### Publicar una versión
+#### Publicar una versión
 
 1. En la página de funciones, haga clic en **Acciones** (parte superior derecha) > **Publicar nueva versión**.
 
@@ -275,7 +302,7 @@ De manera predeterminada, el acceso directo **Ver registros de CloudWatch** en l
 4. Copie o anote el **ARN de función**; lo necesitará en el siguiente paso.
    ![ARN de Lambda](/help/assets/optimize-at-edge/cloudfront-lambda-arn.png)
 
-## Paso 5: Asociar las funciones y la política de caché con el comportamiento
+### Paso 5: Asociar las funciones y la política de caché con el comportamiento
 
 **Navegación:** Consola de AWS > CloudFront > Distribuciones > [Su distribución] > Comportamientos
 
@@ -294,11 +321,11 @@ De manera predeterminada, el acceso directo **Ver registros de CloudWatch** en l
 
 4. Haga clic en **Guardar cambios**.
 
-## Permitir la optimización en Edge mediante reglas de cortafuegos (opcional)
+### Permitir la optimización en Edge mediante reglas de cortafuegos (opcional)
 
 {{waf-allowlist-setup}}
 
-## Paso 6: Prueba de la configuración
+### Paso 6: Prueba de la configuración
 
 **1. Probar el tráfico de bots (debe optimizarse)**
 

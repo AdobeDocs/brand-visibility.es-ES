@@ -24,10 +24,10 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: c23d1a55ec58a9285d12d39d362610c2a13e72d3
+source-git-commit: 1809723e7bec7fb18942d134255f2e74ffa1721f
 workflow-type: tm+mt
-source-wordcount: 2954
-ht-degree: 56%
+source-wordcount: 3195
+ht-degree: 58%
 
 ---
 
@@ -133,7 +133,7 @@ En las secciones siguientes, puede ver detalles adicionales de cada oportunidad 
 
 ### Recuperar visibilidad del contenido
 
-Esta oportunidad marca páginas donde el contenido clave está oculto para los agentes de IA debido al procesamiento en el lado del cliente. Para cada página identificada, muestra exactamente qué contenido falta en la vista del agente de IA, resalta los huecos de visibilidad y le permite aplicar cambios directamente para recuperar el contenido oculto. Al implementar esta oportunidad con Optimizar en Edge, se proporciona una versión de la página procesada previamente y optimizada para IA a los agentes de usuario de LM para que puedan acceder al contexto completo sin ejecutar JavaScript.
+Esta oportunidad indica las páginas donde el contenido clave está oculto para los agentes de IA debido al procesamiento en el lado del cliente. Para cada página identificada, muestra exactamente qué contenido falta en la vista del agente de IA, resalta los huecos de visibilidad y le permite aplicar cambios directamente para recuperar el contenido oculto. Al implementar esta oportunidad con Optimizar en Edge, se proporciona una versión de la página procesada previamente y optimizada con IA para los agentes de usuario de LLM para que puedan acceder al contexto completo sin ejecutar JavaScript.
 Esto garantiza que la página sea primero totalmente visible para los agentes de IA. Además de ese HTML preprocesado, se aplican mejoras adicionales.
 
 >[!IMPORTANT]
@@ -223,9 +223,9 @@ P: ¿Pueden los clientes de la versión de prueba probar Optimizar en Edge?
 
 Sí, los clientes de la versión de prueba pueden acceder a una oportunidad de optimización e implementarla para un máximo de 10 páginas. De forma predeterminada, la oportunidad es Recuperar la visibilidad del contenido, lo que permite a los agentes de IA acceder a la versión completa del contenido de la página.
 
-P. ¿A qué tipos de LLM se dirige con Optimizar en Edge?
+P. ¿A qué plataformas de IA se dirige con Optimizar en Edge?
 
-Usted es quien define la lista de agentes de usuario a los que dirigirse durante el proceso de incorporación.
+Optimizar en Edge ofrece oportunidades compatibles con ChatGPT, Perplejidad y Claude, cubriendo la mayor y más impactante cuota de tráfico LLM. A medida que evolucione el ecosistema de IA, seguiremos evaluando la compatibilidad con plataformas adicionales en las que proporcionen un valor de cliente significativo.
 
 <!--
 Q. What does "Edge" in Optimize at Edge mean?
@@ -243,7 +243,7 @@ Si hace clic en **Implementar optimizaciones** antes de completar la configuraci
 
 P: ¿Qué sucede cuando el contenido se actualiza en la fuente?
 
-Servimos la versión optimizada de su página desde la caché siempre y cuando la página de origen subyacente no haya cambiado. Sin embargo, cuando el origen cambia para **Recuperar Visibilidad del contenido**, nuestro sistema se actualiza automáticamente para que los agentes de IA siempre reciban el contenido más actualizado. Esto se debe a que utilizamos la configuración de tiempo de duración de caché (TTL) bajo (por orden de minutos) para que cualquier actualización de contenido en su sitio déclencheur una nueva optimización dentro de esa ventana. Para oportunidades de contenido como **Agregar resúmenes compatibles con LLM**, Adobe Brand Visibility supervisa la página de origen para ver si hay cambios. Si se detecta un cambio, pausamos la optimización y la marcamos para que sea analizada por humanos a fin de evitar que el contenido se desplace entre la página visible del agente y la página visible por humanos.
+Servimos la versión optimizada de su página desde la caché siempre y cuando la página fuente subyacente no haya cambiado. Sin embargo, cuando la fuente cambia en **Recuperar la visibilidad del contenido**, nuestro sistema se actualiza automáticamente para que los agentes de IA siempre reciban el contenido más actualizado. Esto se debe a que utilizamos una configuración de tiempo de vida (TTL) de la caché baja (del orden de minutos) de modo que cualquier actualización de contenido en su sitio activa una nueva optimización dentro de ese intervalo. Para oportunidades de contenido como **Agregar resúmenes compatibles con LLM**, Adobe Brand Visibility supervisa la página de origen en busca de cambios. Si se detecta un cambio, detenemos la optimización y lo marcamos para que sea analizado por personas a fin de evitar discrepancias entre la página visible para el agente y la página visible para las personas.
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
 
 P. ¿Optimize at Edge solo es para sitios que utilizan Adobe Edge Delivery Service (EDS)?

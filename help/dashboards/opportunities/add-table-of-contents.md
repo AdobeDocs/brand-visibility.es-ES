@@ -16,19 +16,15 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+source-git-commit: 9b80e909c713f8103988743ed3e0bb2181e44d6b
 workflow-type: tm+mt
-source-wordcount: 659
+source-wordcount: 626
 ht-degree: 9%
 
 ---
 
 
 # Agregar tabla de contenido
-
->[!NOTE]
->
-> **Acceso anticipado** — Esta capacidad está disponible en Acceso anticipado. La disponibilidad, la idoneidad y las partes del flujo de trabajo pueden cambiar a medida que la capacidad madura. Póngase en contacto con el equipo de su cuenta de Adobe si tiene alguna pregunta sobre el acceso.
 
 La oportunidad Agregar tabla de contenido identifica páginas de alto tráfico que carecen de una **tabla de contenido** y una guía estructural claras, lo que dificulta que los agentes de IA analicen la página y asignen las consultas de usuario a las secciones correctas. Presenta una tabla de contenido estructurada con **encabezados vinculados por anclajes** que reflejan las secciones principales de la página. Esta estructura ayuda a los agentes a extraer, asignar y citar pasajes relevantes de forma más fiable.
 

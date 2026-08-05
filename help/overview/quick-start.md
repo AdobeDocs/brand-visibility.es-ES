@@ -18,10 +18,10 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: ecc41f157b55964e9983288085c17098b17507e4
+source-git-commit: 21ddb260da7eaf4374a3a8b39e0cf591e573e5dd
 workflow-type: tm+mt
 source-wordcount: 1234
-ht-degree: 52%
+ht-degree: 49%
 
 ---
 
@@ -87,7 +87,7 @@ Cuando la versión de prueba esté activa, prosiga con la incorporación del nom
 >[!NOTE]
 >
 > * **Prueba gratuita:** Los clientes de AEM Cloud y Adobe Analytics/Customer Journey Analytics pueden usar la versión de prueba gratuita de Adobe Brand Visibility.
-> * **Los clientes que activen la versión de prueba a partir del 1 de abril de 2026** pueden utilizar hasta 100 indicaciones, un dominio y pueden implementar optimizaciones en un máximo de 10 direcciones URL para un único tipo de oportunidad.
+> * **Los clientes que activen la versión de prueba el 1 de abril de 2026 o posteriormente** pueden usar hasta 100 indicadores, un dominio y pueden implementar optimizaciones en hasta 50 direcciones URL para un solo tipo de oportunidad.
 > * **Los clientes que activaron la versión de prueba antes del 1 de abril de 2026** continuarán teniendo acceso a hasta 200 indicaciones de acuerdo con los términos existentes.
 >
 >El uso más allá de los límites incluidos requiere un acuerdo de licencia independiente. El acceso se proporciona “tal cual” y “según disponibilidad”, y Adobe puede modificarlo, limitarlo o eliminarlo en cualquier momento. Póngase en contacto con el representante de su cuenta para obtener más información.

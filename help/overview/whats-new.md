@@ -25,7 +25,7 @@ ht-degree: 0%
 
 Descubra cómo LLM Optimizer ha evolucionado hasta convertirse en Adobe Brand Visibility, que ahora combina las capacidades de optimización de Adobe con el conocimiento de mercado de Semrush en un solo flujo de trabajo. Los clientes ahora pueden pasar sin problemas de comprender dónde tienen las brechas de visibilidad de la IA a priorizar oportunidades e implementar optimizaciones que mejoren la visibilidad de la marca.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496515/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3496518/?captions=spa&learn=on){transcript=true}
 
 ## Preguntas frecuentes
 

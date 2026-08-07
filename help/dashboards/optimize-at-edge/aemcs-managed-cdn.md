@@ -21,10 +21,10 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: c23d1a55ec58a9285d12d39d362610c2a13e72d3
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 822
-ht-degree: 80%
+source-wordcount: 843
+ht-degree: 84%
 
 ---
 
@@ -39,7 +39,7 @@ Para acceder a esta función, haga lo siguiente:
 
 - Los clientes de pago deben tener acceso al perfil de producto de IMS **Usuarios de Adobe LLM Optimizer**. Póngase en contacto con el administrador de su organización para solicitar acceso.
   ![Añadir usuario a un perfil del producto](/help/assets/optimize-at-edge/cs-fastly-user-product-profiles.png)
-- Los clientes de prueba deben formar parte del grupo de IMS **Administración de LMO**. Si el grupo no existe, el administrador de su organización puede crearlo y agregarle.
+- Los clientes de la versión de prueba deben formar parte del grupo de IMS **Administradores de LLMO**. Si el grupo no existe, el administrador de su organización puede crearlo y añadirle
   ![Crear grupo de IMS de administradores de LLMO](/help/assets/optimize-at-edge/cs-fastly-create-ims-group.png)
 
 >[!NOTE]

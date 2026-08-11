@@ -17,10 +17,10 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 080ca6ca28d213a151ce524f7fb4056ea0e57c9e
 workflow-type: tm+mt
-source-wordcount: 958
-ht-degree: 64%
+source-wordcount: 1175
+ht-degree: 43%
 
 ---
 
@@ -47,6 +47,15 @@ Esta integración tiende un puente entre la medición de la visibilidad de la IA
 
 El flujo de conexión empieza desde el panel de control [Tráfico de referencia](/help/dashboards/referral-traffic.md) de la siguiente manera:
 
+### Antes de comenzar {#before-you-start}
+
+* La integración de Adobe Analytics requiere la oferta de Adobe Brand Visibility de pago.
+* Inicie sesión con una cuenta de Adobe que tenga acceso a Adobe Analytics en la misma organización de IMS que el sitio que está configurando.
+* El acceso al producto de Adobe Analytics debe incluir el grupo de informes que desea conectar.
+* Debe tener permiso para administrar la configuración en Adobe Brand Visibility.
+
+No es necesario crear un proyecto de Adobe Developer Console ni proporcionar una cuenta técnica, un ID de cliente o un Secreto de cliente. Adobe Brand Visibility utiliza el inicio de sesión de Adobe existente para descubrir las empresas y los grupos de informes de Adobe Analytics a los que ya tiene acceso.
+
 1. Abra el panel de control [Tráfico de referencia](/help/dashboards/referral-traffic.md). La vista predeterminada es **Datos del tráfico**.
 
 1. Seleccione la pestaña **Impacto en la empresa**. Si no hay ningún proveedor de análisis conectado, aparecerá un banner: **Conectar para ver el impacto en la empresa**, con **Conectar con Analytics**.
@@ -57,22 +66,33 @@ El flujo de conexión empieza desde el panel de control [Tráfico de referencia]
 
    ![Selector de proveedor de Analytics en la administración de marcas con Adobe Analytics, Google Analytics 4 y Customer Journey Analytics](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
-1. En **Credenciales**, introduzca el **ID de cliente** y el **Secreto de cliente**, y a continuación seleccione **Verificar y continuar**. Tenga en cuenta lo siguiente:
+1. Seleccione **Conectar con Adobe Analytics**. Si se le solicita, inicie sesión con la cuenta de Adobe que tiene acceso a la organización IMS del sitio y a los grupos de informes de Adobe Analytics.
 
-   * **Verificar y continuar** solo está disponible cuando ambos campos se han completado.
-   * Tras una verificación satisfactoria, se cargarán los grupos de informes.
-   * Utilice el **ID de cliente** y el **Secreto de cliente** de una [cuenta técnica](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/) que tenga acceso al grupo de informes que necesita.
+   ![Paso de conexión de Adobe Analytics con el botón Conectar con Adobe Analytics](/help/dashboards/assets/brands-management-analytics-connect.png)
 
-1. En **Configuración**, elija un **Grupo de informes**.
+1. Si hay más de una compañía de Adobe Analytics disponible a través de su cuenta, seleccione la compañía propietaria del grupo de informes que necesita y, a continuación, seleccione **Continuar**. Si solo hay una empresa elegible disponible, Adobe Brand Visibility omite este paso.
 
-   Cuando se selecciona un grupo de informes, Adobe Brand Visibility carga las opciones de **URL de la página Dimension** disponibles para ese grupo de informes.
+   ![Selector de empresa de Adobe Analytics que muestra las empresas disponibles](/help/dashboards/assets/brands-management-analytics-choose-company.png)
 
-1. Elija una **dimensión de URL de página** (lista de dimensiones específicas del grupo) y, a continuación, seleccione **Guardar y habilitar**.
+1. Revise el **grupo de informes** y la **URL de la página Dimension** sugeridos y, a continuación, seleccione **Guardar y habilitar**. Tenga en cuenta lo siguiente:
 
-   * **Dimensión de URL de página** permanece deshabilitada hasta que se seleccione un grupo de informes y se carguen las dimensiones.
-   * **Guardar y habilitar** solo está disponible después de seleccionar una dimensión de URL de página.
+   * Adobe Brand Visibility preselecciona los valores recomendados cuando es posible; puede cambiar cualquiera de las opciones.
+   * La dimensión estándar **Página** está disponible como predeterminada.
+   * Si elige un grupo de informes diferente, Adobe Brand Visibility carga las opciones de dimensión de página disponibles para ese grupo.
 
-1. Después de guardarla, la configuración debería mostrar el estado **Conectado**. Puede volver al panel de control de tráfico de referencia con **Ir al panel de control de tráfico de referencia**. En **Tráfico de referencia** en la pestaña **Impacto en la empresa**, el estado debería aparecer como **Conectado a Adobe Analytics**.
+   ![Pantalla de revisión de la dimensión Grupo de informes y URL de la página con Guardar y habilitar](/help/dashboards/assets/brands-management-analytics-review-settings.png)
+
+1. Después de guardar, la configuración muestra el estado **Conectado**. Puede volver al panel de control de tráfico de referencia con **Ir al panel de control de tráfico de referencia**. En **Tráfico de referencia** en la pestaña **Impacto en la empresa**, el estado debería aparecer como **Conectado a Adobe Analytics**.
+
+   ![Configuración de Adobe Analytics que muestra el estado Conectado, el grupo de informes y la dimensión URL de la página](/help/dashboards/assets/brands-management-analytics-connected.png)
+
+### Si falta su empresa o grupo de informes {#troubleshooting}
+
+El flujo de conexión refleja el acceso de Adobe Analytics existente del usuario que ha iniciado sesión; no concede acceso adicional.
+
+* Confirme que ha iniciado sesión con la cuenta de Adobe y la organización IMS correctas.
+* Solicite a un administrador de productos o de sistemas de Adobe Analytics que verifique su asignación de productos, sus permisos de perfil de productos y el acceso a los grupos de informes.
+* Después de cambiar el acceso, cierra la sesión y vuelve a iniciarla si es necesario. Después, selecciona **Conectar con Adobe Analytics** de nuevo.
 
 ### Después de conectarse {#after-connect}
 

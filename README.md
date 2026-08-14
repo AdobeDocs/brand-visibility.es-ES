@@ -1,5 +1,5 @@
 ---
-source-git-commit: 66f8e4ab4959905042692ca9a89a2e223e52f6b8
+source-git-commit: 8f1c777d176e7d30de2dbcb81773c45842e29bed
 workflow-type: tm+mt
 source-wordcount: '521'
 ht-degree: 0%
@@ -62,4 +62,3 @@ En el repositorio público, las etiquetas automatizadas se asignan para extraer 
 
 * **Cambio enviado al autor**: se ha notificado al autor la solicitud de extracción pendiente.
 * **listo para combinar**: listo para que el equipo de revisión de solicitudes de extracción lo revise.
-

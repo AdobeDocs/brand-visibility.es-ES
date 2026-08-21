@@ -1,9 +1,9 @@
 ---
 title: Información general de visibilidad de la marca
 description: Descubra cómo Brand Visibility mide la visibilidad de la IA de su organización en relación con la estrategia de prontitud que ha configurado.
-source-git-commit: 5fb5d2d783b8cab0ba25846f10f35d42c8c312e7
+source-git-commit: 996d3f49558b5955667946722be051805039634f
 workflow-type: tm+mt
-source-wordcount: '801'
+source-wordcount: '771'
 ht-degree: 1%
 
 ---
@@ -75,10 +75,8 @@ La siguiente tabla resume cómo han cambiado las métricas de Presencia de marca
 | Versión de prueba | Mejorado | Notas |
 |---|---|---|
 | **Puntuación de visibilidad** | **Visibilidad de la marca** | Cambiando nombre. La visibilidad de la marca mide el porcentaje de mensajes donde se menciona su marca. |
-| **Menciones de la marca** | **Respuestas con menciones** | Cambiando nombre. Se calcula utilizando la misma metodología que la experiencia de prueba: cada respuesta se cuenta una vez si se menciona su marca. |
-| **Citas** | **Respuestas con citas** | Cambiando nombre. Se calcula utilizando la misma metodología que la experiencia de prueba: cada respuesta se cuenta una vez si se cita su sitio web. |
-| - | **Menciones** | **Nuevo.** Cuenta cada incidencia de su marca dentro de las respuestas generadas por IA. |
-| - | **Citas** | **Nuevo.** Cuenta cada incidencia de citación dentro de las respuestas generadas por IA. |
+| **Menciones de la marca** | **Menciones** | Cambiando nombre. Se calcula utilizando la misma metodología que la experiencia de prueba: cada respuesta se cuenta una vez si se menciona su marca. |
+| **Citas** | **Citas** | Cambiando nombre. Se calcula utilizando la misma metodología que la experiencia de prueba: cada respuesta se cuenta una vez si se cita su sitio web. |
 | - | **Visibilidad de Source** | **Nuevo.** Mide la frecuencia con la que el sitio web se utiliza como fuente en respuestas generadas por IA. |
 | **Popularidad** | **Volumen del tema** | Se ha reemplazado por el volumen de búsqueda real de un tema en lugar de una clasificación alta, Medium o baja. |
 | **Cuota de voz** | **Cuota de voz** | Se ha actualizado la metodología que incorpora la demanda de búsqueda y la posición de clasificación para proporcionar una medida más representativa de la visibilidad de su marca. |
@@ -95,4 +93,4 @@ La organización de mensajes también se ha actualizado en la experiencia mejora
 
 >[!NOTE]
 >
->Algunas métricas de la experiencia mejorada utilizan metodologías actualizadas y fuentes de datos adicionales. Como resultado, los valores pueden diferir de los mostrados durante la experiencia del ensayo. Cuando compare el rendimiento histórico, use **Respuestas con Menciones** y **Respuestas con Citas** para obtener la comparación más cercana a las métricas de prueba, y céntrese en las tendencias generales en lugar de hacer comparaciones directas de métricas uno a uno.
+>Algunas métricas de la experiencia mejorada utilizan metodologías actualizadas y fuentes de datos adicionales. Como resultado, los valores pueden diferir de los mostrados durante la experiencia del ensayo. Cuando compare el rendimiento histórico, use **Menciones** y **Citas** para obtener la comparación más cercana a las métricas de prueba, y céntrese en las tendencias generales en lugar de hacer comparaciones directas de métricas uno a uno.

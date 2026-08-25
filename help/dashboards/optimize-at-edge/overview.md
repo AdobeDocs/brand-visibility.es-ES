@@ -4,27 +4,12 @@ description: Obtenga información sobre cómo entregar optimizaciones en Adobe B
 feature: Opportunities
 autotag-review: '2026-07-15T18:10:00.249Z'
 TQID: 'https://experienceleague.adobe.com/nRq5punuSnNb4XXIJzkO1NGF66tsyN1rdt-O9dd8tmU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-  - id: a6256a78-8814-462c-9627-86699b39cee1
-  - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
-  - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: e9001ce2-5245-4a8e-8601-dd958009072f
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 90799fe9dc000b598a3949822cb4fe7581950bfc
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021id: a6256a78-8814-462c-9627-86699b39cee1id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64fid: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: e9001ce2-5245-4a8e-8601-dd958009072fid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
 workflow-type: tm+mt
 source-wordcount: 3288
 ht-degree: 86%
@@ -70,7 +55,7 @@ Inicie el proceso de incorporación en su cuenta de Adobe Brand Visibility:
 1. Para los clientes de Fastly administrados por AEM Cloud Service, la configuración de enrutamiento es de autoservicio y se puede completar directamente en la interfaz de usuario de Adobe Brand Visibility. Para los clientes que utilizan otros proveedores de CDN, su equipo de TI/CDN debe completar la configuración y los requisitos previos necesarios. También puede consultar las guías de CDN de ejemplo que se proporcionan a continuación para obtener más instrucciones.
 
 >[!NOTE]
->Consulte las guías paso a paso que figuran a continuación en las que se describe todo el flujo de incorporación. En el caso de los problemas no resueltos en las guías, puede ponerse en contacto con `llmo-at-edge@adobe.com`.
+>Consulte las guías paso a paso que figuran a continuación en las que se describe todo el flujo de incorporación. En el caso de los problemas no resueltos en las guías, puede ponerse en contacto con `abv-at-edge@adobe.com`.
 
 Requisitos para su equipo de TI/CDN:
 
@@ -103,7 +88,7 @@ Para guiarle en el proceso de configuración, seleccione a continuación su prov
 
 >[!NOTE]
 >
->Si su proveedor de CDN no aparece en la lista anterior o si no encuentra su dominio o correo electrónico en la interfaz de usuario de Adobe Brand Visibility, póngase en contacto con `llmo-at-edge@adobe.com` para obtener ayuda sobre la incorporación. Una vez completadas las configuraciones, puede implementar sugerencias para Optimizar en las oportunidades de Edge en Adobe Brand Visibility.
+>Si su proveedor de CDN no aparece en la lista anterior o si no encuentra su dominio o correo electrónico en la interfaz de usuario de Adobe Brand Visibility, póngase en contacto con `abv-at-edge@adobe.com` para obtener ayuda sobre la incorporación. Una vez completadas las configuraciones, puede implementar sugerencias para Optimizar en las oportunidades de Edge en Adobe Brand Visibility.
 
 Cada guía anterior de configuración de la CDN incluye pasos de verificación detallados al final para confirmar que el tráfico agéntico se enruta correctamente y que el tráfico humano no se ve afectado.
 
@@ -181,7 +166,7 @@ Consulte [Añadir resúmenes de transcripciones multimedia](/help/dashboards/opp
 
 Para cada oportunidad, puede obtener una vista previa, editar, implementar, ver en directo y restablecer las optimizaciones en el perímetro.
 
->[!VIDEO](https://video.tv.adobe.com/v/3477987/?captions=spa&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3477983/?learn=on&enablevpops)
 
 ### Vista previa
 
@@ -239,7 +224,7 @@ The CDN is where the optimized version of the page is assembled and delivered to
 
 P. ¿Qué sucede si todavía no me he incorporado a Optimizar en Edge?
 
-Si hace clic en **Implementar optimizaciones** antes de completar la configuración necesaria, no se aplicará nada al sitio. En su lugar, un cuadro de diálogo emergente le solicitará que se ponga en contacto con nuestro equipo en `llmo-at-edge@adobe.com` para obtener ayuda sobre la incorporación. Hasta que se complete la incorporación, aún puede explorar las oportunidades y sugerencias detectadas, pero el flujo de trabajo de implementación con un solo clic permanecerá inactivo.
+Si hace clic en **Implementar optimizaciones** antes de completar la configuración necesaria, no se aplicará nada al sitio. En su lugar, un cuadro de diálogo emergente le solicitará que se ponga en contacto con nuestro equipo en `abv-at-edge@adobe.com` para obtener ayuda sobre la incorporación. Hasta que se complete la incorporación, aún puede explorar las oportunidades y sugerencias detectadas, pero el flujo de trabajo de implementación con un solo clic permanecerá inactivo.
 
 P: ¿Qué sucede cuando el contenido se actualiza en la fuente?
 

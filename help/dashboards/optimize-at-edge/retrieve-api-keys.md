@@ -17,10 +17,10 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
-source-wordcount: 337
-ht-degree: 84%
+source-wordcount: 334
+ht-degree: 85%
 
 ---
 
@@ -50,7 +50,7 @@ Antes de configurar la CDN, recupere las claves API de Edge Optimize de la inter
    >[!NOTE]
    >El cuadro de diálogo puede mostrar que la configuración no se ha completado. Esto es lo previsto hasta que se verifique el enrutamiento: puede seguir copiando la clave de API para que su equipo de TI o CDN pueda finalizar la configuración.
 
-Además, si necesita ayuda con los pasos anteriores, póngase en contacto con el equipo de cuentas de Adobe o con `llmo-at-edge@adobe.com`.
+Además, si necesita ayuda con los pasos anteriores, póngase en contacto con el equipo de cuentas de Adobe o con `abv-at-edge@adobe.com`.
 
 ## Clave de API de ensayo (opcional)
 
@@ -72,7 +72,7 @@ Para validar el enrutamiento en un entorno inferior antes de habilitar el enruta
 
 Implemente las mismas reglas de enrutamiento en el entorno de ensayo mediante la clave de API de ensayo.
 
-Si necesita ayuda, póngase en contacto con `llmo-at-edge@adobe.com`.
+Si necesita ayuda, póngase en contacto con `abv-at-edge@adobe.com`.
 
 ## Pasos siguientes
 

@@ -21,7 +21,7 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 843
 ht-degree: 84%
@@ -71,7 +71,7 @@ Para empezar a enrutar el tráfico agéntico a Edge Optimize, haga lo siguiente:
 
    Para deshabilitar el enrutamiento en cualquier momento, vuelva a la sección **Implementar optimizaciones en agentes de IA** en la pestaña **Configuración de la CDN** y haga clic en **Deshabilitar**.
 
-Además, si necesita ayuda con los pasos anteriores, póngase en contacto con el equipo de cuentas de Adobe o con `llmo-at-edge@adobe.com`.
+Además, si necesita ayuda con los pasos anteriores, póngase en contacto con el equipo de cuentas de Adobe o con `abv-at-edge@adobe.com`.
 
 ## Resolución de problemas
 
@@ -117,7 +117,7 @@ Utilice la lista siguiente para identificar el error y seguir las instrucciones.
 
    **Recomendación:** Cierre la sesión de Adobe Brand Visibility, vuelva a iniciarla e intente habilitar de nuevo el enrutamiento.
 
-Si el problema persiste, póngase en contacto con el equipo de cuentas de Adobe o con `llmo-at-edge@adobe.com`.
+Si el problema persiste, póngase en contacto con el equipo de cuentas de Adobe o con `abv-at-edge@adobe.com`.
 
 ## (Opcional) Verificar la configuración
 

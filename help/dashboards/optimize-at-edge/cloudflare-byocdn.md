@@ -20,10 +20,10 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 1706
-ht-degree: 75%
+ht-degree: 79%
 
 ---
 
@@ -34,7 +34,7 @@ Esta configuración enruta el tráfico agéntico (solicitudes de bots de IA y ag
 
 **Requisitos previos**
 
-Antes de configurar las reglas de enrutamiento de Cloud Flare Worker, asegúrese de lo siguiente:
+Antes de configurar las reglas de enrutamiento de Cloudflare Worker, asegúrese de:
 
 * Tener una cuenta de Cloudflare con trabajadores habilitados en su dominio.
 * Tener acceso a la configuración DNS de su dominio en Cloudflare.
@@ -90,7 +90,7 @@ Para realizar la configuración manual, debe vincular manualmente el Worker al d
 
 >[!NOTE]
 >
->La configuración guiada está disponible como función de acceso anticipado para cuentas de elegibles. Para obtener ayuda para la incorporación, comuníquese con el equipo de cuenta de Adobe o envíe un correo electrónico a [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+>La configuración guiada está disponible como función de acceso anticipado para cuentas de elegibles. Para obtener ayuda para la incorporación, comuníquese con el equipo de cuenta de Adobe o envíe un correo electrónico a [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Opción 2: configuración manual
 
@@ -261,7 +261,7 @@ const FAILOVER_ON_5XX = false;
 | Las solicitudes fallan con un host no válido | `EDGE_OPTIMIZE_TARGET_HOST` incluye un protocolo (por ejemplo, `https://`). | Use solamente el nombre del dominio sin protocolo (por ejemplo, `example.com`, no `https://example.com`). |
 | Error 530 durante la conmutación por error | Cloudflare no se puede conectar al origen o la solicitud de conmutación por error tiene encabezados no válidos. | Asegúrese de que la función de conmutación por error elimine los encabezados de Edge Optimize. Compruebe que su origen sea accesible y que el DNS esté configurado correctamente. |
 
-## Permitir la optimización en Edge mediante reglas de cortafuegos (opcional)
+## Permitir Optimize en Edge mediante reglas de cortafuegos (opcional)
 
 {{waf-allowlist-setup}}
 

@@ -19,10 +19,10 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 45119f7d209b692de80a24c7865654658acfe7f3
 workflow-type: tm+mt
 source-wordcount: 2557
-ht-degree: 78%
+ht-degree: 87%
 
 ---
 
@@ -44,10 +44,12 @@ Antes de establecer la configuración de CloudFront, asegúrese de que dispone d
 
 Existen dos formas de configurar Cloud Front para optimizar en Edge:
 
-* [**Opción 1: configuración guiada en Adobe Brand Visibility (recomendada)**](#option-1-guided-setup-in-adobe-brand-visibility): use Adobe Brand Visibility para implementar la configuración de enrutamiento.
+* [**Opción 1: configuración guiada en Adobe Brand Visibility (recomendado)**](#option-1-guided-setup-in-adobe-brand-visibility): use Adobe Brand Visibility para implementar la configuración de enrutamiento.
 * [**Opción 2: configuración manual**](#option-2-manual-setup): configure el enrutamiento en la consola de AWS.
 
 ## Opción 1: configuración guiada en Adobe Brand Visibility
+
+>[!VIDEO](https://video.tv.adobe.com/v/3502224/?quality=12&learn=on){transcript=true}
 
 1. Abra **Configuración de CDN** para la dirección URL que desee configurar.
 2. En **Implementar optimizaciones en agentes de IA**, seleccione **Habilitar** si es necesario.
@@ -61,7 +63,7 @@ Existen dos formas de configurar Cloud Front para optimizar en Edge:
 
 >[!NOTE]
 >
->La configuración guiada está disponible como función de acceso anticipado para cuentas de elegibles. Para obtener ayuda para la incorporación, comuníquese con el equipo de cuenta de Adobe o envíe un correo electrónico a [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+>La configuración guiada está disponible como función de acceso anticipado para cuentas de elegibles. Para obtener ayuda para la incorporación, comuníquese con el equipo de cuenta de Adobe o envíe un correo electrónico a [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Opción 2: configuración manual
 
@@ -281,14 +283,14 @@ De manera predeterminada, el acceso directo **Ver registros de CloudWatch** en l
 
 3. Establezca el nombre del grupo de registro personalizado en `/aws/lambda/us-east-1.edgeoptimize-origin`.
 
-4. En **Permisos**, deje la casilla de verificación **Agregar permisos necesarios** **sin marcar**.
+4. En **Permisos**, deje la casilla de verificación **Añadir permisos necesarios** **sin marcar**.
 
    ![Configuración del grupo de registro personalizado Lambda](/help/assets/optimize-at-edge/cloudfront-lambda-custom-log-group.png)
 
 5. Haga clic en **Guardar**.
 
 >[!NOTE]
->Incluso después de esta corrección, el vínculo **Ver registros de CloudWatch** abre el nombre de grupo de registro correcto, pero es posible que no muestre datos si se encuentra en la región incorrecta. Los registros de Lambda@Edge se escriben en la región de Edge que proporcionó la solicitud (por ejemplo, `eu-west-1`, `ap-south-1`), no en `us-east-1`. Aún debe cambiar a la región correcta en Cloud Watch para ver los registros.
+>Incluso después de esta corrección, el vínculo **Ver registros de CloudWatch** abre el nombre de grupo de registro correcto, pero es posible que no muestre datos si se encuentra en la región incorrecta. Los registros de Lambda@Edge se escriben en CloudWatch en la región que atendió la solicitud (por ejemplo, `eu-west-1`, `ap-south-1`), no `us-east-1`. Aún debe cambiar a la región correcta en Cloud Watch para ver los registros.
 
 #### Publicar una versión
 
@@ -321,7 +323,7 @@ De manera predeterminada, el acceso directo **Ver registros de CloudWatch** en l
 
 4. Haga clic en **Guardar cambios**.
 
-### Permitir la optimización en Edge mediante reglas de cortafuegos (opcional)
+### Permitir Optimize en Edge mediante reglas de cortafuegos (opcional)
 
 {{waf-allowlist-setup}}
 

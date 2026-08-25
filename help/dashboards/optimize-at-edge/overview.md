@@ -24,7 +24,7 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 90799fe9dc000b598a3949822cb4fe7581950bfc
+source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
 workflow-type: tm+mt
 source-wordcount: 3288
 ht-degree: 86%
@@ -70,7 +70,7 @@ Inicie el proceso de incorporación en su cuenta de Adobe Brand Visibility:
 1. Para los clientes de Fastly administrados por AEM Cloud Service, la configuración de enrutamiento es de autoservicio y se puede completar directamente en la interfaz de usuario de Adobe Brand Visibility. Para los clientes que utilizan otros proveedores de CDN, su equipo de TI/CDN debe completar la configuración y los requisitos previos necesarios. También puede consultar las guías de CDN de ejemplo que se proporcionan a continuación para obtener más instrucciones.
 
 >[!NOTE]
->Consulte las guías paso a paso que figuran a continuación en las que se describe todo el flujo de incorporación. En el caso de los problemas no resueltos en las guías, puede ponerse en contacto con `llmo-at-edge@adobe.com`.
+>Consulte las guías paso a paso que figuran a continuación en las que se describe todo el flujo de incorporación. En el caso de los problemas no resueltos en las guías, puede ponerse en contacto con `abv-at-edge@adobe.com`.
 
 Requisitos para su equipo de TI/CDN:
 
@@ -103,7 +103,7 @@ Para guiarle en el proceso de configuración, seleccione a continuación su prov
 
 >[!NOTE]
 >
->Si su proveedor de CDN no aparece en la lista anterior o si no encuentra su dominio o correo electrónico en la interfaz de usuario de Adobe Brand Visibility, póngase en contacto con `llmo-at-edge@adobe.com` para obtener ayuda sobre la incorporación. Una vez completadas las configuraciones, puede implementar sugerencias para Optimizar en las oportunidades de Edge en Adobe Brand Visibility.
+>Si su proveedor de CDN no aparece en la lista anterior o si no encuentra su dominio o correo electrónico en la interfaz de usuario de Adobe Brand Visibility, póngase en contacto con `abv-at-edge@adobe.com` para obtener ayuda sobre la incorporación. Una vez completadas las configuraciones, puede implementar sugerencias para Optimizar en las oportunidades de Edge en Adobe Brand Visibility.
 
 Cada guía anterior de configuración de la CDN incluye pasos de verificación detallados al final para confirmar que el tráfico agéntico se enruta correctamente y que el tráfico humano no se ve afectado.
 
@@ -239,7 +239,7 @@ The CDN is where the optimized version of the page is assembled and delivered to
 
 P. ¿Qué sucede si todavía no me he incorporado a Optimizar en Edge?
 
-Si hace clic en **Implementar optimizaciones** antes de completar la configuración necesaria, no se aplicará nada al sitio. En su lugar, un cuadro de diálogo emergente le solicitará que se ponga en contacto con nuestro equipo en `llmo-at-edge@adobe.com` para obtener ayuda sobre la incorporación. Hasta que se complete la incorporación, aún puede explorar las oportunidades y sugerencias detectadas, pero el flujo de trabajo de implementación con un solo clic permanecerá inactivo.
+Si hace clic en **Implementar optimizaciones** antes de completar la configuración necesaria, no se aplicará nada al sitio. En su lugar, un cuadro de diálogo emergente le solicitará que se ponga en contacto con nuestro equipo en `abv-at-edge@adobe.com` para obtener ayuda sobre la incorporación. Hasta que se complete la incorporación, aún puede explorar las oportunidades y sugerencias detectadas, pero el flujo de trabajo de implementación con un solo clic permanecerá inactivo.
 
 P: ¿Qué sucede cuando el contenido se actualiza en la fuente?
 

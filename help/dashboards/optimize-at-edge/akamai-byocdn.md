@@ -4,24 +4,15 @@ description: Obtenga información sobre cómo configurar Akamai BYOCDN para opti
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
 workflow-type: tm+mt
-source-wordcount: 1218
-ht-degree: 61%
+source-wordcount: 1252
+ht-degree: 60%
 
 ---
 
@@ -46,6 +37,8 @@ Existen dos formas de configurar Akamai para Optimizar en Edge:
 * [**Opción 2: configuración manual**](#option-2-manual-setup): configure el enrutamiento en el Administrador de propiedades de Akamai.
 
 ## Opción 1: configuración guiada en Adobe Brand Visibility
+
+>[!VIDEO](https://video.tv.adobe.com/v/3497578/?quality=12&learn=on){transcript=true}
 
 La configuración guiada requiere un cliente de API de Akamai EdgeGrid en su cuenta de Akamai, con **Administrador de propiedades (PAPI) — LECTURA Y ESCRITURA** acceso al grupo de la propiedad de destino y contrato y permiso para activar versiones de propiedad en Ensayo y producción de Akamai. Adobe Brand Visibility utiliza estas credenciales solo para la configuración y no las almacena.
 
@@ -133,7 +126,7 @@ Establecer la variable de la clave de caché `PMUSER_EDGE_OPTIMIZE_CACHE_KEY` e
 ### &#x200B;5. Modificar encabezados de solicitud entrantes
 
 Establezca los siguientes encabezados de solicitud entrantes:
-`x-edgeoptimize-api-key` para la clave de API recuperada de LLMO
+`x-edgeoptimize-api-key` a la clave de API recuperada de Adobe Brand Visibility
 `x-edgeoptimize-config` a `LLMCLIENT=TRUE;`
 `x-edgeoptimize-url` a `{{builtin.AK_URL}}`
 
@@ -262,6 +255,8 @@ La respuesta **no** debe contener el encabezado `x-edgeoptimize-request-id`. El 
 | `x-edgeoptimize-request-id` | Presente: contiene un ID de solicitud único | Ausente |
 | `x-edgeoptimize-fo` | Solo está presente si se produjo la conmutación por error (valor: `true`) | Ausente |
 
-{{verify-routing-status-in-ui}}
+El estado del enrutamiento de tráfico también se puede comprobar en la interfaz de usuario de Adobe Brand Visibility. Vaya a **Configuración del cliente** y seleccione la pestaña **Configuración de CDN**.
+
+![Implementar optimizaciones en agentes de IA: completado](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-akamai.png)
 
 {{return-to-overview}}

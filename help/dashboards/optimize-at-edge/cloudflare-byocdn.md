@@ -20,10 +20,10 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
+source-git-commit: be8055daa845f59d08726a067200614b5e1656cd
 workflow-type: tm+mt
-source-wordcount: 1706
-ht-degree: 79%
+source-wordcount: 1738
+ht-degree: 78%
 
 ---
 
@@ -78,6 +78,8 @@ Existen dos formas de configurar Cloudflare para Optimizar en Edge:
 Para realizar la configuración manual, debe vincular manualmente el Worker al dominio. Consulte [Agregar una ruta a su dominio](#add-a-route-to-your-domain).
 
 ## Opción 1: configuración guiada en Adobe Brand Visibility
+
+>[!VIDEO](https://video.tv.adobe.com/v/3502227/?captions=spa&quality=12&learn=on){transcript=true}
 
 1. Abra **Configuración de CDN** para la dirección URL que desee configurar.
 2. En **Implementar optimizaciones en agentes de IA**, seleccione **Habilitar** si es necesario.
@@ -303,6 +305,8 @@ La respuesta **no** debe contener el encabezado `x-edgeoptimize-request-id`. El 
 | `x-edgeoptimize-request-id` | Presente: contiene un ID de solicitud único | Ausente |
 | `x-edgeoptimize-fo` | Solo está presente si se produjo la conmutación por error (valor: `1`) | Ausente |
 
-{{verify-routing-status-in-ui}}
+El estado del enrutamiento de tráfico también se puede comprobar en la interfaz de usuario de Adobe Brand Visibility. Vaya a **Configuración del cliente** y seleccione la pestaña **Configuración de CDN**.
+
+![Implementar optimizaciones en agentes de IA: completado](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-cloudflare.png)
 
 {{return-to-overview}}

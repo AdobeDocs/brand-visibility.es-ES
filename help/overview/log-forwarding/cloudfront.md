@@ -1,41 +1,31 @@
 ---
 title: 'Reenvío de registros: CloudFront'
-description: Aprenda a reenviar registros de CDN de CloudFront al bloque S3 de Adobe para la recopilación de datos de tráfico auténtico en Adobe Brand Visibility.
+description: Aprenda a reenviar registros de CDN de CloudFront al bloque S3 de Adobe para la recopilación de datos del tráfico agéntico en Adobe Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:47:22.372Z'
 TQID: 'https://experienceleague.adobe.com/0aPeInYmcNRZLHUdABG2cEpT-dXb6GhEMoNUqMLMusY'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e69d5a42-0217-4ca5-9396-a9a826a170da
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e69d5a42-0217-4ca5-9396-a9a826a170daid: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 473
-ht-degree: 67%
+ht-degree: 100%
 
 ---
 
 
 # Reenvío de registros: CloudFront {#log-forwarding-cloudfront}
 
-En esta página se explica cómo reenviar registros de CDN desde CloudFront al bloque S3 de Adobe para la recopilación de datos del tráfico agéntico. Utilizará la página de configuración de CDN de Adobe Brand Visibility para incorporarse a Adobe Brand Visibility. Una vez completado el proceso de incorporación, siga los pasos que se indican en esta página para configurar el reenvío de registros en la consola del panel de control de CloudFront.
+En esta página se explica cómo reenviar registros de CDN desde CloudFront al bloque S3 de Adobe para la recopilación de datos del tráfico agéntico. Utilizará la página de configuración de CDN de Adobe Brand Visibility para incorporarse a Adobe Brand Visibility.Una vez completado el proceso de incorporación, siga los pasos que se indican en esta página para configurar el reenvío de registros en la consola del panel de control de CloudFront.
 
 ## Paso 1: Incorporación en Adobe Brand Visibility {#step-1}
 
-En la página de Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/):
+En la página de Adobe Brand Visibility, [https://abv.adobe.com/](https://abv.adobe.com/):
 
-1. Vaya a **Gestión de marcas**.
+1. Vaya a **Administración de marcas**.
 
 1. Haga clic en la etiqueta **CDN**.
 
@@ -71,7 +61,7 @@ Para habilitar el registro estándar, desde la [Consola de administración de AW
 
 1. Seleccione **Añadir** y luego seleccione el servicio para recibir registros, en este caso **Amazon S3**.
 
-1. Para **Destino**, seleccione o cree el recurso. Escriba el **nombre del contenedor**, puede copiar el valor desde la página de configuración de CDN de Adobe Brand Visibility.
+1. Para **Destino**, seleccione o cree el recurso. Escriba el **nombre del bloque**; puede copiar el valor de la página de configuración de CDN de Adobe Brand Visibility.
 
    ![Nombre del bloque de CloudFront](/help/overview/assets/log-forwarding/cloudfront/cloudfront-bucket-name.png)
 
@@ -81,7 +71,7 @@ Para habilitar el registro estándar, desde la [Consola de administración de AW
 
      ![Selección de campo de CloudFront](/help/overview/assets/log-forwarding/cloudfront/cloudfront-field-selection.png)
 
-   - **Partición**: copie el **sufijo de ruta** de la página de configuración de Adobe Brand Visibility.
+   - **Particionamiento**: copie el **sufijo de ruta** de la página de configuración de Adobe Brand Visibility.
 
      ![Particionamiento de CloudFront](/help/overview/assets/log-forwarding/cloudfront/cloudfront-partitioning.png)
 
@@ -95,13 +85,13 @@ Para habilitar el registro estándar, desde la [Consola de administración de AW
 
 ## Habilitar el registro estándar para el envío entre cuentas {#cross-account}
 
-La **cuenta de origen** (con la distribución de CloudFront) envía registros de acceso a la **cuenta de destino** (el contenedor de S3 que se muestra en la página de configuración de CDN de Adobe Brand Visibility). Ambas cuentas deben tener los permisos adecuados.
+La **cuenta de origen** (con la distribución de CloudFront) envía registros de acceso a la **cuenta de destino** (el bloque S3 que se muestra en la página de configuración de CDN de Adobe Brand Visibility).Ambas cuentas deben tener los permisos adecuados.
 
 Por ejemplo: la cuenta de origen `111111111111` envía registros a un bloque S3 en la cuenta de destino `222222222222`. Puede utilizar la [interfaz de línea de comandos de AWS](https://aws.amazon.com/cli/).
 
 >[!NOTE]
 >
->En los comandos siguientes, reemplace el valor ARN de destino de entrega (`arn:aws:logs:us-east-1:222222222222:delivery-destination:cloudfront-delivery-destination`) por el valor de **ARN de destino de entrega** de la página de configuración de Adobe Brand Visibility.
+>En los comandos siguientes, reemplace el valor de ARN de destino de entrega (`arn:aws:logs:us-east-1:222222222222:delivery-destination:cloudfront-delivery-destination`) por el valor de **ARN de destino de entrega** de la página de configuración de Adobe Brand Visibility.
 
 ![ARN de destino del envío](/help/overview/assets/log-forwarding/cloudfront/cloudfront-delivery-destination-arn.png)
 

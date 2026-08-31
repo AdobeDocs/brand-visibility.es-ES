@@ -1,25 +1,18 @@
 ---
-title: Presencia de marca (prueba)
-description: Aprenda a utilizar la experiencia de prueba del panel de Presencia de marca para comprender cómo se percibe su marca en el nivel de respuestas generadas por IA.
+title: Presencia de marca (versión de prueba)
+description: Aprenda a utilizar la experiencia de versión de prueba del panel de control Presencia de marca para comprender cómo se percibe su marca en el nivel de respuestas generadas por IA.
 feature: Brand Presence
 autotag-review: '2026-07-15T17:44:10.254Z'
 TQID: 'https://experienceleague.adobe.com/XBRLNcs-1flf9qdYI93NAwqusTP8i8-1ulTfz-iLD-4'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
-subfeature_v2:
-  - id: f718ad75-b1df-4dc1-89bf-0c3167e83b33
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+subfeature_v2: id: f718ad75-b1df-4dc1-89bf-0c3167e83b33
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1364
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
@@ -28,9 +21,9 @@ ht-degree: 89%
 
 El panel de control Presencia de marca proporciona una descripción detallada sobre cómo se percibe su marca en el nivel de respuestas generadas por IA. Muestra dónde, con qué frecuencia y en qué contexto se menciona su marca. Puede utilizar el panel de control para medir la visibilidad, hacer un seguimiento de las citas y explorar las tendencias de opinión. El panel de control se divide en varias secciones, cada una de las cuales proporciona diferentes perspectivas. También hay filtros personalizables para perfeccionar los datos mostrados.
 
-![Resumen de Presencia de marca (versión de prueba) con filtros, métricas clave, seguimiento de mercado, análisis de opinión y datos](/help/dashboards/assets/brand-presence-trial-overview.png)
+![Información general de Presencia de marca (versión de prueba) con filtros, métricas clave, seguimiento de mercado, análisis de opinión e información de datos](/help/dashboards/assets/brand-presence-trial-overview.png)
 
-Si está pasando de esta experiencia de prueba a una experiencia mejorada con tecnología de Semrush, consulte [Transición de prueba a mejorada](/help/dashboards/brand-visibility-overview.md#transitioning-trial-to-enhanced).
+Si está pasando de esta experiencia de versión de prueba a la experiencia mejorada con tecnología de Semrush, consulte [Transición de la versión de prueba a la versión mejorada](/help/dashboards/brand-visibility-overview.md#transitioning-trial-to-enhanced).
 
 Vaya a **Presencia de marca**. En la lista desplegable de marcas, seleccione la marca que desee analizar o elija **Todas las marcas** para revisar la visibilidad de su conjunto de marcas completo.
 
@@ -51,7 +44,7 @@ En la parte superior de la página, puede aplicar filtros para restringir la vis
 * **Intervalo de fecha**: seleccione el lapso de tiempo para los datos mostrados. Por ejemplo, las últimas cuatro semanas. También tiene la opción de personalizar el período de tiempo seleccionando la opción **Semanas personalizadas**.
 * **Categoría**: filtre los resultados mostrados por categorías predefinidas o por categorías personalizadas.
 * **Tema**: filtre por tema para analizar los temas de contenido y las áreas temáticas en las que su marca aparece en las respuestas de IA.
-* **Plataforma**: elija qué motor de IA desea analizar. Adobe Brand Visibility admite actualmente ChatGPT, Información general sobre Google AI, Modo Google AI, Copie de Microsoft, Google Gemini y Perplexity.
+* **Plataforma**: elija qué motor de IA desea analizar. Adobe Brand Visibility es compatible actualmente con ChatGPT, Información general sobre Google AI, Modo Google AI, Microsoft Copilot, Google Gemini y Perplexity.
 * **Origen de indicaciones**: elija el origen de las indicaciones. El origen puede ser introducido por el usuario o generado por IA.
 * **Indicación de identidad de la marca**: filtre los resultados mediante indicaciones con o sin marca.
 * **Región**: filtre los resultados por ubicación geográfica. No todas las regiones estarán disponibles en el momento del lanzamiento.
@@ -80,7 +73,7 @@ Los indicadores de tendencia de cada métrica clave muestran cómo cambian estos
 
 ## Seguimiento del mercado {#market-tracking}
 
-En la sección Seguimiento del mercado puedes seleccionar hasta cinco marcas más y comparar sus menciones y citas con tu marca. De este modo, puede ver y comparar su rendimiento en relación con otras marcas.
+En la sección de Seguimiento del mercado puede seleccionar hasta cinco marcas más y comparar sus menciones y citas con las de su marca.De este modo, puede ver y comparar su rendimiento en relación con otras marcas.
 
 ![Seguimiento del mercado](/help/dashboards/assets/other-comparison.png)
 
@@ -88,7 +81,7 @@ Las otras marcas se seleccionan en la lista desplegable y los gráficos se actua
 
 ## Análisis de opinión {#sentiment-analysis}
 
-En la sección Análisis de Opinión puede realizar un seguimiento de cómo se percibe su marca en las respuestas de IA muestreadas. La métrica de opinión puede ser positiva, neutra o negativa. Por ejemplo, puede ser positivo si las respuestas resaltan la calidad del producto o negativo si mencionan un servicio deficiente. El gráfico de tendencias muestra los cambios en la percepción de marca de una semana a otra. Esta sección se rellena solo después de mencionar su marca.
+En la sección de Análisis de opinión puede realizar un seguimiento de cómo se percibe su marca en las respuestas de IA muestreadas.La métrica de opinión puede ser positiva, neutra o negativa.Por ejemplo, puede ser positivo si las respuestas resaltan la calidad del producto o negativo si mencionan un servicio deficiente. El gráfico de tendencias muestra los cambios en la percepción de marca de una semana a otra. Esta sección se rellena solo después de mencionar su marca.
 
 ![Análisis de opinión](/help/dashboards/assets/sentiment-trend.png)
 

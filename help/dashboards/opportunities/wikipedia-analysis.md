@@ -1,24 +1,18 @@
 ---
 title: Análisis de Wikipedia
-description: Descubra cómo Adobe Brand Visibility analiza la presencia de Wikipedia de su empresa y ofrece recomendaciones para mejorar la visibilidad de la marca en los resultados de Búsqueda por IA.
+description: Descubra cómo Adobe Brand Visibility analiza la presencia de su empresa en Wikipedia y ofrece recomendaciones para mejorar la visibilidad de la marca en los resultados de la búsqueda por IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:40.599Z'
 TQID: 'https://experienceleague.adobe.com/6hIopMgj9ZrnFAV3XqzS1XIotYtBZc4GTKlcLbl8uiU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 984
-ht-degree: 88%
+ht-degree: 100%
 
 ---
 
@@ -41,7 +35,7 @@ Analiza su artículo en cinco dimensiones:
 
 ## Funcionamiento
 
-Adobe Brand Visibility analiza la página de Wikipedia de su empresa y la compara con un conjunto de competidores del sector identificados automáticamente en función de su categoría empresarial. Para cada dimensión, calcula la diferencia con respecto a la media del sector y genera recomendaciones específicas y priorizadas con fuentes de datos que las respaldan.
+Adobe Brand Visibility extrae información de la página de Wikipedia de su compañía y la compara con un conjunto de competidores del sector identificados automáticamente en función de su categoría empresarial.Para cada dimensión, calcula la diferencia con respecto a la media del sector y genera recomendaciones específicas y priorizadas con fuentes de datos que las respaldan.
 
 Los resultados se muestran en tres pestañas:**Sugerencias y guía**,**Comparación de mercado** y **Su artículo**.
 
@@ -125,11 +119,11 @@ Los competidores se identifican automáticamente en función de la clasificació
 
 **¿Cómo edito mi página de Wikipedia?**
 
-Las ediciones de Wikipedia deben realizarse directamente en Wikipedia siguiendo sus [directrices editoriales](https://en.wikipedia.org/wiki/Wikipedia:Editing_policy). Adobe Brand Visibility proporciona las recomendaciones específicas y las fuentes de datos que necesita: las ediciones en sí se realizan en Wikipedia. Si su artículo se ha señalado por problemas de tono, revise la [política del punto de vista neutral](https://en.wikipedia.org/wiki/Wikipedia:Neutral_point_of_view) de Wikipedia antes de realizar cambios.
+Las ediciones de Wikipedia deben realizarse directamente en Wikipedia siguiendo sus [directrices editoriales](https://en.wikipedia.org/wiki/Wikipedia:Editing_policy). Adobe Brand Visibility ofrece recomendaciones específicas y las fuentes de datos que necesita: las ediciones en sí se realizan en Wikipedia.Si su artículo se ha señalado por problemas de tono, revise la [política del punto de vista neutral](https://en.wikipedia.org/wiki/Wikipedia:Neutral_point_of_view) de Wikipedia antes de realizar cambios.
 
-**¿Puedo aplicar recomendaciones directamente desde Adobe Brand Visibility?**
+**¿Puedo aplicar las recomendaciones directamente desde Adobe Brand Visibility?**
 
-No directamente: las ediciones de Wikipedia deben realizarse en la propia Wikipedia. Adobe Brand Visibility le indica exactamente qué debe corregir, por qué importa y dónde encontrar las fuentes de compatibilidad para realizar copias de seguridad de los cambios.
+No directamente: las ediciones de Wikipedia deben realizarse en la propia Wikipedia.Adobe Brand Visibility le indica exactamente qué debe corregir, por qué es importante y dónde encontrar las fuentes oportunas que respaldan los cambios.
 
 **¿Con qué frecuencia se actualiza el análisis?**
 

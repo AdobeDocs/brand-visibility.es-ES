@@ -1,27 +1,18 @@
 ---
 title: 'Optimizar en Edge: Fastly (BYOCDN)'
-description: Aprenda a configurar Fastly BYOCDN para optimizar en Edge en Adobe Brand Visibility.
+description: Obtenga información sobre cómo configurar Fastly BYOCDN para Optimizar en Edge en Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T17:50:43.991Z'
 TQID: 'https://experienceleague.adobe.com/Ueis3UcuGZz19FUJavq44dF3q3Irz2Ri4s7JTCB-H80'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 352
-ht-degree: 84%
+ht-degree: 100%
 
 ---
 
@@ -35,14 +26,14 @@ Esta configuración enruta el tráfico agéntico (solicitudes de bots de IA y ag
 Antes de configurar las reglas de VCL de Fastly, asegúrese de lo siguiente:
 
 * Tener acceso a Fastly para su dominio.
-* Una clave de API de Edge Optimize recuperada de la interfaz de usuario de Adobe Brand Visibility. Para ver los pasos, consulte [Recuperar las claves de API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* Haber recuperado una clave de API de Edge Optimize de la IU de Adobe Brand Visibility. Para ver los pasos, consulte [Recuperar las claves de API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Opcional) Para probar el enrutamiento de ensayo, consulte [Clave de API de ensayo](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
 ## Configuración
 
 Añada los tres fragmentos de VCL siguientes a su servicio de Fastly. Estos fragmentos administran las solicitudes del enrutamiento de las solicitudes agénticas a Edge Optimize, la separación de claves de caché y la conmutación por error a su origen predeterminado.
 
-![Configuración de servidor rápida](/help/assets/optimize-at-edge/fastly-backend-config.png)
+![Configuración del backend de Fastly](/help/assets/optimize-at-edge/fastly-backend-config.png)
 
 ![Añadir fragmentos de VCL](/help/assets/optimize-at-edge/add-vcl-snippets.png)
 
@@ -66,7 +57,7 @@ if (!req.http.x-edgeoptimize-request
 }
 ```
 
-### vcl_hash_snippet
+### fragmento vcl_hash
 
 ```
 if (req.http.x-edgeoptimize-config) {
@@ -75,7 +66,7 @@ if (req.http.x-edgeoptimize-config) {
 }
 ```
 
-### vcl_deliver_snippet
+### fragmento vcl_deliver
 
 ```
 if (req.http.x-edgeoptimize-config && resp.status >= 400) {
@@ -102,7 +93,7 @@ El fragmento `vcl_deliver` administra la conmutación por error automáticamente
 | Edge Optimize devuelve `4XX` o `5XX` | La solicitud se reinicia y se sirve desde el origen predeterminado. |
 | Respuesta de conmutación por error | Incluye el encabezado `x-edgeoptimize-fo: 1`. |
 
-## Permitir la optimización en Edge mediante reglas de cortafuegos (opcional)
+## Permitir Optimizar en Edge mediante reglas de cortafuegos (opcional)
 
 {{waf-allowlist-setup}}
 

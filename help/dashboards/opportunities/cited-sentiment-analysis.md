@@ -4,21 +4,15 @@ description: Descubra cómo Adobe Brand Visibility analiza las URL más citadas 
 feature: Opportunities
 autotag-review: '2026-07-15T17:45:11.828Z'
 TQID: 'https://experienceleague.adobe.com/B-gDBklZ7XjMCQx-HaYx8H8yr9eZbXBvuRTAUfqJ-QU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
-subfeature_v2:
-  - id: cd42f7fa-7c4e-41cf-ba86-6e0de16ed456
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+subfeature_v2: id: cd42f7fa-7c4e-41cf-ba86-6e0de16ed456
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1032
-ht-degree: 94%
+ht-degree: 100%
 
 ---
 
@@ -43,7 +37,7 @@ Se muestran cuatro métricas clave:
 
 ## Funcionamiento
 
-Adobe Brand Visibility identifica las direcciones URL más citadas que aparecen en las respuestas generadas por IA para las peticiones de datos del conjunto de peticiones de datos del panel de Presencia de marca. Analiza esas páginas en busca de menciones de la marca, opinión, cuota de voz y citas de IA. Compara el rendimiento de su marca con los competidores del mercado, identifica temas recurrentes y genera recomendaciones para abordar las brechas de percepción en las páginas más importantes para los sistemas de IA.
+Adobe Brand Visibility identifica las URL más citadas que aparecen en las respuestas generadas por IA para las indicaciones del conjunto de indicaciones del panel de control Presencia de marca. Analiza esas páginas en busca de menciones de la marca, opinión, cuota de voz y citas de IA. Compara el rendimiento de su marca con los competidores del mercado, identifica temas recurrentes y genera recomendaciones para abordar las brechas de percepción en las páginas más importantes para los sistemas de IA.
 
 Si no se detectan direcciones URL citadas en el conjunto de solicitudes, esta oportunidad no aparecerá en el panel.
 

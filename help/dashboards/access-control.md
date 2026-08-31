@@ -1,25 +1,18 @@
 ---
 title: Control de acceso
-description: Descubra cómo difieren los usuarios asignados al producto y los usuarios de la organización en Adobe Brand Visibility, lo que ven los usuarios de solo lectura en la interfaz de usuario y cómo los administradores asignan el acceso en Adobe Admin Console.
+description: Descubra en que se diferencian los usuarios asignados al producto de los usuarios de la organización en Adobe Brand Visibility, lo que ven los usuarios de solo lectura en la interfaz de uso y cómo los administradores asignan el acceso en Adobe Admin Console.
 feature: Customer Configuration
 autotag-review: '2026-07-15T16:44:26.227Z'
 TQID: 'https://experienceleague.adobe.com/km1BB-gqTl1U92LhHxbXtoH4MTA2tLXS3mPx5u9rEoQ'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2:
-  - id: d622681e-b12a-44e4-b49f-91c12f18b52b
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: d622681e-b12a-44e4-b49f-91c12f18b52b
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 619
-ht-degree: 82%
+ht-degree: 100%
 
 ---
 
@@ -44,7 +37,7 @@ Si se le ha asignado el producto, cuenta con las mismas posibilidades que un usu
 
 ## Usuarios de la organización {#organizational-users}
 
-Los usuarios de la organización son usuarios estándar que **no** se asignan al producto. Si es un usuario de la organización, tiene acceso de **solo lectura** a los [paneles de Adobe Brand Visibility](/help/dashboards/dashboards-overview.md) y a las vistas relacionadas. Se aplican las siguientes restricciones.
+Los usuarios de la organización son usuarios estándar que **no** se asignan al producto. Si es un usuario de la organización, cuenta con acceso de **solo lectura** a los [paneles de control de Adobe Brand Visibility](/help/dashboards/dashboards-overview.md) y a las vistas relacionadas.Se aplican las siguientes restricciones.
 
 ### Configuración del cliente {#customer-configuration-restrictions}
 
@@ -115,12 +108,12 @@ Para estas páginas:
 
 ## Asignar el producto a un usuario o grupo {#assign-product}
 
-Un **administrador del sistema** de su organización puede usar [Adobe Admin Console](https://adminconsole.adobe.com/) para asignar Adobe Brand Visibility a un usuario o grupo.
+Un **administrador del sistema** de su organización puede utilizar [Adobe Admin Console](https://adminconsole.adobe.com/) para asignar Adobe Brand Visibility a un usuario o grupo.
 
 1. Inicie sesión en [Adobe Admin Console](https://adminconsole.adobe.com/) con una cuenta que tenga derechos administrativos para su organización.
-1. Asigne el perfil de producto de Adobe Brand Visibility (o el derecho de producto equivalente de su organización) al usuario o grupo que debe recibir las funciones asignadas al producto.
+1. Asigne el perfil de producto de Adobe Brand Visibility (o la licencia de producto equivalente de su organización) al usuario o grupo que debe recibir las funcionalidades asignadas al producto.
 
-Para conocer los pasos detallados, consulte [Administración de productos en Admin Console](https://helpx.adobe.com/es/enterprise/using/manage-products.html?lang=es) y [Administrar grupos de usuarios](https://helpx.adobe.com/es/enterprise/using/user-groups.html).
+Para conocer los pasos detallados, consulte [Administración de productos en Admin Console](https://helpx.adobe.com/enterprise/using/manage-products.html?lang=es) y [Administrar grupos de usuarios](https://helpx.adobe.com/es/enterprise/using/user-groups.html).
 
 >[!NOTE]
 >

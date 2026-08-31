@@ -1,33 +1,26 @@
 ---
 title: Información general sobre los paneles de control
-description: En este artículo se describe cada uno de los paneles de Adobe Brand Visibility (anteriormente LLM Optimizer). Haga clic en cada vínculo para obtener más información sobre su funcionalidad.
+description: En este artículo se describe cada uno de los paneles de control de Adobe Brand Visibility (anteriormente LLM Optimizer).Haga clic en cada vínculo para obtener más información sobre su funcionalidad.
 feature: Onboarding
 autotag-review: '2026-07-15T17:49:14.691Z'
 TQID: 'https://experienceleague.adobe.com/tF7WvqcuYsu--kShNo215zbbVg1fFQg-TXLH-YHQw0c'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 715
-ht-degree: 76%
+ht-degree: 100%
 
 ---
 
 
 # Información general sobre los paneles de control
 
-Le damos la bienvenida a la información general sobre los paneles de control. Los paneles de Adobe Brand Visibility ayudan a los especialistas en marketing a realizar un seguimiento de la visibilidad de la marca y la opinión en todas las plataformas de Búsqueda por IA, identificar oportunidades de optimización e implementar cambios prescriptivos para mejorar las citas y el rendimiento.
+Le damos la bienvenida a la información general sobre los paneles de control. Los paneles de control de Adobe Brand Visibility ayudan a los expertos en marketing a realizar un seguimiento de la visibilidad y la opinión de la marca en las plataformas de búsqueda por IA, a identificar oportunidades de optimización y a implementar cambios prescriptivos para mejorar las citas y el rendimiento.
 
-Las vistas clave incluyen Visibilidad de IA, Administración de mensajes, Visibilidad de la marca, Agente y Tráfico de referencia, Inspector de URL, Oportunidades, Administración de marcas y Collaboration.
+Las vistas clave incluyen Visibilidad de IA, Administración de indicaciones, Visibilidad de la marca, Tráfico agéntico y Tráfico de referencia, Inspector de URL, Oportunidades, Administración de marcas y Colaboración.
 
 <!--
 CARDS
@@ -93,8 +86,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./ai-visibility.md" title="Paneles de visibilidad de IA" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-visibility-overview.png" alt="Paneles de visibilidad de IA"
+                    <a href="./ai-visibility.md" title="Paneles de control de Visibilidad de IA" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-visibility-overview.png" alt="Paneles de control de Visibilidad de IA"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -102,9 +95,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./ai-visibility.md" target="_blank" rel="referrer" title="Paneles de visibilidad de IA">Paneles de visibilidad de IA</a>
+                        <a href="./ai-visibility.md" target="_blank" rel="referrer" title="Paneles de control de Visibilidad de IA">Paneles de control de Visibilidad de IA</a>
                     </p>
-                    <p class="is-size-6">La visibilidad de la IA, con tecnología de Semrush, le ofrece una línea de base instantánea y le permite ver la demanda real en torno a su marca.</p>
+                    <p class="is-size-6">Visibilidad de IA, con tecnología de Semrush, le ofrece una línea de base instantánea y le permite ver la demanda real en torno a su marca.</p>
                 </div>
                 <a href="./ai-visibility.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Más información</span>
@@ -116,8 +109,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./prompt-management.md" title="Paneles de Administración de mensajes" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-prompt-strategy.png" alt="Paneles de Administración de mensajes"
+                    <a href="./prompt-management.md" title="Paneles de control de Administración de indicaciones" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-prompt-strategy.png" alt="Paneles de control de Administración de indicaciones"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -125,9 +118,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./prompt-management.md" target="_blank" rel="referrer" title="Paneles de Administración de mensajes">Paneles de administración de mensajes</a>
+                        <a href="./prompt-management.md" target="_blank" rel="referrer" title="Paneles de control de Administración de indicaciones">Paneles de control de Administración de indicaciones</a>
                     </p>
-                    <p class="is-size-6">El panel Estrategia de mensajes recomienda mensajes y el panel Biblioteca de mensajes permite administrar los mensajes.</p>
+                    <p class="is-size-6">El panel de control Estrategia de indicaciones recomienda indicaciones y el panel de control Biblioteca de indicaciones permite administrar las indicaciones.</p>
                 </div>
                 <a href="./prompt-management.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Más información</span>
@@ -139,8 +132,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./brand-visibility-overview.md" title="Paneles de visibilidad de la marca" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice16by9.png" alt="Paneles de visibilidad de la marca"
+                    <a href="./brand-visibility-overview.md" title="Paneles de control de Visibilidad de la marca" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice16by9.png" alt="Paneles de control de Visibilidad de la marca"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -148,7 +141,7 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./brand-visibility-overview.md" target="_blank" rel="referrer" title="Paneles de visibilidad de la marca">Paneles de Visibilidad de la marca</a>
+                        <a href="./brand-visibility-overview.md" target="_blank" rel="referrer" title="Paneles de control de Visibilidad de la marca">Paneles de control de Visibilidad de la marca</a>
                     </p>
                     <p class="is-size-6">Realiza un seguimiento de cómo aparece su marca en las plataformas de búsqueda LLM, incluido el análisis de opinión y la comparación con otras marcas.</p>
                 </div>
@@ -277,8 +270,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./customer-configuration.md" title="Panel de administración de marcas" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/dashboards/assets/brands-management-card.png" alt="Panel de administración de marcas"
+                    <a href="./customer-configuration.md" title="Panel de control de Administración de marcas" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/dashboards/assets/brands-management-card.png" alt="Panel de control de Administración de marcas"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -286,7 +279,7 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./customer-configuration.md" target="_blank" rel="referrer" title="Panel de administración de marcas">Panel de administración de marcas</a>
+                        <a href="./customer-configuration.md" target="_blank" rel="referrer" title="Panel de control de Administración de marcas">Panel de control de Administración de marcas</a>
                     </p>
                     <p class="is-size-6">Permite a las organizaciones administrar marcas en Adobe Brand Visibility y configurar CDN e integraciones.</p>
                 </div>

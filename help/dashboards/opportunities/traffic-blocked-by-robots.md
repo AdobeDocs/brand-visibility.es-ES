@@ -1,27 +1,18 @@
 ---
 title: Tráfico bloqueado por robots.txt
-description: Descubra cómo Adobe Brand Visibility detecta cuándo el archivo robots.txt bloquea a los agentes de IA el acceso al contenido y cómo solucionarlo.
+description: Descubra cómo Adobe Brand Visibility detecta cuándo el archivo robots.txt bloquea el acceso de los agentes de IA al contenido y cómo solucionarlo.
 feature: Opportunities
 autotag-review: '2026-07-15T18:04:23.113Z'
 TQID: 'https://experienceleague.adobe.com/rk82xEtvYBr47tTNzhC6ZbFw1Bim3Otr-D2ncBWPmwM'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 824
-ht-degree: 85%
+ht-degree: 100%
 
 ---
 
@@ -41,7 +32,7 @@ Permite ver de un vistazo dos métricas clave:
 
 ## Funcionamiento
 
-Adobe Brand Visibility recupera el archivo `robots.txt` y comprueba las páginas principales con seis agentes de usuario principales del agente de IA:
+Adobe Brand Visibility recupera el archivo `robots.txt` y comprueba las páginas principales con seis de los principales agentes de usuario del agente de IA:
 
 - ClaudeBot
 - GPTBot
@@ -86,7 +77,7 @@ User-agent: GPTBot
 Disallow: /blog/cold-brewing-101
 ```
 
-Una vez que el archivo `robots.txt` se haya actualizado y vuelto a publicar, Adobe Brand Visibility detectará el cambio en la siguiente ejecución de auditoría y marcará la sugerencia como resuelta.
+Cuando el archivo `robots.txt` se haya actualizado y vuelto a publicar, Adobe Brand Visibility detectará el cambio en la siguiente ejecución de auditoría y marcará la sugerencia como resuelta.
 
 ## Probar en la demostración
 

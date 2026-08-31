@@ -1,40 +1,31 @@
 ---
 title: 'Reenvío de registros: Fastly'
-description: Aprenda a reenviar registros de CDN de Fastly al bloque S3 de Adobe para la recopilación de datos de tráfico auténtico en Adobe Brand Visibility.
+description: Aprenda a reenviar registros de CDN de Fastly al bloque S3 de Adobe para la recopilación de datos de tráfico agéntico en Adobe Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:51:11.580Z'
 TQID: 'https://experienceleague.adobe.com/HPUxzfbvA4DtdNmjgTMvVVv-WqtjPcAUeZmg8JdvL-s'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 390
-ht-degree: 72%
+ht-degree: 100%
 
 ---
 
 
 # Reenvío de registros: Fastly {#log-forwarding-fastly}
 
-En esta página se explica cómo reenviar registros CDN de Fastly al bloque S3 de Adobe para la recopilación de datos de tráfico agéntico. Utilizará la página de configuración de CDN de Adobe Brand Visibility para incorporarse a Adobe Brand Visibility. Una vez completado el proceso de incorporación, siga los pasos que se indican en esta página para configurar el reenvío de registros en la consola web de Fastly.
+En esta página se explica cómo reenviar registros CDN de Fastly al bloque S3 de Adobe para la recopilación de datos de tráfico agéntico. Utilizará la página de configuración de CDN de Adobe Brand Visibility para incorporarse a Adobe Brand Visibility.Una vez completado el proceso de incorporación, siga los pasos que se indican en esta página para configurar el reenvío de registros en la consola web de Fastly.
 
 ## Paso 1: Incorporación en Adobe Brand Visibility {#step-1}
 
-En la página de Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/):
+En la página de Adobe Brand Visibility, [https://abv.adobe.com/](https://abv.adobe.com/):
 
-1. Vaya a **Gestión de marcas**.
+1. Vaya a **Administración de marcas**.
 
 1. Haga clic en la etiqueta **CDN**.
 
@@ -63,10 +54,10 @@ Para crear un punto final S3, en el **Panel de control de Fastly**:
 | **Ubicación** | Predeterminado |
 | **Formato de registro** | Utilice la cadena de formato de registro que se muestra en la sección **Cadena de formato de registro** que viene a continuación. |
 | **Formato de marca de tiempo** | `%Y-%m-%dT%H:%M:%S.000` |
-| **Nombre del bloque** | Copie el **Nombre del contenedor** de la página de configuración de Adobe Brand Visibility. ![Nombre del bloque](/help/overview/assets/log-forwarding/fastly/fastly-bucket-name.png) |
-| **Dominio** | Copie el **Nombre de dominio** de la página de configuración de Adobe Brand Visibility. ![Nombre de dominio](/help/overview/assets/log-forwarding/fastly/fastly-domain-name.png) |
+| **Nombre del bloque** | Copie el **Nombre del bloque** de la página de configuración de Adobe Brand Visibility.![Nombre del bloque](/help/overview/assets/log-forwarding/fastly/fastly-bucket-name.png) |
+| **Dominio** | Copie el **Nombre de dominio** de la página de configuración de Adobe Brand Visibility.![Nombre de dominio](/help/overview/assets/log-forwarding/fastly/fastly-domain-name.png) |
 | **Método de acceso** | **Credenciales de usuario** |
-| **Credenciales de usuario** | Copie la **clave de acceso** y la **clave secreta** de la página de configuración de Adobe Brand Visibility. ![Claves de acceso](/help/overview/assets/log-forwarding/common/access-keys.png) |
+| **Credenciales de usuario** | Copie la **Clave de acceso** y la **Clave secreta** de la página de configuración de Adobe Brand Visibility.![Claves de acceso](/help/overview/assets/log-forwarding/common/access-keys.png) |
 | **Período** | `300` |
 
 **Cadena de formato de registro:**
@@ -83,7 +74,7 @@ Después de completar los pasos anteriores, haga clic en **Opciones avanzadas** 
 
 | Campo | Descripción |
 | --- | --- |
-| **Ruta** | Copie **Ruta** de la página de configuración de Adobe Brand Visibility. ![Ruta](/help/overview/assets/log-forwarding/fastly/fastly-path.png) |
+| **Ruta** | Copie **Ruta** de la página de configuración de Adobe Brand Visibility.![Ruta](/help/overview/assets/log-forwarding/fastly/fastly-path.png) |
 | **Seleccionar un formato de línea de registro** | En blanco |
 | **Compresión** | Gzip |
 | **Nivel de redundancia** | Estándar |

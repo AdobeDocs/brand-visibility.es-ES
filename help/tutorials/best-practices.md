@@ -21,9 +21,9 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 1037f57d6d326d1ea64274af6817e13f8b6994a2
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1725
-ht-degree: 87%
+ht-degree: 100%
 
 ---
 
@@ -34,7 +34,7 @@ La optimización de LLM, también llamada optimización del motor generativo (GE
 
 Si la SEO tradicional le ayudó a ganar posiciones en la primera página, la optimización de LLM le ayuda a ganar citas de IA y visibilidad dentro de los motores de respuesta. Adobe Brand Visibility le permite medir y mejorar la visibilidad de su marca dentro de los motores de respuesta.
 
-En este artículo se describen las prácticas recomendadas para medir y mejorar la visibilidad y la influencia de los usuarios en entornos de búsqueda impulsados por IA que utilizan Adobe Brand Visibility.
+En este artículo se describen las prácticas recomendadas para medir y mejorar la visibilidad y la influencia de los usuarios en entornos de búsqueda basados en IA que utilizan Adobe Brand Visibility,
 
 * [LLM y SEO: diferencias clave](#key-differences)
 * [Planificación estratégica de campañas](#strategic-campaign-planning)
@@ -104,7 +104,7 @@ La optimización in situ mejora el contenido que posee para mejorar la visibilid
 
 >[!TIP]
 >
->Adobe Brand Visibility sugiere oportunidades de optimización in situ y fuera del sitio en el panel [Oportunidades](/help/dashboards/opportunities-overview.md). Estas oportunidades son específicas para su sitio. Muchas de estas sugerencias se pueden implementar directamente en el sitio mediante Adobe Brand Visibility.
+>Adobe Brand Visibility sugiere oportunidades de optimización en el sitio y fuera del sitio en el panel de control de [Oportunidades](/help/dashboards/opportunities-overview.md). Estas oportunidades son específicas para su sitio.Muchas de estas sugerencias se pueden implementar directamente en su sitio mediante Adobe Brand Visibility.
 
 Estas son algunas prácticas recomendadas de optimización:
 
@@ -136,7 +136,7 @@ La optimización fuera del sitio se centra en mejorar la visibilidad de su marca
 
 >[!TIP]
 >
->Adobe Brand Visibility sugiere oportunidades de optimización in situ y fuera del sitio en el panel [Oportunidades](/help/dashboards/opportunities-overview.md). Estas oportunidades son específicas para su sitio. Muchas de estas sugerencias se pueden implementar directamente en el sitio mediante Adobe Brand Visibility.
+>Adobe Brand Visibility sugiere oportunidades de optimización en el sitio y fuera del sitio en el panel de control de [Oportunidades](/help/dashboards/opportunities-overview.md). Estas oportunidades son específicas para su sitio.Muchas de estas sugerencias se pueden implementar directamente en su sitio mediante Adobe Brand Visibility.
 
 
 Canales clave fuera del sitio:
@@ -150,7 +150,7 @@ Canales clave fuera del sitio:
 Prácticas recomendadas:
 
 * Diversifique su huella fuera del sitio.
-* Monitorice las citas con Adobe Brand Visibility. Ver [vista de Visibilidad de la marca](/help/dashboards/brand-visibility-overview.md).
+* Monitorice las citas con Adobe Brand Visibility. Vea la [vista Visibilidad de la marca](/help/dashboards/brand-visibility-overview.md).
 * Actualice el contenido obsoleto y busque nuevas oportunidades de inclusión.
 * Coordínese con equipos de relaciones públicas y sociales.
 * Asegúrese de que las contribuciones sean imparciales e informativas.
@@ -168,14 +168,14 @@ Rastree estas métricas clave:
 * **Opinión:** si la mención de su marca es positiva, neutra o negativa.
 * **Posición:** en qué parte de la respuesta se menciona su marca (por ejemplo, al principio, en el medio o al final).
 
-Estas métricas se combinan en una puntuación de **visibilidad**, lo que le indica la solidez de la presencia de su marca en las respuestas del LLM. Ver la [vista de Visibilidad de la marca](/help/dashboards/brand-visibility-overview.md).
+Estas métricas se combinan en una puntuación de **visibilidad**, lo que le indica la solidez de la presencia de su marca en las respuestas del LLM. Vea la [vista Visibilidad de la marca](/help/dashboards/brand-visibility-overview.md).
 
 ### Estrategia de seguimiento
 
 Estos son los pasos que puede seguir para monitorizar el progreso:
 
 1. Establezca como referencia su visibilidad actual.
-   * Identifique con qué frecuencia y dónde se menciona y cita su marca, y cuál es la opinión en Adobe Brand Visibility. Ver la [vista de Visibilidad de la marca](/help/dashboards/brand-visibility-overview.md).
+   * Identifique con qué frecuencia y dónde se menciona y cita su marca, y cuál es la opinión de ella en Adobe Brand Visibility. Vea la [vista Visibilidad de la marca](/help/dashboards/brand-visibility-overview.md).
    * Analice las indicaciones en las que aparece su marca y en las que no.
    * Compare la visibilidad con respecto a otros, incluidos los competidores (en **Seguimiento de otros** en el [panel de control Configuración del cliente](/help/dashboards/customer-configuration.md)).
    * Revise la visibilidad en plataformas generadas por los usuarios como Reddit, Quora y Wikipedia. Segmentar por plataforma (modos ChatGPT, Google AI, etc.)
@@ -185,16 +185,16 @@ Estos son los pasos que puede seguir para monitorizar el progreso:
    * Observe si hay picos o caídas en la puntuación de visibilidad.
    * Analice las tendencias de opinión para comprender la percepción de marca.
 1. Correlacione la visibilidad con el tráfico, la participación y las conversiones.
-   * Utilice funciones de atribución para conectar las mejoras de visibilidad al tráfico, la participación y las conversiones. Las funciones de atribución de Adobe Brand Visibility le ayudan a conectar mejoras en las métricas de visibilidad (menciones, citas, opinión) con resultados comerciales reales como el tráfico del sitio, la participación del usuario y las conversiones. Esto demuestra el retorno de la inversión en sus esfuerzos de optimización.
+   * Utilice funciones de atribución para conectar las mejoras de visibilidad al tráfico, la participación y las conversiones. Las funciones de atribución de Adobe Brand Visibility le ayudan a conectar mejoras en las métricas de visibilidad (menciones, citas, opinión) con resultados comerciales reales como el tráfico del sitio, la participación del usuario y las conversiones.Esto demuestra el retorno de la inversión en sus esfuerzos de optimización.
    * Realice un seguimiento de los cambios en el tráfico agéntico y de referencia para validar el ROI de la optimización.
 1. Mejore su contenido
-   * Use el [panel de oportunidades](/help/dashboards/opportunities-overview.md) de Adobe Brand Visibility para identificar y realizar cambios inmediatos y recomendados específicamente en su sitio. Consulte las [Oportunidades](/help/dashboards/opportunities-overview.md) (luego mida los resultados). Revise la sección de oportunidades regularmente y tome medidas sobre las recomendaciones proporcionadas.
+   * Use el [panel de control Oportunidades](/help/dashboards/opportunities-overview.md) de Adobe Brand Visibility para identificar y realizar cambios inmediatos y recomendados específicamente en su sitio. Consulte las [Oportunidades](/help/dashboards/opportunities-overview.md) (luego mida los resultados). Revise la sección de oportunidades regularmente y tome medidas sobre las recomendaciones proporcionadas.
    * Priorice las páginas con una visibilidad en declive.
    * Actualice el sitio web y otro contenido para que sea más relevante para las indicaciones que desea dirigir.
    * Añada una sección de preguntas más frecuentes a sus páginas que respondan a preguntas comunes que la gente pueda hacer.
    * Asegúrese de que el contenido sea fácil de encontrar y leer para los LLM. Corrija cualquier problema, como páginas bloqueadas o problemas con el código del sitio web.
    * Asegúrese de que las contribuciones a plataformas como Wikipedia y Reddit sean imparciales, no comerciales y añadan valor.
-   * Utilice Adobe Brand Visibility para realizar un seguimiento de cómo cambia la visibilidad con el paso del tiempo.
+   * Utilice Adobe Brand Visibility para realizar un seguimiento de cómo cambia su visibilidad con el paso del tiempo.
    * Si observa que otros, incluidos competidores, se mencionan con más frecuencia, ajuste su estrategia para mantenerse por delante.
    * Siga actualizando el contenido para que coincida con lo que la gente está buscando y preguntando.
 1. Ajuste las estrategias [fuera del sitio](#offsite-optimization---expanding-your-brand-footprint) y [dentro del sitio](#onsite-optimization---strengthening-your-owned-content) según los datos encontrados.

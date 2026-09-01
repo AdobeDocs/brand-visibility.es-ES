@@ -1,6 +1,6 @@
 ---
 title: Integración de Adobe Analytics
-description: Aprenda a conectar Adobe Analytics con Adobe Brand Visibility para medir la detección basada en IA, la participación en el sitio y los resultados empresariales en el panel de Tráficos de referencia.
+description: Aprenda a conectar Adobe Analytics con Adobe Brand Visibility para medir el descubrimiento impulsado por IA, la participación en el sitio y los resultados empresariales en el panel de control Tráfico de referencia.
 feature: Referral Traffic
 autotag-review: '2026-07-15T16:46:49.693Z'
 TQID: 'https://experienceleague.adobe.com/H0p8HV2bf1KuKYqF1ByAF2BpGlb4YScsWDQU5mMkTRY'
@@ -18,18 +18,18 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 080ca6ca28d213a151ce524f7fb4056ea0e57c9e
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1175
-ht-degree: 43%
+ht-degree: 100%
 
 ---
 
 
 # Integración de Adobe Analytics
 
-La integración de Adobe Analytics conecta Adobe Brand Visibility con los datos de Adobe Analytics de su organización para que pueda medir cómo la detección impulsada por IA se traduce en participación real en el sitio web y resultados comerciales. Una vez finalizado el proceso de integración, los datos estarán disponibles en el panel de control **Tráfico de referencia** en la pestaña **Impacto en la empresa**.
+La integración de Adobe Analytics conecta Adobe Brand Visibility con los datos de Adobe Analytics de su organización para que pueda medir cómo el descubrimiento impulsado por IA se traduce en una participación real en el sitio web y en resultados empresariales. Una vez finalizado el proceso de integración, los datos estarán disponibles en el panel de control **Tráfico de referencia** en la pestaña **Impacto en la empresa**.
 
-Al vincular datos de análisis con perspectivas de visibilidad de IA, Adobe Brand Visibility le ayuda a realizar el seguimiento:
+Al vincular los datos de Analytics con la información de visibilidad de IA, Adobe Brand Visibility le ayuda a llevar el seguimiento de lo siguiente:
 
 * Participación del usuario en páginas referenciadas por IA.
 * Señales de conversión vinculadas a los procesos de descubrimiento de la IA.
@@ -41,7 +41,7 @@ Esta integración tiende un puente entre la medición de la visibilidad de la IA
 
 >[!IMPORTANT]
 >
->La integración de Adobe Analytics se incluye en la oferta de Adobe Brand Visibility de pago. Los clientes que utilicen la versión de prueba gratuita no podrán conectar Adobe Analytics hasta que actualicen a una oferta de pago.
+>La integración de Adobe Analytics está incluida en la oferta de pago de Adobe Brand Visibility.Los clientes que utilicen la versión de prueba gratuita no podrán conectar Adobe Analytics hasta que actualicen a una oferta de pago.
 
 ## Conectar Adobe Analytics con el panel de control de tráfico de referencia {#connect}
 
@@ -49,54 +49,54 @@ El flujo de conexión empieza desde el panel de control [Tráfico de referencia]
 
 ### Antes de comenzar {#before-you-start}
 
-* La integración de Adobe Analytics requiere la oferta de Adobe Brand Visibility de pago.
+* La integración de Adobe Analytics requiere la oferta de pago de Adobe Brand Visibility.
 * Inicie sesión con una cuenta de Adobe que tenga acceso a Adobe Analytics en la misma organización de IMS que el sitio que está configurando.
-* El acceso al producto de Adobe Analytics debe incluir el grupo de informes que desea conectar.
+* El acceso al producto Adobe Analytics debe incluir el grupo de informes que desea conectar.
 * Debe tener permiso para administrar la configuración en Adobe Brand Visibility.
 
-No es necesario crear un proyecto de Adobe Developer Console ni proporcionar una cuenta técnica, un ID de cliente o un Secreto de cliente. Adobe Brand Visibility utiliza el inicio de sesión de Adobe existente para descubrir las empresas y los grupos de informes de Adobe Analytics a los que ya tiene acceso.
+No es necesario crear un proyecto de Adobe Developer Console ni proporcionar una cuenta técnica, un ID de cliente ni un Secreto de cliente. Adobe Brand Visibility utiliza el inicio de sesión de Adobe existente para descubrir las empresas y los grupos de informes de Adobe Analytics a los que ya tiene acceso.
 
 1. Abra el panel de control [Tráfico de referencia](/help/dashboards/referral-traffic.md). La vista predeterminada es **Datos del tráfico**.
 
 1. Seleccione la pestaña **Impacto en la empresa**. Si no hay ningún proveedor de análisis conectado, aparecerá un banner: **Conectar para ver el impacto en la empresa**, con **Conectar con Analytics**.
 
-   ![Tráfico de referencia, ficha Impacto empresarial con Conectar para ver banner de Impacto empresarial](/help/dashboards/assets/referral-traffic-business-impact-connect.png)
+   ![Tráfico de referencia, pestaña Impacto comercial con el banner Conéctese para ver el impacto comercial](/help/dashboards/assets/referral-traffic-business-impact-connect.png)
 
-1. Seleccione **Conectarse a Analytics**, que le dirigirá automáticamente a **Brands Management > Analytics**. En el selector de proveedores de Analytics, seleccione **Conectar Adobe Analytics**.
+1. Seleccione **Conectarse a Analytics**, que le dirigirá automáticamente a **Administración de marcas > Analytics**.En el selector de proveedores de Analytics, seleccione **Conectar Adobe Analytics**.
 
-   ![Selector de proveedor de Analytics en la administración de marcas con Adobe Analytics, Google Analytics 4 y Customer Journey Analytics](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
+   ![Selector de proveedor de Analytics en Administración de marcas, con Adobe Analytics, Google Analytics 4 y Customer Journey Analytics](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
-1. Seleccione **Conectar con Adobe Analytics**. Si se le solicita, inicie sesión con la cuenta de Adobe que tiene acceso a la organización IMS del sitio y a los grupos de informes de Adobe Analytics.
+1. Seleccione **Conectar con Adobe Analytics**. Si el sistema se lo indica, inicie sesión con la cuenta de Adobe que tiene acceso a la organización de IMS del sitio y a los grupos de informes de Adobe Analytics.
 
    ![Paso de conexión de Adobe Analytics con el botón Conectar con Adobe Analytics](/help/dashboards/assets/brands-management-analytics-connect.png)
 
 1. Si hay más de una compañía de Adobe Analytics disponible a través de su cuenta, seleccione la compañía propietaria del grupo de informes que necesita y, a continuación, seleccione **Continuar**. Si solo hay una empresa elegible disponible, Adobe Brand Visibility omite este paso.
 
-   ![Selector de empresa de Adobe Analytics que muestra las empresas disponibles](/help/dashboards/assets/brands-management-analytics-choose-company.png)
+   ![Selector de empresa de Adobe Analytics mostrando las empresas disponibles](/help/dashboards/assets/brands-management-analytics-choose-company.png)
 
-1. Revise el **grupo de informes** y la **URL de la página Dimension** sugeridos y, a continuación, seleccione **Guardar y habilitar**. Tenga en cuenta lo siguiente:
+1. Revise las sugerencias de **Grupo de informes** y la **Dimensión de URL de página** y, a continuación, seleccione **Guardar y habilitar**. Tenga en cuenta lo siguiente:
 
-   * Adobe Brand Visibility preselecciona los valores recomendados cuando es posible; puede cambiar cualquiera de las opciones.
-   * La dimensión estándar **Página** está disponible como predeterminada.
+   * Adobe Brand Visibility preselecciona los valores recomendados cuando es posible; puede cambiar cualquiera de las selecciones realizadas.
+   * La dimensión de **Página** estándar está disponible como valor predeterminado.
    * Si elige un grupo de informes diferente, Adobe Brand Visibility carga las opciones de dimensión de página disponibles para ese grupo.
 
-   ![Pantalla de revisión de la dimensión Grupo de informes y URL de la página con Guardar y habilitar](/help/dashboards/assets/brands-management-analytics-review-settings.png)
+   ![Pantalla de revisión de Grupo de informes y Dimensión de URL de página, con la opción Guardar y habilitar](/help/dashboards/assets/brands-management-analytics-review-settings.png)
 
-1. Después de guardar, la configuración muestra el estado **Conectado**. Puede volver al panel de control de tráfico de referencia con **Ir al panel de control de tráfico de referencia**. En **Tráfico de referencia** en la pestaña **Impacto en la empresa**, el estado debería aparecer como **Conectado a Adobe Analytics**.
+1. Después de guardar, la configuración muestra el estado **Conectado**.Puede volver al panel de control de tráfico de referencia con **Ir al panel de control de tráfico de referencia**. En **Tráfico de referencia** en la pestaña **Impacto en la empresa**, el estado debería aparecer como **Conectado a Adobe Analytics**.
 
-   ![Configuración de Adobe Analytics que muestra el estado Conectado, el grupo de informes y la dimensión URL de la página](/help/dashboards/assets/brands-management-analytics-connected.png)
+   ![Configuración de Adobe Analytics mostrando el estado Conectado, el grupo de informes y la dimensión de URL de página](/help/dashboards/assets/brands-management-analytics-connected.png)
 
-### Si falta su empresa o grupo de informes {#troubleshooting}
+### Si faltan su compañía o grupo de informes {#troubleshooting}
 
-El flujo de conexión refleja el acceso de Adobe Analytics existente del usuario que ha iniciado sesión; no concede acceso adicional.
+El flujo de conexión refleja el acceso de Adobe Analytics existente del usuario que ha iniciado la sesión; no concede acceso adicional.
 
-* Confirme que ha iniciado sesión con la cuenta de Adobe y la organización IMS correctas.
-* Solicite a un administrador de productos o de sistemas de Adobe Analytics que verifique su asignación de productos, sus permisos de perfil de productos y el acceso a los grupos de informes.
-* Después de cambiar el acceso, cierra la sesión y vuelve a iniciarla si es necesario. Después, selecciona **Conectar con Adobe Analytics** de nuevo.
+* Confirme que ha iniciado sesión con la cuenta de Adobe y la organización de IMS correctas.
+* Solicite a un administrador de producto Adobe Analytics o un administrador del sistema que verifique su asignación de productos, sus permisos de perfil de productos y el acceso a los grupos de informes.
+* Después de cambiar el acceso, cierre la sesión y vuelva a iniciarla si es necesario. A continuación, seleccione otra vez **Conectar con Adobe Analytics**.
 
 ### Después de conectarse {#after-connect}
 
-* Adobe Brand Visibility rellena **las últimas cuatro semanas** y **el calendario actual hasta la fecha**.
+* Adobe Brand Visibility rellena las **últimas cuatro semanas naturales completas** y la **semana natural actual hasta la fecha**.
 * Después de rellenarse, los datos se actualizan **diariamente** con una extracción del **día completo anterior**.
 
 >[!NOTE]
@@ -105,9 +105,9 @@ El flujo de conexión refleja el acceso de Adobe Analytics existente del usuario
 
 ## Consulte Impacto empresarial en acción
 
-La visibilidad de la IA es solo parte de la historia. Para comprender si sus esfuerzos de optimización están impulsando los resultados empresariales, debe saber qué sucede después de que los visitantes llegan al sitio.
+La visibilidad de la IA es solo parte de la historia. Para saber si su esfuerzo de optimización está impulsando los resultados empresariales, debe saber qué sucede después de que los visitantes llegan al sitio.
 
-Este vídeo presenta la vista **Impacto en la empresa**, que combina Adobe Brand Visibility con Adobe Analytics para mostrar cómo el tráfico referido a IA se traduce en participación, conversiones e ingresos, lo que le ayuda a medir el verdadero valor de su presencia de IA.
+Este vídeo presenta la vista **Impacto comercial**, que combina Adobe Brand Visibility con Adobe Analytics para mostrar cómo el tráfico referenciado por IA se traduce en participación, conversiones e ingresos, lo que le ayuda a medir el verdadero valor de su presencia de IA.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3492508/?captions=spa&learn=on){transcript=true}
 
@@ -115,7 +115,7 @@ Este vídeo presenta la vista **Impacto en la empresa**, que combina Adobe Brand
 
 ### Configuración
 
-Durante la configuración, puede definir qué grupo de informes y qué dimensión de página utiliza Adobe Brand Visibility para la ingesta de Adobe Analytics. La dimensión de la página puede ser la asignación `variables/page` estándar o una `eVar` personalizada, dependiendo de su grupo de informes.
+Durante la configuración, debe definir qué grupo de informes y dimensión de página utiliza Adobe Brand Visibility para la ingesta de datos de Adobe Analytics. La dimensión de la página puede ser la asignación `variables/page` estándar o una `eVar` personalizada, dependiendo de su grupo de informes.
 
 ### Cómo se identifica el tráfico de LLM
 
@@ -123,7 +123,7 @@ El tráfico originado en LLM se identifica mediante el uso del [Tipo de referent
 
 ### Datos ingeridos {#data-ingested}
 
-Adobe Brand Visibility incorpora los siguientes datos:
+Adobe Brand Visibility ingiere los siguientes datos:
 
 **Dimensiones**
 
@@ -154,7 +154,7 @@ Adobe Brand Visibility incorpora los siguientes datos:
 
 ### Cómo utiliza Adobe Brand Visibility estos datos
 
-Este conjunto de datos alimenta las perspectivas de Adobe Brand Visibility para:
+Este conjunto de datos alimenta la información de Adobe Brand Visibility para:
 
 * Rendimiento del tráfico LLM a nivel de página.
 * Rendimiento del referente en las distintas fuentes de LLM.
@@ -165,23 +165,23 @@ Este conjunto de datos alimenta las perspectivas de Adobe Brand Visibility para:
 
 P: ¿Está disponible la integración de Adobe Analytics durante la versión de prueba?
 
-No. La integración solo está disponible para clientes de Adobe Brand Visibility de pago.
+No.Esta integración solo está disponible para los clientes de pago de Adobe Brand Visibility.
 
 P: ¿Qué datos se recopilan o almacenan?
 
-Consulte el capítulo [Datos ingeridos](#data-ingested) anterior. Adobe Brand Visibility funciona con métricas agregadas de las API de Adobe Analytics autorizadas por su organización, no con los datos sin procesar en el nivel de visita.
+Consulte el capítulo [Datos ingeridos](#data-ingested) anterior. Adobe Brand Visibility funciona con métricas agregadas de las API de Adobe Analytics autorizadas por su organización, no con los datos sin procesar a nivel de visita.
 
 P: ¿Cómo se ingieren los datos?
 
-Su organización autoriza a Adobe Brand Visibility a consultar las API de Adobe Analytics. El tráfico de referencia alineado con las fuentes de LLM se consume a través de esas API.
+Su organización autoriza a Adobe Brand Visibility a consultar las API de Adobe Analytics.El tráfico de referencia alineado con las fuentes de LLM se consume a través de esas API.
 
 P: ¿Con qué frecuencia se actualizan los datos?
 
 Los datos se actualizan **diariamente** (día anterior completo después de que se complete el relleno).
 
-P: ¿Los datos sin procesar en el nivel de visita se almacenan en Adobe Brand Visibility?
+P: ¿Se almacenan los datos sin procesar a nivel de visita en Adobe Brand Visibility?
 
-No. Solo se utilizan métricas **agregadas** para comprender los patrones y tendencias del tráfico.
+No.Solo se utilizan métricas **agregadas** para comprender los patrones y tendencias del tráfico.
 
 P: ¿Se almacenan direcciones URL completas, cadenas de consulta o el contenido de página?
 

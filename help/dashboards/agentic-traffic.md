@@ -16,16 +16,16 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1253
-ht-degree: 96%
+ht-degree: 100%
 
 ---
 
 
 # Tráfico agéntico {#agentic-traffic}
 
-El panel de control Tráfico agéntico muestra cómo los agentes de IA (rastreadores y bots de chat) interactúan con el sitio. Con esta vista puede realizar un seguimiento de la cantidad total de solicitudes y de las métricas generales relacionadas con el rendimiento. También puede ver la distribución del tráfico entre mercados, categorías, páginas y agentes. Los datos que este panel de control utiliza proceden de los registros de CDN, por lo que debe configurar **el reenvío de registros de CDN** para poder mostrar las métricas. También hay filtros personalizables para perfeccionar los datos mostrados. Vaya a **Tráfico agéntico** y seleccione el sitio para el cual desea ver las perspectivas de tráfico reales.
+El panel de control Tráfico agéntico muestra cómo los agentes de IA (rastreadores y bots de chat) interactúan con el sitio. Con esta vista puede realizar un seguimiento de la cantidad total de solicitudes y de las métricas generales relacionadas con el rendimiento. También puede ver la distribución del tráfico entre mercados, categorías, páginas y agentes. Los datos que este panel de control utiliza proceden de los registros de CDN, por lo que debe configurar **el reenvío de registros de CDN** para poder mostrar las métricas. También hay filtros personalizables para perfeccionar los datos mostrados. Vaya a **Tráfico agéntico** y seleccione el sitio para el que desea ver las perspectivas del tráfico agéntico.
 
 ![Tráfico agéntico: selector del sitio (experiencia centrada en la marca)](/help/assets/brand-centric-experience/agentic-traffic-dashboard.png)
 
@@ -42,13 +42,13 @@ Esta página detalla lo siguiente:
 
 Sin **reenvío de registros de CDN**, el panel de control Tráfico agéntico está en blanco. Para ver interacciones reales, debe configurar **Reenvío de registros de CDN**.
 
-Para agregar información de reenvío de registros de CDN, vaya a **Brands Management** y haga clic en la etiqueta **CDN**.
+Puede añadir información de reenvío de registros de CDN accediendo a **Administración de marcas** y haciendo clic en la etiqueta **CDN**.
 
 ![Administración de marcas: reenvío de registros de CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 Para obtener más información sobre el reenvío de registros al utilizar una CDN administrada por el cliente (BYOCDN), consulte [Información general sobre el reenvío de registros BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md)
 
-Adobe Brand Visibility procesa un subconjunto de campos de los registros de CDN. Aunque los nombres de los campos de registro sin procesar varían según el proveedor de CDN, se normalizan y presentan de la siguiente manera:
+Adobe Brand Visibility procesa un subconjunto de campos de los registros de CDN.Aunque los nombres de los campos de registro sin procesar varían según el proveedor de CDN, se normalizan y presentan de la siguiente manera:
 
 * URL (parámetros de ruta y consulta)
 * Agente de usuario

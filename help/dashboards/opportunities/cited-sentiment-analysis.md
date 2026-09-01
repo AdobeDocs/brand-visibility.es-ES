@@ -16,9 +16,9 @@ role_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1032
-ht-degree: 94%
+ht-degree: 100%
 
 ---
 
@@ -43,7 +43,7 @@ Se muestran cuatro métricas clave:
 
 ## Funcionamiento
 
-Adobe Brand Visibility identifica las direcciones URL más citadas que aparecen en las respuestas generadas por IA para las peticiones de datos del conjunto de peticiones de datos del panel de Presencia de marca. Analiza esas páginas en busca de menciones de la marca, opinión, cuota de voz y citas de IA. Compara el rendimiento de su marca con los competidores del mercado, identifica temas recurrentes y genera recomendaciones para abordar las brechas de percepción en las páginas más importantes para los sistemas de IA.
+Adobe Brand Visibility identifica las URL más citadas que aparecen en las respuestas generadas por IA para las indicaciones del conjunto de indicaciones del panel de control Presencia de marca. Analiza esas páginas en busca de menciones de la marca, opinión, cuota de voz y citas de IA. Compara el rendimiento de su marca con los competidores del mercado, identifica temas recurrentes y genera recomendaciones para abordar las brechas de percepción en las páginas más importantes para los sistemas de IA.
 
 Si no se detectan direcciones URL citadas en el conjunto de solicitudes, esta oportunidad no aparecerá en el panel.
 

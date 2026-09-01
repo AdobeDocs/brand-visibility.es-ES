@@ -1,6 +1,6 @@
 ---
 title: Análisis de opinión de YouTube
-description: Descubra cómo Adobe Brand Visibility analiza los vídeos y comentarios de YouTube para mostrar recomendaciones que mejoran la percepción y visibilidad de su marca en los resultados de Búsqueda por IA.
+description: Descubra cómo Adobe Brand Visibility analiza los vídeos y comentarios de YouTube para mostrar recomendaciones que mejoran la percepción y visibilidad de su marca en los resultados de la búsqueda por IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:20.630Z'
 TQID: 'https://experienceleague.adobe.com/qWlMzK13noSQULxakuUKHlDGZ-307yJjGJ4vsru2W6M'
@@ -16,9 +16,9 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1257
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -45,7 +45,7 @@ Analiza su marca en seis dimensiones:
 
 ## Funcionamiento
 
-Adobe Brand Visibility supervisa los vídeos de YouTube citados por los sistemas de IA para buscar indicadores en el conjunto de mensajes del panel de Presencia de marca. Cuando se detectan vídeos citados, analiza esos vídeos y sus comentarios en busca de menciones a la marca, opiniones, la cuota de voz y las citas de IA. Compara el rendimiento de su marca con el de la competencia del mercado y las marcas asociadas, identifica los temas recurrentes que influyen en la opinión y ofrece recomendaciones para subsanar las diferencias de percepción.
+Adobe Brand Visibility supervisa los vídeos de YouTube citados por los sistemas de IA para buscar indicaciones en el conjunto de indicaciones del panel de control Presencia de marca.Cuando se detectan vídeos citados, analiza esos vídeos y sus comentarios en busca de menciones a la marca, opiniones, la cuota de voz y las citas de IA. Compara el rendimiento de su marca con el de la competencia del mercado y las marcas asociadas, identifica los temas recurrentes que influyen en la opinión y ofrece recomendaciones para subsanar las diferencias de percepción.
 
 Si no se citan vídeos de YouTube para las indicaciones del conjunto de indicaciones, esta oportunidad no aparecerá en el panel de control.
 

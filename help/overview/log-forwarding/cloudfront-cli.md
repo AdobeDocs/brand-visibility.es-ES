@@ -21,16 +21,16 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 381
-ht-degree: 82%
+ht-degree: 100%
 
 ---
 
 
 # Reenvío de registros: CloudFront (CLI de AWS) {#log-forwarding-cloudfront-cli}
 
-En esta página se explica con detalle cómo reenviar registros de CDN de CloudFront al bloque S3 de Adobe para la recopilación de datos de tráfico agéntico. Utilizará la página de configuración de CDN de Adobe Brand Visibility para incorporarse a Adobe Brand Visibility. Una vez completado el proceso de incorporación, siga los pasos que se indican en esta página para configurar el reenvío de registros mediante la [Interfaz de línea de comandos de AWS](https://aws.amazon.com/cli/) en el [Paso 2](#step-2-cli).
+En esta página se explica con detalle cómo reenviar registros de CDN de CloudFront al bloque S3 de Adobe para la recopilación de datos de tráfico agéntico. Utilizará la página de configuración de CDN de Adobe Brand Visibility para incorporarse a Adobe Brand Visibility.Una vez completado el proceso de incorporación, siga los pasos que se indican en esta página para configurar el reenvío de registros mediante la [Interfaz de línea de comandos de AWS](https://aws.amazon.com/cli/) en el [Paso 2](#step-2-cli).
 
 >[!NOTE]
 >
@@ -38,9 +38,9 @@ En esta página se explica con detalle cómo reenviar registros de CDN de CloudF
 
 ## Paso 1: Incorporación en Adobe Brand Visibility {#step-1}
 
-En la página de Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/):
+En la página Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/):
 
-1. Vaya a **Gestión de marcas**.
+1. Vaya a **Administración de marcas**.
 
 1. Haga clic en la etiqueta **CDN**.
 
@@ -156,4 +156,4 @@ aws logs create-delivery \
   --record-fields 'date' 'time' 'x-edge-location' 'cs-method' 'cs(Host)' 'cs-uri-stem' 'sc-status' 'cs(Referer)' 'cs(User-Agent)' 'time-to-first-byte' 'sc-content-type' 'x-host-header'
 ```
 
-&lt;!—Alinee `--record-fields` y `--s3-delivery-configuration` con la lista de campos y el sufijo de ruta que se muestra en la página de configuración de CDN de Adobe Brand Visibility si cambian los valores de la documentación o del producto.—>
+&lt;!--Alinee `--record-fields` y `--s3-delivery-configuration` con la lista de campos y el sufijo de ruta que se muestra en la página de configuración de CDN de Adobe Brand Visibility si cambian la documentación o los valores del producto.-->

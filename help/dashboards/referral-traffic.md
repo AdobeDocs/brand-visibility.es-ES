@@ -17,9 +17,9 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
 source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 741
-ht-degree: 92%
+ht-degree: 100%
 
 ---
 
@@ -38,7 +38,7 @@ Vaya al **Tráfico de referencia** y seleccione el sitio cuyas perspectivas del 
 <!-- -->
 
 >[!NOTE]
->También puede conectar **Customer Journey Analytics** (CJA) para rellenar la ficha **Impacto en la empresa**, una vez que CJA se haya habilitado para su organización. Consulte [Integración de Customer Journey Analytics](/help/dashboards/customer-journey-analytics-integration.md) para obtener más información.
+>También puede conectar **Customer Journey Analytics** (CJA) para rellenar la pestaña **Impacto comercial**, una vez que CJA se haya habilitado para su organización.Consulte [Integración de Customer Journey Analytics](/help/dashboards/customer-journey-analytics-integration.md) para obtener más información.
 
 <!-- ![Referral Page](/help/dashboards/assets/referral-traffic.png)-->
 
@@ -85,7 +85,7 @@ Después de seleccionar el filtro deseado, haga clic en **Aplicar filtros** para
 
 El panel de control resalta el rendimiento general de la referencia al mostrar métricas clave, entre ellas, las siguientes:
 
-* **Tráficos de referencia de LLM**: El tráfico total de usuarios humanos que hicieron clic en vínculos de citas en respuestas generadas por IA.
+* **Tráfico de referencia de LLM**: tráfico total de usuarios humanos que hicieron clic en vínculos de citas en las respuestas generadas por IA.
 * **Tasa de consentimiento**: porcentaje de visitantes que aceptan una indicación de consentimiento.
 * **Porcentaje de rechazo**: el porcentaje de sesiones de fuentes de referencia que no tuvieron evento de participación.
 

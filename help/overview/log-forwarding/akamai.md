@@ -1,6 +1,6 @@
 ---
 title: 'Reenvío de registros: Akamai'
-description: Aprenda a reenviar registros de CDN de Akamai al bloque S3 de Adobe para la recopilación de datos de tráfico auténtico en Adobe Brand Visibility.
+description: Aprenda a reenviar registros de CDN de Akamai al bloque S3 de Adobe para la recopilación de datos del tráfico agéntico en Adobe Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:40:31.728Z'
 TQID: 'https://experienceleague.adobe.com/I-FHVzjiUvTwncGnfR2aAV2lOgtyltvac8aRN5LEQoE'
@@ -19,22 +19,22 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 624
-ht-degree: 65%
+ht-degree: 100%
 
 ---
 
 
 # Reenvío de registros: Akamai {#log-forwarding-akamai}
 
-Esta página se explica cómo reenviar registros de CDN de Akamai al bloque S3 de Adobe para la recopilación de datos del tráfico agéntico. Utilizará la página de configuración de CDN de Adobe Brand Visibility para incorporarse a Adobe Brand Visibility. Una vez completado el proceso de incorporación, siga los pasos que se indican en esta página para configurar el reenvío de registros en el Panel de control de Akamai.
+Esta página se explica cómo reenviar registros de CDN de Akamai al bloque S3 de Adobe para la recopilación de datos del tráfico agéntico. Utilizará la página de configuración de CDN de Adobe Brand Visibility para incorporarse a Adobe Brand Visibility.Una vez completado el proceso de incorporación, siga los pasos que se indican en esta página para configurar el reenvío de registros en el Panel de control de Akamai.
 
 ## Paso 1: Incorporación en Adobe Brand Visibility {#step-1}
 
-En la página de Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/):
+En la página de Adobe Brand Visibility, [https://abv.adobe.com/](https://abv.adobe.com/):
 
-1. Vaya a **Gestión de marcas**.
+1. Vaya a **Administración de marcas**.
 
 1. Haga clic en la etiqueta **CDN**.
 
@@ -62,9 +62,9 @@ En el panel de control de Akamai [https://control.akamai.com/](https://control.a
 
 ## Paso 3: Elegir parámetros de datos {#step-3}
 
-Después de crear la secuencia, en el panel de control de Akamai, haga clic en **Siguiente** para continuar con la pestaña **Conjuntos de datos**. Siga los pasos de la documentación oficial de Akamai para elegir los [parámetros de datos](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters). Se necesitarán los siguientes campos de la configuración de Adobe Brand Visibility:
+Después de crear el flujo, en el panel de control de Akamai, haga clic en **Siguiente** para continuar hasta la pestaña **Conjuntos de datos**. Siga los pasos de la documentación oficial de Akamai para elegir los [parámetros de datos](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters). Se necesitarán los siguientes campos de la configuración de Adobe Brand Visibility:
 
-![Campos de configuración de Adobe Brand Visibility](/help/overview/assets/log-forwarding/akamai/akamai-llmo-config-fields.png)
+![Campos de la configuración de Adobe Brand Visibility](/help/overview/assets/log-forwarding/akamai/akamai-llmo-config-fields.png)
 
 La asignación debe ser la siguiente:
 
@@ -109,11 +109,11 @@ Después de crear los flujos de datos y elegir los parámetros, debe configurar 
 
 1. En **Destino**, seleccione **S3**.
 2. En **Nombre**, escriba una descripción legible en lenguaje natural para el destino.
-3. En **Bucket**, copie **Bucket Name** de la página de configuración de Adobe Brand Visibility.
+3. En **bloque**, copie el **Nombre del bloque** de la página de configuración de Adobe Brand Visibility.
 
    ![Nombre del bloque](/help/overview/assets/log-forwarding/common/bucket-name.png)
 
-4. En **Ruta de la carpeta**, copie la **ruta** de la página de configuración de Adobe Brand Visibility.
+4. En **Ruta de la carpeta**, copie la **Ruta** de la página de configuración de Adobe Brand Visibility.
 
    ![Configuración de ruta](/help/overview/assets/log-forwarding/akamai/akamai-path-config.png)
 
@@ -121,7 +121,7 @@ Después de crear los flujos de datos y elegir los parámetros, debe configurar 
 
    <!--![Region](/help/overview/assets/log-forwarding/common/region.png)-->
 
-6. En **Access key ID** y **Secret access key**, copie ambos valores de la página de configuración de Adobe Brand Visibility.
+6. En **Identificador de clave de acceso** y **Clave de acceso secreta**, copie ambos valores de la página de configuración de Adobe Brand Visibility.
 
    ![Claves de acceso](/help/overview/assets/log-forwarding/common/access-keys.png)
 
@@ -129,13 +129,13 @@ Después de crear los flujos de datos y elegir los parámetros, debe configurar 
 
 8. En el menú **Opciones de envío**, edite el campo **Nombre de archivo** de la siguiente manera:
 
-   a. Cambie el **prefijo**. Copie el valor de la página de configuración de Adobe Brand Visibility bajo **Prefijo del archivo de registro**:
+   a. Cambie el **prefijo**. Copie el valor de la página de configuración de Adobe Brand Visibility en **Prefijo de archivo de registro**:
 
    ```
    {%Y}-{%m}-{%d}T{%H}:{%M}:{%S}.000
    ```
 
-   b. Cambie el **sufijo**. Copie el valor de la página de configuración de Adobe Brand Visibility en **Sufijo de archivo de registro**.
+   b. Cambie el **sufijo**. Copie el valor de la página de configuración de Adobe Brand Visibility en **Sufijo del archivo de registro**.
 
 9. Cambie la **Frecuencia de inserción**. Copie el valor de la página de configuración de Adobe Brand Visibility en **Intervalo de registro**.
 

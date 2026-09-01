@@ -1,6 +1,6 @@
 ---
 title: Errores del tráfico agéntico
-description: Descubra cómo Adobe Brand Visibility detecta los errores HTTP que encuentran los agentes de IA que rastrean por el sitio y cómo corregirlos para mejorar la accesibilidad del contenido y la visibilidad de la IA.
+description: Descubra cómo Adobe Brand Visibility detecta los errores HTTP que encuentran los agentes de IA al rastrear su sitio y cómo corregirlos para mejorar la accesibilidad del contenido y la visibilidad de la IA.
 feature: Opportunities
 autotag-review: '2026-07-15T17:28:13.287Z'
 TQID: 'https://experienceleague.adobe.com/PWMllnv-p7VBlmv6bZ8jUQtLPSGW3jMH3RuikgyRKKw'
@@ -20,9 +20,9 @@ topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1052
-ht-degree: 81%
+ht-degree: 100%
 
 ---
 
@@ -48,11 +48,11 @@ La oportunidad también presenta dos métricas clave para cada tipo de error:
 
 ## Funcionamiento
 
-Adobe Brand Visibility consulta los registros de CDN a través de Athena para identificar las direcciones URL que devuelven códigos de estado 404, 403 o 5xx a los agentes de usuario del agente de IA. Los agentes de usuario incluyen ChatGPT, Claude, Perplexity y Gemini. Se analizan y clasifican hasta 500 direcciones URL por auditoría según el volumen de tráfico. La auditoría se ejecuta semanalmente de forma predeterminada.
+Adobe Brand Visibility consulta los registros de CDN a través de Athena para identificar las URL que devuelven códigos de estado 404, 403 o 5xx a los agentes de usuario del agente de IA. Los agentes de usuario incluyen ChatGPT, Claude, Perplexity y Gemini. Se analizan y clasifican hasta 500 direcciones URL por auditoría según el volumen de tráfico. La auditoría se ejecuta semanalmente de forma predeterminada.
 
-Las direcciones URL se validan antes de mostrarse para filtrar los falsos positivos y los datos obsoletos. Adobe Brand Visibility vuelve a probar cada URL para confirmar su estado actual y compara las respuestas del agente de IA con las respuestas del navegador humano para identificar problemas específicos del rastreador.
+Las direcciones URL se validan antes de mostrarse para filtrar los falsos positivos y los datos obsoletos. Adobe Brand Visibility vuelve a probar cada URL para confirmar su estado actual y compara las respuestas del agente de IA con las respuestas del explorador humano para identificar problemas específicos del rastreador.
 
-Para los **errores 404**, las sugerencias funcionan con tecnología de IA. Como tal, Adobe Brand Visibility analiza la estructura y el contenido de la URL dañada para recomendar URL alternativas que preserven la intención del usuario, junto con una puntuación de confianza y un motivo que explique la recomendación.
+Para los **errores 404**, las sugerencias funcionan con tecnología de IA.Como tal, Adobe Brand Visibility analiza la estructura y el contenido de la URL dañada para recomendar URL alternativas que preserven la intención del usuario, junto con una puntuación de confianza y un motivo que explique la recomendación.
 
 Para los errores **403 y 5xx**, las sugerencias se basan en plantillas y ofrecen directrices específicas para cada tipo de error.
 
@@ -118,7 +118,7 @@ Algunas configuraciones de seguridad o de control de acceso pueden bloquear el a
 
 **¿Cómo se filtran los falsos positivos?**
 
-Adobe Brand Visibility vuelve a probar las direcciones URL para confirmar su estado actual antes de mostrarlas como sugerencias y compara las respuestas del agente de IA con las respuestas del explorador humano para identificar problemas específicos del rastreador. No se muestran las direcciones URL que ya no devuelven errores.
+Adobe Brand Visibility vuelve a probar las URL para confirmar su estado actual antes de mostrarlas como sugerencias y compara las respuestas del agente de IA con las respuestas del explorador humano para identificar problemas específicos del rastreador.No se muestran las direcciones URL que ya no devuelven errores.
 
 **¿Con qué frecuencia se actualiza el análisis?**
 
@@ -126,4 +126,4 @@ La auditoría se ejecuta semanalmente de forma predeterminada, extrayendo datos 
 
 **¿Qué agentes de IA se monitorizan?**
 
-Adobe Brand Visibility supervisa las respuestas de error de todos los patrones de agente de usuario del agente de IA detectados, incluidos los rastreadores ChatGPT, Claude, Perplexity y Gemini.
+Adobe Brand Visibility monitoriza las respuestas de error de todos los patrones de agente de usuario del agente de IA detectados, incluidos los rastreadores ChatGPT, Claude, Perplexity y Gemini.

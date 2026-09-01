@@ -27,29 +27,29 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1488
-ht-degree: 68%
+ht-degree: 100%
 
 ---
 
-# Prácticas recomendadas para configurar categorías, temas, indicadores y otras marcas para realizar el seguimiento
+# Prácticas recomendadas para configurar categorías, temas, indicaciones y otras marcas que seguir
 
-En esta sección se describen las prácticas recomendadas para decidir cómo desea configurar las categorías, los temas, los mensajes y otras marcas que se van a rastrear. Además, incluye información sobre la biblioteca de indicaciones del sector, que Adobe desarrolló con una amplia investigación con expertos del sector.
+En esta sección se describen las prácticas recomendadas para decidir cómo desea configurar las categorías, los temas, las indicaciones y otras marcas que seguir.Además, incluye información sobre la biblioteca de indicaciones del sector, que Adobe desarrolló con una amplia investigación con expertos del sector.
 
-Esta configuración es un primer paso vital. Lo que decida ahora determina cómo se adapta la información a su contexto empresarial. Cualquier cambio en las categorías en el futuro restablecerá los datos históricos.
+Esta configuración es un primer paso fundamental. Lo que decida ahora determina cómo se adapta la información a su contexto empresarial. Cualquier cambio en las categorías en el futuro restablecerá los datos históricos.
 
-En el tablero de [[!UICONTROL Brands Management]](/help/dashboards/customer-configuration.md) se define cómo se supervisa y analiza la marca en la plataforma del optimizador LLM.
+En el panel de control [[!UICONTROL Configuración de marcas]](/help/dashboards/customer-configuration.md) se define cómo se monitoriza y analiza su marca dentro de la plataforma de LLM Optimizer.
 
-Aquí puede personalizar categorías (como unidades de negocio o líneas de productos), rastrear otras marcas y agregar alias de mención de la marca para capturar todas las variaciones de su marca en los mensajes. Esta configuración garantiza que la plataforma adapte las perspectivas a su contexto empresarial, lo que permite una visibilidad precisa, el tráfico y el análisis de oportunidades.
+Aquí puede personalizar categorías (como unidades de negocio o líneas de productos), realizar un seguimiento de otras marcas y añadir alias de mención de la marca para capturar todas las variaciones de su marca en las indicaciones.Esta configuración garantiza que la plataforma adapte las perspectivas a su contexto empresarial, lo que permite una visibilidad precisa, tráfico y análisis de oportunidades.
 
-De forma predeterminada, cada organización comienza con una marca activa y marcas sugeridas adicionales para elegir.
+De forma predeterminada, cada organización empieza con una marca activa y marcas sugeridas adicionales entre las que elegir.
 
-![Administración de marcas - navegación por la aplicación (experiencia centrada en la marca)](/help/assets/brand-centric-experience/llmo-app-shell.png)
+![Administración de marcas: navegación por las aplicaciones (experiencia centrada en las marcas)](/help/assets/brand-centric-experience/llmo-app-shell.png)
 
-![Administración de marcas - información general de configuración](/help/assets/brand-centric-experience/brands-management-configuration.png)
+![Administración de marcas: información general sobre la configuración](/help/assets/brand-centric-experience/brands-management-configuration.png)
 
-Para configurar temas y mensajes para una marca específica, use el panel **Biblioteca de mensajes**.
+Para configurar los temas y las indicaciones de una marca específica, utilice el panel de control **Biblioteca de indicaciones**.
 
 <!-- Add link to Prompt Library page when available-->
 
@@ -61,17 +61,17 @@ Para empezar a utilizar indicaciones y temas, Adobe ha creado una biblioteca de 
 
 Para usar la biblioteca de indicaciones del sector, haga lo siguiente:
 
-1. Vaya al panel **Biblioteca de mensajes**.
-1. Seleccione **Descargar biblioteca de mensajes** para descargar el archivo de biblioteca de Adobe Brand Visibility.
+1. Vaya al panel de control **Biblioteca de indicaciones**.
+1. Seleccione **Descargar Biblioteca de indicaciones** para descargar el archivo de la biblioteca de Adobe Brand Visibility.
 1. Revise los **temas** e **indicaciones** sugeridas para la industria de su marca en la pestaña correspondiente y elija las opciones que sean más relevantes.
 1. Revise la **columna fase de Recorrido del cliente** para ver las opciones de solicitud en todo el ciclo de vida del cliente (por ejemplo, la detección para la conversión a retención). La fase inicial/parte superior de las indicaciones de embudo son de alta prioridad, pero también hay que tener en cuenta las opciones de fase posterior para fomentar la retención, habilitar la asistencia al cliente, etc.
-1. Modifique los temas o las indicaciones según sea necesario para lograr los objetivos y las metas antes de cargar los temas y las indicaciones en Adobe Brand Visibility (por ejemplo, añada el nombre de su marca/producto o la terminología propia de la marca). Los indicadores se pueden agregar a Adobe Brand Visibility manualmente o mediante carga masiva mediante la plantilla *.csv* proporcionada.
+1. Modifique los temas o las indicaciones según sea necesario para lograr los objetivos y las metas antes de cargar los temas y las indicaciones en Adobe Brand Visibility (por ejemplo, añada el nombre de su marca/producto o la terminología coherente con la marca). Las indicaciones se pueden añadir a Adobe Brand Visibility manualmente o con la carga masiva mediante la plantilla *.csv* proporcionada.
 
 <!--![Industry prompt library download](/help/assets/best-practices/download-prompts.png) - add screenshot to steps-->
 
 >[!TIP]
 >
-> Utilice una combinación de indicadores específicos del dominio recomendados por Adobe Brand Visibility durante la configuración inicial y la Biblioteca de indicadores del sector para depurar la estrategia de mensajes.
+> Utilice una combinación de indicaciones específicas del dominio recomendadas por Adobe Brand Visibility durante la configuración inicial y la Biblioteca de indicaciones de la industria para depurar la estrategia de indicaciones.
 
 ### Fundación de investigación de la biblioteca de indicaciones
 
@@ -83,11 +83,11 @@ La biblioteca de indicaciones del sector se desarrolló a través de una iniciat
 
 Temas principales buscados por clientes en todos los sectores:
 
-* **Automático:** Resolución de problemas de automóviles, comparación de vehículos y financiación/leasing
+* **Automóvil:** resolución de problemas de automóviles, comparación de vehículos y financiación/leasing.
 * **Servicios financieros:** investigación de productos financieros.
-* **Atención médica:** Busca síntomas o problemas de salud, compara opciones de tratamiento y comprende los resultados de laboratorio o los términos médicos
-* **Telecomunicaciones:** Comparar planes, términos y promociones de contrato y comprobar el servicio en el área local
-* **Viajes en avión:** Prepararse para un viaje, e investigar y reservar viajes
+* **Atención médica:** búsqueda de síntomas o problemas de salud, comparación de opciones de tratamiento, comprensión de los resultados de laboratorio o los términos médicos.
+* **Telecomunicaciones:** comparación de planes, condiciones y promociones de contratos, comprobación del servicio en el área local.
+* **Viajes:** preparación, investigación y reserva de viajes.
 
 Tendencias del cliente en la búsqueda por IA y comportamiento de las indicaciones en las herramientas LLM:
 
@@ -121,7 +121,7 @@ La forma de decidir cómo se configuran las categorías se basa en una pregunta:
 
 <!--How do you pick a region? Or is that handled differently?-->
 
-![Agregando categorías en Adobe Brand Visibility](/help/assets/best-practices/create-category1.png)
+![Incorporación de categorías en Adobe Brand Visibility](/help/assets/best-practices/create-category1.png)
 
 >[!IMPORTANT]
 >
@@ -158,11 +158,11 @@ A la hora de decidir los temas, desea crear una lista breve y sencilla (entre 6 
 * Contacto de atención al cliente
 * Corporativo/noticias (si realmente lo necesita)
 
-![Agregando temas en Adobe Brand Visibility](/help/assets/best-practices/add-new-topic1.png)
+![Incorporación de temas en Adobe Brand Visibility](/help/assets/best-practices/add-new-topic1.png)
 
 A la hora de crear la lista, tenga en cuenta lo siguiente:
 
-* ¿Puede alguien entender el tema en 5 segundos a partir del texto del mensaje? Si no es así, cambie el nombre o simplifíquelo.
+* ¿Puede alguien comprender el tema en cinco segundos a partir del texto de la indicación?Si no es así, cambie el nombre o simplifíquelo.
 * ¿La corrección de diferentes temas será responsabilidad de un equipo? Si es así, ha elegido temas útiles.
 
 <!-- Last bullet point does not make sense. Clarification needed. Also not sure what is meant by "editor"?-->
@@ -175,7 +175,7 @@ Algunas sugerencias útiles adicionales:
 >[!IMPORTANT]
 >
 > * Mantenga los temas basados en intenciones, no en la organización.
-> * No agregue categorías/filtros para marcas/no marcas/zonas geográficas, ya que puede filtrar específicamente para esto en el panel **[!UICONTROL Presencia de marca]**.
+> * No añada categorías o filtros para marcas/no marcas/zonas geográficas, ya que puede filtrar específicamente por esto en el panel de control **[!UICONTROL Presencia de marca]**.
 > * Los temas se distribuyen en varias categorías. **No puede** definir temas únicos para cada categoría.
 > * **Puede** haber una sola indicación en varios temas o categorías.
 
@@ -193,16 +193,16 @@ Prácticas recomendadas para las indicaciones:
 
 >[!TIP]
 >
->* Puede utilizar herramientas como Adobe Brand Visibility y la consola de búsqueda de Google con filtros regex para identificar estructuras de preguntas comunes (por ejemplo, &quot;cómo&quot;, &quot;qué&quot;, &quot;cuándo&quot;, &quot;dónde&quot;) y averiguar las indicaciones que utilizan los visitantes para visitar el sitio.
+>* Puede utilizar herramientas como Adobe Brand Visibility y Google Search Console con filtros de expresiones regulares (regex) para identificar las estructuras de preguntas comunes (por ejemplo, “cómo”, “qué”, “cuándo”, “dónde”) y descubrir qué términos utilizan las personas al visitar su sitio web.
 >* Para saber qué indicaciones son relevantes para su sitio/marca, utilizar los datos de búsqueda del sitio, las preguntas frecuentes en las páginas de resultados de los motores de búsqueda o incluso preguntar directamente a los bots de chat de LLM qué preguntas podrían hacer los clientes sobre su marca.
 
 ## Prácticas recomendadas para el seguimiento de otras marcas
 
-El seguimiento de otras marcas le permite supervisar la visibilidad y las menciones de las respuestas de LLM en busca de preguntas y temas importantes para su empresa.
+Realizar un seguimiento de otras marcas le permite monitorizar la visibilidad y las menciones en las respuestas de LLM en busca de indicaciones y temas que son importantes para su empresa.
 
-[!UICONTROL **Otras marcas para rastrear**] está disponible en **Administración de marcas** > **Seguimiento de mercados** y le permite agregar otras, incluyendo competidores, para rastrear su visibilidad en preguntas y temas específicos.
+[!UICONTROL **Otras marcas que rastrear**] está disponible en **Administración de marcas** > **Seguimiento del mercado** y le permite añadir otras, incluyendo competidores, para seguir su visibilidad en indicaciones y temas específicos.
 
-Con otras marcas que rastrear, puede ver con qué frecuencia se mencionan otras marcas junto con su marca en diferentes regiones y categorías y comparar su visibilidad con la suya propia.
+Con el seguimiento de otras marcas, puede descubrir con qué frecuencia se mencionan estas junto con su marca en diferentes regiones y categorías y comparar su visibilidad con la suya propia.
 
 >[!TIP]
 >
@@ -210,7 +210,7 @@ Con otras marcas que rastrear, puede ver con qué frecuencia se mencionan otras 
 
 ## Más información
 
-* [Administración de marcas](/help/dashboards/customer-configuration.md) es donde configuras tus categorías y otras marcas para que las rastreen.
-* [Biblioteca de mensajes](/help/dashboards/customer-configuration.md) es donde se configuran los temas y mensajes.
-* [Prácticas recomendadas de Adobe Brand Visibility](/help/tutorials/best-practices.md) describe las prácticas recomendadas en la optimización de LLM
+* [Administración de marcas](/help/dashboards/customer-configuration.md) es donde configura sus categorías y otras marcas que rastrear.
+* [Biblioteca de indicaciones](/help/dashboards/customer-configuration.md) es donde se configuran los temas y las indicaciones.
+* [Prácticas recomendadas en Adobe Brand Visibility](/help/tutorials/best-practices.md) describe las prácticas recomendadas en la optimización de LLM
 

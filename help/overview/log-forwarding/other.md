@@ -1,6 +1,6 @@
 ---
 title: 'Reenvío de registros: otros (carga manual)'
-description: Obtenga información sobre cómo cargar manualmente registros de CDN al bloque S3 de Adobe para la recopilación de datos de tráfico auténtico en Adobe Brand Visibility cuando se utiliza un proveedor de CDN no compatible.
+description: Aprenda a cargar manualmente registros de CDN al bloque S3 de Adobe para la recopilación de datos de tráfico agéntico en Adobe Brand Visibility cuando utilice un proveedor de CDN no compatible.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T18:08:55.588Z'
 TQID: 'https://experienceleague.adobe.com/tuB95AJnFbB4O0o2BYHiRP-W0RTxzMeMLNg-5OjF-8s'
@@ -21,16 +21,16 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 674
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
 
 # Reenvío de registros: otros (carga manual) {#log-forwarding-other}
 
-El método de aprovisionamiento **Other BYOCDN** es una opción global para los clientes que desean proporcionar registros de CDN a Adobe Brand Visibility cuando:
+El método de aprovisionamiento **Otro BYOCDN** es una opción general para los clientes que desean proporcionar registros de CDN a Adobe Brand Visibility cuando:
 
 - Se prefieren **cargas manuales**: por ejemplo, los equipos operativos exportan los registros y los cargan periódicamente.
 - Se utilizan **procesos automatizados ad hoc**: scripts únicos, exportaciones programadas, trabajos sin servidor.
@@ -42,7 +42,7 @@ Este método imita el modelo de “reenvío continuo”: los registros se genera
 
 En [Adobe Brand Visibility](https://abv.adobe.com/):
 
-1. Vaya a **Gestión de marcas**.
+1. Vaya a **Administración de marcas**.
 
 1. Haga clic en la etiqueta **CDN**.
 

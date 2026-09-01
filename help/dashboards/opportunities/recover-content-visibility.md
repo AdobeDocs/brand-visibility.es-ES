@@ -1,6 +1,6 @@
 ---
 title: Recuperar visibilidad del contenido
-description: Descubra cómo Adobe Brand Visibility identifica las páginas en las que se oculta contenido crítico a los agentes de IA y cómo recuperar esa visibilidad mediante la optimización basada en Edge.
+description: Aprenda cómo Adobe Brand Visibility identifica las páginas donde el contenido crítico está oculto a los agentes de IA y cómo recuperar esa visibilidad mediante la optimización basada en Edge.
 feature: Opportunities
 autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
@@ -18,9 +18,9 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 933
-ht-degree: 87%
+ht-degree: 100%
 
 ---
 
@@ -45,9 +45,9 @@ Esta oportunidad se puede optimizar utilizando[Optimizar en Edge](/help/dashboar
 
 ## Funcionamiento
 
-Adobe Brand Visibility analiza las páginas comparando lo que los agentes de IA pueden acceder con lo que realmente está presente en la página. Las páginas que reciben mucho tráfico de agentes pero tienen poca visibilidad del contenido se muestran en la tabla **URL con sugerencias**, priorizadas por volumen de tráfico agéntico.
+Adobe Brand Visibility analiza sus páginas comparando a qué tienen acceso los agentes de IA con lo que realmente está presente en la página. Las páginas que reciben mucho tráfico de agentes pero tienen poca visibilidad del contenido se muestran en la tabla **URL con sugerencias**, priorizadas por volumen de tráfico agéntico.
 
-Para cada URL afectada, Adobe Brand Visibility proporciona:
+Para cada URL afectada, Adobe Brand Visibility proporciona lo siguiente:
 
 - **Análisis de IA**: una descripción del contenido que falta y por qué es importante para la citabilidad del LLM, junto con una lista de referencias de contenido que podrían recuperarse
 - **Visibilidad del contenido**: el porcentaje de contenido actualmente visible para los agentes de IA en dicha página
@@ -95,15 +95,15 @@ La mayoría de los sitios web modernos utilizan JavaScript para cargar el conten
 
 **¿Esta optimización afectará a mis visitantes humanos o a los bots de SEO?**
 
-No. Optimizar en Edge está pensado únicamente para los agentes de usuario de IA. Los visitantes humanos y los bots de SEO reciben la página original exactamente como antes, sin cambios en su experiencia ni en el rendimiento.
+No.Optimizar en Edge está pensado únicamente para los agentes de usuario de IA. Los visitantes humanos y los bots de SEO reciben la página original exactamente como antes, sin cambios en su experiencia ni en el rendimiento.
 
 **¿Necesito cambiar mi CMS o involucrar a los desarrolladores?**
 
-No. La optimización se aplica en el perímetro de la CDN y no requiere cambios de creación, despliegues de código ni la participación de desarrolladores. Una vez incorporado para optimizar en Edge, puede implementar y revertir los cambios en minutos directamente desde la interfaz de Adobe Brand Visibility.
+No.La optimización se aplica en el perímetro de la CDN y no requiere cambios de creación, despliegues de código ni la participación de desarrolladores. Una vez que se haya incorporado a Optimizar en Edge, podrá implementar y restablecer cambios en cuestión de minutos directamente desde la interfaz de Adobe Brand Visibility.
 
 **¿Qué sucede si el contenido de mi página cambia después de la implementación?**
 
-Para la Visibilidad del contenido de recuperación, Adobe Brand Visibility utiliza la configuración de TTL de caché baja para que cualquier actualización de contenido en el sitio déclencheur una actualización en cuestión de minutos. Los agentes de IA siempre recibirán la versión más actualizada de su contenido.
+Para recuperar la visibilidad del contenido de recuperación, Adobe Brand Visibility utiliza una configuración de TTL de la caché bajo para que cualquier actualización del contenido en el sitio desencadene una actualización en cuestión de minutos.Los agentes de IA siempre recibirán la versión más actualizada de su contenido.
 
 **¿Cómo empiezo a utilizar Optimizar en Edge?**
 

@@ -1,6 +1,6 @@
 ---
-title: Información general de Adobe Brand Visibility
-description: Obtenga información sobre cómo Adobe Brand Visibility aumenta la visibilidad de la marca en la búsqueda impulsada por IA. Realice un seguimiento de menciones, citas y datos. Empiece a optimizar hoy mismo para mejorar la participación y la influencia.
+title: Información general sobre Adobe Brand Visibility
+description: Obtenga información sobre cómo Adobe Brand Visibility aumenta la visibilidad de la marca en la búsqueda basada en la IA.Realice un seguimiento de menciones, citas y datos. Empiece a optimizar hoy mismo para mejorar la participación y la influencia.
 autotag-review: '2026-07-15T18:01:55.084Z'
 TQID: 'https://experienceleague.adobe.com/CLacB5dkUfEGpogS6f79CflqoSXpUtJmYLHmj53M2bs'
 product_v2:
@@ -16,30 +16,30 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 512
-ht-degree: 67%
+ht-degree: 100%
 
 ---
 
 
-# Información general de Adobe Brand Visibility
+# Información general sobre Adobe Brand Visibility
 
 Esta página detalla lo siguiente:
 
-* [¿Qué es Adobe Brand Visibility?](#what-is-adobe-brand-visibility)
-* [Qué son las funciones de Adobe Brand Visibility](#what-are-adobe-brand-visibility-capabilities)
-* [Por qué la optimización de LLM es importante para su marca](#why-llm-optimization-matters-for-your-brand)
-* [Quién debe utilizar Adobe Brand Visibility](#who-should-use-adobe-brand-visibility)
-* [Qué puedo hacer con Adobe Brand Visibility](#what-can-i-do-with-adobe-brand-visibility)
+* [Qué es Adobe Brand Visibility.](#what-is-adobe-brand-visibility)
+* [Qué son las funciones de Adobe Brand Visibility.](#what-are-adobe-brand-visibility-capabilities)
+* [Por qué la optimización de LLM es importante para su marca.](#why-llm-optimization-matters-for-your-brand)
+* [Quién debe utilizar Adobe Brand Visibility.](#who-should-use-adobe-brand-visibility)
+* [Qué puedo hacer con Adobe Brand Visibility.](#what-can-i-do-with-adobe-brand-visibility)
 
 ## ¿Qué es Adobe Brand Visibility?
 
-Adobe Brand Visibility es una aplicación de IA generativa para la optimización del motor generativo (también denominada optimización del motor de respuesta), diseñada para ayudar a las marcas a mejorar su visibilidad, precisión e influencia en entornos de búsqueda impulsados por IA. Proporciona datos sobre la presencia de marca en respuestas generadas por IA, ofrece recomendaciones de contenido prescriptivo y automatiza las correcciones de la optimización.
+Adobe Brand Visibility es una aplicación basada en la IA generativa para la optimización del motor generativo (también denominada optimización del motor de respuesta), diseñada para ayudar a las marcas a mejorar su visibilidad, precisión e influencia en entornos de búsqueda basados en la IA.Proporciona datos sobre la presencia de marca en las respuestas generadas por IA, ofrece recomendaciones de contenido prescriptivo y automatiza las correcciones de la optimización.
 
-## ¿Qué son las capacidades de Adobe Brand Visibility?
+## ¿Cuáles son las capacidades de Adobe Brand Visibility?
 
-Adobe Brand Visibility ofrece un conjunto de herramientas diseñadas para la optimización generativa del motor:
+Adobe Brand Visibility ofrece un conjunto de herramientas diseñadas para la optimización del motor generativo:
 
 * Medir la visibilidad de la marca: realice un seguimiento de cuándo, dónde y con qué frecuencia aparece su marca en los resultados de la búsqueda con tecnología de IA, con una puntuación de visibilidad clara para realizar comparaciones.
 * Competidores de referencia: compare la cuota de voz y la presencia de su marca con la de sus competidores en motores generativos.
@@ -47,7 +47,7 @@ Adobe Brand Visibility ofrece un conjunto de herramientas diseñadas para la opt
 * Rastrear el impacto del tráfico: monitorice tanto el tráfico agéntico (Asistente de IA) como el tráfico de referencia hacia sus propiedades, vinculando la visibilidad con la participación.
 * Habilitar la colaboración en equipo: comparta paneles de control, asigne propietarios y alinee objetivos entre equipos de marketing, SEO y comunicaciones.
 
-## Por qué la optimización de LLM es importante para su marca
+## Por qué la optimización de LLM es importante para su marca.
 
 * Las respuestas generadas por IA están remodelando el descubrimiento de los consumidores.
 * Adobe Brand Visibility garantiza que su marca sea visible, precisa e influyente en estos entornos.
@@ -56,7 +56,7 @@ Adobe Brand Visibility ofrece un conjunto de herramientas diseñadas para la opt
 
 ## ¿Quién debe utilizar Adobe Brand Visibility?
 
-La optimización del motor generativo es interfuncional por naturaleza. Adobe Brand Visibility está diseñado con esta lente para las diferentes personas que se enumeran a continuación:
+La optimización del motor generativo es interfuncional por naturaleza. Adobe Brand Visibility se ha diseñado con esta perspectiva para las diferentes personas que se enumeran a continuación:
 
 * **Directores de marketing**: miden la visibilidad de la marca y la eficacia de las campañas en la búsqueda por IA.
 * **Analistas de SEO**: rastrean menciones de la marca, citas y otros datos para informar sobre la estrategia de contenido.
@@ -67,10 +67,10 @@ La optimización del motor generativo es interfuncional por naturaleza. Adobe Br
 Con Adobe Brand Visibility, puede:
 
 **Medir la visibilidad de la marca**: realice un seguimiento de cuándo, dónde y con qué frecuencia se menciona su marca en los resultados de la búsqueda con tecnología de IA. Supere las conjeturas con una puntuación de visibilidad clara que pueda comparar a lo largo del tiempo.
-**Competidores de Benchmark** - Vea cómo su marca se enfrenta a la competencia en motores generativos. Identifique las lagunas de la cuota de voz y descubra las ventajas competitivas.
+**Competidores de referencia**: descubra cómo se posiciona su marca frente a la competencia en motores generativos.Identifique las lagunas de la cuota de voz y descubra las ventajas competitivas.
 **Descubrir oportunidades procesables**: identifique oportunidades de contenido (p. ej., preguntas frecuentes, resúmenes, esquemas) y oportunidades técnicas (rastreabilidad, problemas de indexación) que aumenten directamente las menciones y citas.
 **Rastrear el impacto del tráfico de la IA**: monitorice el tráfico agéntico (de los asistentes de IA) y el tráfico de referencia (los clics de los usuarios procedentes de las citas) hacia sus propiedades. Vincule la visibilidad de GEO con la participación real.
-**Habilitar la colaboración en equipo**: comparta paneles de control, asigne propietarios para indicaciones o categorías y asegúrese de que se realice un seguimiento de los objetivos de visibilidad en las funciones de marketing, de optimización del motor de búsqueda (SEO) y de las funciones de comunicaciones.
+**Habilitar la colaboración en equipo**: comparta paneles de control, asigne propietarios para indicaciones o categorías y asegúrese de que se realice un seguimiento de los objetivos de visibilidad en las funciones de marketing, de optimización del motor de búsqueda (SEO) y de comunicaciones.
 
 
 

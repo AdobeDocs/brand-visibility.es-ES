@@ -1,6 +1,6 @@
 ---
 title: Análisis de opinión de Reddit
-description: Aprenda cómo Adobe Brand Visibility analiza los hilos de Reddit para encontrar recomendaciones que mejoren la percepción y visibilidad de su marca en los resultados de Búsqueda por IA.
+description: Descubra cómo Adobe Brand Visibility analiza los hilos de Reddit para mostrar recomendaciones que mejoren la percepción y visibilidad de su marca en los resultados de la búsqueda por IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
 TQID: 'https://experienceleague.adobe.com/trt7J6hxXtRdGat8Ohhd32JkwwIAJ26G8M98pBrN1CY'
@@ -15,9 +15,9 @@ role_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1165
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -42,7 +42,7 @@ Analiza su marca en cuatro dimensiones:
 
 ## Funcionamiento
 
-Adobe Brand Visibility supervisa los hilos de Reddit citados por los sistemas de IA para buscar indicaciones en el conjunto de peticiones de datos del panel de Presencia de marca. Cuando se detectan hilos citados, analiza esos hilos y sus comentarios en busca de menciones de marca, opinión, cuota de voz y citas de IA. Compara el rendimiento de su marca con el de la competencia del mercado, identifica los temas recurrentes que influyen en la opinión y ofrece recomendaciones para subsanar las diferencias de percepción.
+Adobe Brand Visibility supervisa los hilos de Reddit citados por los sistemas de IA para buscar indicaciones en el conjunto de indicaciones del panel de control Presencia de marca.Cuando se detectan hilos citados, analiza esos hilos y sus comentarios en busca de menciones de marca, opinión, cuota de voz y citas de IA. Compara el rendimiento de su marca con el de la competencia del mercado, identifica los temas recurrentes que influyen en la opinión y ofrece recomendaciones para subsanar las diferencias de percepción.
 
 Si no se citan los hilos de Reddit para las indicaciones del conjunto de indicaciones, esta oportunidad no aparecerá en el panel de control.
 

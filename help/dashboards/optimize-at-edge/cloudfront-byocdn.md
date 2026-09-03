@@ -49,7 +49,7 @@ Existen dos formas de configurar CloudFront para Optimizar en Edge:
 
 ## Opción 1: configuración guiada en Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3502224/?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3502236/?captions=spa&quality=12&learn=on){transcript=true}
 
 1. Abra **Configuración de CDN** para la dirección URL que desee configurar.
 2. En **Implementar optimizaciones en agentes de IA**, seleccione **Habilitar**, si fuera necesario.

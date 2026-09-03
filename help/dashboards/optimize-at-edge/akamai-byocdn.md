@@ -1,6 +1,6 @@
 ---
 title: 'Optimizar en Edge: Akamai (BYOCDN)'
-description: Obtenga información sobre cómo configurar Akamai BYOCDN para optimizar en Edge en Adobe Brand Visibility.
+description: Obtenga información sobre cómo configurar Akamai BYOCDN para Optimizar en Edge en Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
@@ -21,7 +21,7 @@ topic_v2:
 source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
 workflow-type: tm+mt
 source-wordcount: 1252
-ht-degree: 60%
+ht-degree: 95%
 
 ---
 
@@ -35,7 +35,7 @@ Esta configuración enruta el tráfico agéntico (solicitudes de bots de IA y ag
 Antes de configurar las reglas del Administrador de propiedades de Akamai, asegúrese de tener lo siguiente:
 
 * Acceso al Administrador de propiedades de Akamai para su dominio.
-* Una clave de API de Edge Optimize recuperada de la interfaz de usuario de Adobe Brand Visibility. Para ver los pasos, consulte [Recuperar las claves de API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* Haber recuperado una clave de API de Edge Optimize de la IU de Adobe Brand Visibility. Para ver los pasos, consulte [Recuperar las claves de API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Opcional) Para probar el enrutamiento de ensayo, consulte [Clave de API de ensayo](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
 ## Opciones de configuración
@@ -49,48 +49,48 @@ Existen dos formas de configurar Akamai para Optimizar en Edge:
 
 >[!VIDEO](https://video.tv.adobe.com/v/3497590/?captions=spa&quality=12&learn=on){transcript=true}
 
-La configuración guiada requiere un cliente de API de Akamai EdgeGrid en su cuenta de Akamai, con **Administrador de propiedades (PAPI) — LECTURA Y ESCRITURA** acceso al grupo de la propiedad de destino y contrato y permiso para activar versiones de propiedad en Ensayo y producción de Akamai. Adobe Brand Visibility utiliza estas credenciales solo para la configuración y no las almacena.
+La configuración guiada requiere un cliente de API de Akamai EdgeGrid en su cuenta de Akamai, con acceso del **Administrador de propiedades (PAPI): LECTURA Y ESCRITURA** al grupo de la propiedad de destino y contrato y permiso para activar versiones de propiedad en los entornos de Ensayo y Producción de Akamai. Adobe Brand Visibility utiliza estas credenciales solo para la configuración y no las almacena.
 
 ### Preparación del cliente de API de Akamai EdgeGrid
 
 Si todavía no tiene un cliente de API adecuado, cree uno en el Centro de control de Akamai:
 
 1. Abra **Administración > Identidad y acceso**.
-2. En **Usuarios y clientes API**, seleccione **Crear cliente API**.
-3. Seleccione **Yo mismo**, luego **Avanzado**. Limite el cliente a **Administrador de propiedades (PAPI) — READ-WRITE**, conserve solamente el grupo de destino y el contrato y confirme el permiso para activar en Ensayo y Producción.
-4. Cree el cliente y, a continuación, descargue o copie inmediatamente el archivo de credenciales. Necesita el secreto de cliente, el host de API, el token de acceso y el token de cliente. El secreto del cliente se muestra solo una vez.
+2. En **Usuarios y clientes de API**, seleccione **Crear cliente API**.
+3. Seleccione **Yo mismo** y luego **Avanzado**. Limite el cliente a **Administrador de propiedades (PAPI): LECTURA Y ESCRITURA**, conserve solamente el grupo destinatario y el contrato, y confirme el permiso para activar en los entornos de Ensayo y Producción.
+4. Cree el cliente y, a continuación, descargue o copie inmediatamente el archivo de credenciales. Necesita el secreto de cliente, el host de API, el token de acceso y el token de cliente. El secreto de cliente se muestra solo una vez.
 
-![Crear un cliente de API en la administración de acceso e identidad de Akamai](/help/assets/optimize-at-edge/akamai-iam-create-api-client.png)
+![Creación de un cliente de API en Administración de acceso e identidad de Akamai](/help/assets/optimize-at-edge/akamai-iam-create-api-client.png)
 
-![Restringir el cliente de API al Administrador de propiedades (PAPI) LECTURA-ESCRITURA](/help/assets/optimize-at-edge/akamai-iam-advanced-papi.png)
+![Restringir el cliente de API al Administrador de propiedades (PAPI), LECTURA Y ESCRITURA](/help/assets/optimize-at-edge/akamai-iam-advanced-papi.png)
 
 >[!NOTE]
 >
->Almacene el archivo de credenciales en el administrador de secretos aprobado por la organización. Adobe Brand Visibility no almacena estas credenciales; permanecen en la sesión del explorador y se borran al cerrar el panel de implementación.
+>Almacene el archivo de credenciales en el administrador de secretos aprobado de su organización. Adobe Brand Visibility no almacena estas credenciales; permanecen en la sesión del explorador y se borran al cerrar el panel de control de implementación.
 
-### Implementar la configuración de enrutamiento
+### Implementación de la configuración de enrutamiento
 
 1. Abra **Configuración de CDN** para la dirección URL que desee configurar.
-2. En **Implementar optimizaciones en agentes de IA**, seleccione **Habilitar** si es necesario.
-3. Seleccione **Implementar enrutamiento en Akamai (Beta)**.
+2. En **Implementar optimizaciones en agentes de IA**, seleccione **Habilitar**, si fuera necesario.
+3. Seleccione **Implementación del enrutamiento en Akamai (Beta)**.
 4. Pegue el archivo de credenciales de EdgeGrid o escriba el secreto de cliente, el host de API, el token de acceso y el token de cliente individualmente y, a continuación, conecte.
 5. Seleccione la propiedad de Akamai, revise los cambios propuestos y siga los pasos guiados para implementar. Obtenga la aprobación antes de activar la nueva versión de la propiedad.
 
-![Implementar enrutamiento en Akamai desde Adobe Brand Visibility](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)
+![Implementación del enrutamiento en Akamai desde Adobe Brand Visibility](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >
->La configuración guiada está disponible como función de acceso anticipado para cuentas de elegibles. Para obtener ayuda para la incorporación, comuníquese con el equipo de cuenta de Adobe o envíe un correo electrónico a [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
+>La configuración guiada está disponible como función de acceso anticipado para las cuentas elegibles. Para obtener ayuda para la incorporación, comuníquese con el equipo de cuenta de Adobe o envíe un correo electrónico a [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Opción 2: configuración manual
 
-Siga estos pasos para configurar las reglas del Administrador de propiedades de Akamai manualmente.
+Siga los pasos siguientes para configurar las reglas del Administrador de propiedades de Akamai manualmente.
 
 **Configuración**
 
 La siguiente regla del Administrador de propiedades de Akamai dirige el tráfico de páginas HTML agénticas a Edge Optimize. La configuración incluye los pasos siguientes:
 
-### &#x200B;1. Definir criterios de enrutamiento (coincidencia de tráfico de agente de usuario y HTML)
+### &#x200B;1. Establecimiento de criterios de enrutamiento (coincidencia de usuario-agente y tráfico de HTML)
 
 Establecer el enrutamiento de los siguientes agentes de usuario:
 
@@ -112,7 +112,7 @@ Establecer el enrutamiento de los siguientes agentes de usuario:
 
 ![Establecer criterios de enrutamiento](/help/assets/optimize-at-edge/akamai-step1-routing.png)
 
-### &#x200B;2. Definir el comportamiento de origen y SSL
+### &#x200B;2. Establecer origen y comportamiento de SSL
 
 Establecer origen como `live.edgeoptimize.net` y hacer coincidir SAN con `*.edgeoptimize.net`
 
@@ -132,7 +132,7 @@ Establecer la variable de la clave de caché `PMUSER_EDGE_OPTIMIZE_CACHE_KEY` e
 
 ![Reglas de almacenamiento en caché](/help/assets/optimize-at-edge/akamai-step4-rules.png)
 
-### &#x200B;5. Modificar encabezados de solicitud entrantes
+### &#x200B;5. Modificar encabezados de solicitudes entrantes
 
 Establezca los siguientes encabezados de solicitud entrantes:
 `x-edgeoptimize-api-key` a la clave de API recuperada de Adobe Brand Visibility
@@ -141,7 +141,7 @@ Establezca los siguientes encabezados de solicitud entrantes:
 
 ![Modificar encabezados de solicitud entrantes](/help/assets/optimize-at-edge/akamai-step5-request.png)
 
-### Permitir Optimize en Edge mediante reglas de cortafuegos (opcional)
+### Permitir Optimizar en Edge mediante reglas de cortafuegos (opcional)
 
 {{waf-allowlist-setup}}
 
@@ -151,7 +151,7 @@ Establezca los siguientes encabezados de solicitud entrantes:
 >
 >Añada también a la lista de permitidos el agente de usuario `*AdobeEdgeOptimize/1.0*` y el encabezado `x-edgeoptimize-fetcher-key` en el administrador de bots de Akamai.
 
-### &#x200B;6. Modificar encabezados de respuesta entrantes
+### &#x200B;6. Modificar encabezados de respuestas entrantes
 
 ![Modificar encabezados de respuesta entrantes](/help/assets/optimize-at-edge/akamai-step6-response.png)
 
@@ -159,17 +159,17 @@ Establezca los siguientes encabezados de solicitud entrantes:
 
 ![Modificación de ID de caché](/help/assets/optimize-at-edge/akamai-step7-cacheid.png)
 
-### &#x200B;8. Modificar encabezados de solicitud salientes
+### &#x200B;8. Modificar encabezados de solicitudes salientes
 
 Establecer el encabezado `x-forwarded-host` en `{{builtin.AK_HOST}}`
 
 ![Modificar encabezados de solicitudes salientes](/help/assets/optimize-at-edge/akamai-step8-outgoing-request.png)
 
-### &#x200B;9. Failover del sitio
+### &#x200B;9. Conmutación por error del sitio
 
 La configuración de la conmutación por error del sitio consta de dos partes: el comportamiento de la conmutación por error (configurado dentro de la regla de enrutamiento principal de Optimizar en Edge) y una regla de encabezado de prueba de conmutación por error independiente.
 
-#### 9 bis. Comportamiento de conmutación por error del sitio (dentro de la regla principal de enrutamiento de optimización en el perímetro)
+#### 9a. Comportamiento de conmutación por error del sitio (dentro de la regla principal de enrutamiento de optimización en el perímetro)
 
 Dentro de la regla de enrutamiento principal de Optimize en Edge, cree una regla secundaria llamada **Comportamiento de conmutación por error del sitio**. Configúrela en **Coincidir con cualquiera** y agregue estos criterios:
 
@@ -198,7 +198,7 @@ Añada el encabezado de la solicitud `x-edgeoptimize-request` con el valor `fo` 
 
 ![Comportamientos de conmutación por error](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
 
-#### 9 ter. Regla de encabezado de prueba de conmutación por error (regla del mismo nivel)
+#### 9b. Regla de encabezado de prueba de conmutación por error (regla del mismo nivel)
 
 >[!IMPORTANT]
 >
@@ -264,7 +264,7 @@ La respuesta **no** debe contener el encabezado `x-edgeoptimize-request-id`. El 
 | `x-edgeoptimize-request-id` | Presente: contiene un ID de solicitud único | Ausente |
 | `x-edgeoptimize-fo` | Solo está presente si se produjo la conmutación por error (valor: `true`) | Ausente |
 
-El estado del enrutamiento de tráfico también se puede comprobar en la interfaz de usuario de Adobe Brand Visibility. Vaya a **Configuración del cliente** y seleccione la pestaña **Configuración de CDN**.
+El estado del enrutamiento de tráfico también se puede comprobar en la IU de Adobe Brand Visibility. Vaya a **Configuración del cliente** y seleccione la pestaña **Configuración de la CDN**.
 
 ![Implementar optimizaciones en agentes de IA: completado](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-akamai.png)
 

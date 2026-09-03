@@ -1,46 +1,48 @@
 ---
-user-guide-title: Visibilidad de la marca de Adobe
-breadcrumb-title: Visibilidad de la marca de Adobe
+user-guide-title: Adobe Brand Visibility
+breadcrumb-title: Adobe Brand Visibility
 user-guide-description: 'Impulse su marca con Adobe Brand Visibility. Realice un seguimiento de las menciones, descubra datos y domine la búsqueda basada en la IA. Tome el control de su visibilidad: empiece a optimizar ahora.'
 color: red
-source-git-commit: 2c6f450b5287d5d99d0da4bf2f063f6dac551c35
+source-git-commit: 7758252b2bbb4acd1b95595996008c348df310a7
 workflow-type: tm+mt
-source-wordcount: '221'
-ht-degree: 78%
+source-wordcount: '225'
+ht-degree: 100%
 
 ---
 
 
-# Visibilidad de la marca de Adobe {#using}
+# Adobe Brand Visibility {#using}
 
-+ [Visibilidad de la marca de Adobe](/help/home.md)
-+ Adobe Brand Visibility Essentials{#essentials}
-  + [Novedades de Adobe Brand Visibility.](/help/overview/whats-new.md)
-  + [Información general de Adobe Brand Visibility](/help/overview/overview.md)
++ [Adobe Brand Visibility](/help/home.md)
++ Fundamentos de Adobe Brand Visibility{#essentials}
+  + [Novedades de Adobe Brand Visibility](/help/overview/whats-new.md)
+  + [Información general sobre Adobe Brand Visibility](/help/overview/overview.md)
   + [Guía de inicio rápido](/help/overview/quick-start.md)
   + [Prácticas recomendadas](/help/tutorials/best-practices.md)
   + [Prácticas recomendadas para categorías, temas, indicaciones y otros elementos que se deben seguir](/help/overview/best-practices-topics-prompts.md)
+  + [Notas de la versión](/help/overview/release-notes.md)
 + Paneles de control{#dashboards}
   + [Información general sobre los paneles de control](/help/dashboards/dashboards-overview.md)
   + [Visibilidad de IA](/help/dashboards/ai-visibility.md)
   + [Administración de indicaciones](/help/dashboards/prompt-management.md)
   + Visibilidad de la marca{#brand-visibility}
-    + [Información general de visibilidad de la marca](/help/dashboards/brand-visibility-overview.md)
+    + [Información general sobre Brand Visibility](/help/dashboards/brand-visibility-overview.md)
     + [Presencia de marca (con tecnología de Semrush)](/help/dashboards/brand-presence-semrush.md)
-    + [Presencia de marca (prueba)](/help/dashboards/brand-presence-trial.md)
+    + [Presencia de marca (versión de prueba)](/help/dashboards/brand-presence-trial.md)
+    + [Afirmaciones de marca](/help/dashboards/brand-claims.md)
   + [Tráfico agéntico](/help/dashboards/agentic-traffic.md)
   + [Tráfico de referencia](/help/dashboards/referral-traffic.md)
   + [Inspector de URL](/help/dashboards/url-inspector.md)
   + Oportunidades{#opportunities}
     + [Información general sobre las oportunidades](/help/dashboards/opportunities-overview.md)
-    + [Espacio de trabajo de oportunidad](/help/dashboards/opportunities/opportunity-workspace.md)
+    + [Opportunity Workspace](/help/dashboards/opportunities/opportunity-workspace.md)
     + [Errores del tráfico agéntico](/help/dashboards/opportunities/agentic-traffic-errors.md)
     + [Tráfico bloqueado por robots.txt](/help/dashboards/opportunities/traffic-blocked-by-robots.md)
     + [Recuperar visibilidad del contenido](/help/dashboards/opportunities/recover-content-visibility.md)
     + [Añadir resúmenes compatibles con LLM](/help/dashboards/opportunities/add-llm-friendly-summaries.md)
-    + [Añadir preguntas frecuentes relevantes](/help/dashboards/opportunities/add-relevant-faqs.md)
-    + [Añadir resúmenes de transcripciones multimedia](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md)
-    + [Añadir tabla de contenidos](/help/dashboards/opportunities/add-table-of-contents.md)
+    + [Añadir preguntas más frecuentes relevantes](/help/dashboards/opportunities/add-relevant-faqs.md)
+    + [Adición de resúmenes de transcripciones multimedia](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md)
+    + [Añadir tabla de contenido](/help/dashboards/opportunities/add-table-of-contents.md)
     + [Simplificar contenido complejo](/help/dashboards/opportunities/simplify-complex-content.md)
     + [Análisis de Wikipedia](/help/dashboards/opportunities/wikipedia-analysis.md)
     + [Análisis de opinión de YouTube](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
@@ -63,7 +65,7 @@ ht-degree: 78%
 + Recursos adicionales{#resources}
   + Optimizar en Edge{#optimize-at-edge}
     + [Información general sobre Optimizar en Edge](/help/dashboards/optimize-at-edge/overview.md)
-    + [Recuperación de las claves de la API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md)
+    + [Recuperación de las claves de API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md)
     + [CDN administrada por AEM Cloud Service (Fastly)](/help/dashboards/optimize-at-edge/aemcs-managed-cdn.md)
     + [Fastly (BYOCDN)](/help/dashboards/optimize-at-edge/fastly-byocdn.md)
     + [Akamai (BYOCDN)](/help/dashboards/optimize-at-edge/akamai-byocdn.md)

@@ -1,6 +1,6 @@
 ---
 title: 'Optimizar en Edge: CDN administrada por AEM Cloud Service (Fastly)'
-description: Aprenda a configurar la CDN administrada de AEM Cloud Service (Fastly) para optimizar en Edge en Adobe Brand Visibility.
+description: Obtenga información sobre cómo configurar la CDN administrada por AEM Cloud Service (Fastly) para Optimizar en Edge en Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T16:49:32.275Z'
 TQID: 'https://experienceleague.adobe.com/2-IzfF1iTEzW-gpqPA-t3mffRuhMxaKi1Dp0A62IZ9U'
@@ -24,7 +24,7 @@ topic_v2:
 source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 843
-ht-degree: 84%
+ht-degree: 100%
 
 ---
 
@@ -49,7 +49,7 @@ Para acceder a esta función, haga lo siguiente:
 
 Para empezar a enrutar el tráfico agéntico a Edge Optimize, haga lo siguiente:
 
-1. Vaya a **Brands Management** y haga clic en la etiqueta **CDN**.
+1. Vaya a **Administración de marcas** y haga clic en la etiqueta **CDN**.
 
    ![Administración de marcas: reenvío de registros de CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -81,9 +81,9 @@ Si aparece un error al habilitar o deshabilitar el enrutamiento, tendrá un aspe
 
 Utilice la lista siguiente para identificar el error y seguir las instrucciones.
 
-1. **El usuario no tiene acceso al producto de Adobe Brand Visibility**
+1. **El usuario no tiene acceso al producto Adobe Brand Visibility**
 
-   **Causa:** La cuenta de usuario no tiene el contexto de producto de Adobe Brand Visibility en su perfil de IMS de Adobe. Esto es necesario para que los clientes de pago configuren el enrutamiento de CDN.
+   **Causa:** la cuenta de usuario no tiene el contexto del producto Adobe Brand Visibility en su perfil de Adobe IMS. Esto es necesario para que los clientes de pago configuren el enrutamiento de CDN.
 
    **Recomendación:** compruebe que el administrador de su organización le ha asignado el perfil de producto **Usuarios de Adobe LLM Optimizer** en Adobe Admin Console.
 
@@ -101,7 +101,7 @@ Utilice la lista siguiente para identificar el error y seguir las instrucciones.
 
 4. **Error al sondear el sitio**
 
-   **Causa:** Adobe Brand Visibility no pudo llegar a su sitio durante la configuración de enrutamiento. Esto puede suceder si el sitio no está activo, es inaccesible o si se ha agotado el tiempo de espera de la solicitud.
+   **Causa:** Adobe Brand Visibility no ha podido acceder a su sitio durante la configuración del enrutamiento. Esto puede suceder si el sitio no está activo, es inaccesible o si se ha agotado el tiempo de espera de la solicitud.
 
    **Recomendación:** compruebe que el sitio es de acceso público, que devuelve una respuesta válida e inténtelo de nuevo.
 
@@ -109,13 +109,13 @@ Utilice la lista siguiente para identificar el error y seguir las instrucciones.
 
    **Causa:** el sitio devolvió un estado HTTP inesperado (no 2xx ni 301) cuando se sondeó durante la instalación.
 
-   **Recomendación:** Compruebe que el sitio devuelve una respuesta correcta (2xx) para la dirección URL base registrada en Adobe Brand Visibility e inténtelo de nuevo.
+   **Recomendación:** compruebe que el sitio devuelve una respuesta correcta (2xx) para la dirección URL base registrada en Adobe Brand Visibility e inténtelo de nuevo.
 
 6. **Error de autenticación con el servicio IMS ascendente**
 
    **Causa:** es posible que la sesión haya caducado o que se haya producido un problema al autenticarse con Adobe IMS durante la solicitud de enrutamiento.
 
-   **Recomendación:** Cierre la sesión de Adobe Brand Visibility, vuelva a iniciarla e intente habilitar de nuevo el enrutamiento.
+   **Recomendación:** cierre la sesión de Adobe Brand Visibility, vuelva a iniciarla e intente habilitar de nuevo el enrutamiento.
 
 Si el problema persiste, póngase en contacto con el equipo de cuentas de Adobe o con `abv-at-edge@adobe.com`.
 
@@ -159,7 +159,7 @@ Una vez completada la configuración, puede comprobar opcionalmente que el tráf
 
 4. **Comprobar el estado de enrutamiento en Adobe Brand Visibility**
 
-   También puede confirmar el enrutamiento en la interfaz de usuario de Adobe Brand Visibility. Vaya a **Brands Management** y haga clic en la etiqueta **CDN**. Cuando el enrutamiento está activo, la sección **Implementar optimizaciones en agentes de IA** muestra el estado **Completado**.
+   También puede confirmar el enrutamiento en la interfaz de usuario de Adobe Brand Visibility. Vaya a **Administración de marcas** y haga clic en la etiqueta **CDN**. Cuando el enrutamiento está activo, la sección **Implementar optimizaciones en agentes de IA** muestra el estado **Completado**.
 
    ![Implementar optimizaciones en agentes de IA: completado](/help/assets/optimize-at-edge/cs-fastly-disable-button.png)
 

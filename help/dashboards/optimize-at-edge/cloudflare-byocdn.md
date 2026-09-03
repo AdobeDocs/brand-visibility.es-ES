@@ -1,6 +1,6 @@
 ---
 title: 'Optimizar en Edge: Cloudflare (BYOCDN)'
-description: Obtenga información sobre cómo configurar CloudFlare para Optimizar en Edge en Adobe Brand Visibility.
+description: Obtenga información sobre cómo configurar Cloudflare BYOCDN para Optimizar en Edge en Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:02.378Z'
 TQID: 'https://experienceleague.adobe.com/ZgOX0yC8qyb13Y7YNCg3Y1A6Q3TSk9-mUQ8gthzQvLM'
@@ -23,7 +23,7 @@ topic_v2:
 source-git-commit: be8055daa845f59d08726a067200614b5e1656cd
 workflow-type: tm+mt
 source-wordcount: 1738
-ht-degree: 78%
+ht-degree: 99%
 
 ---
 
@@ -38,14 +38,14 @@ Antes de configurar las reglas de enrutamiento de Cloudflare Worker, asegúrese 
 
 * Tener una cuenta de Cloudflare con trabajadores habilitados en su dominio.
 * Tener acceso a la configuración DNS de su dominio en Cloudflare.
-* Una clave de API de Edge Optimize recuperada de la interfaz de usuario de Adobe Brand Visibility. Para ver los pasos, consulte [Recuperar las claves de API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* Haber recuperado una clave de API de Edge Optimize de la IU de Adobe Brand Visibility. Para ver los pasos, consulte [Recuperar las claves de API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Opcional) Para probar el enrutamiento de ensayo, consulte [Clave de API de ensayo](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
 ## Funcionamiento del enrutamiento
 
 Cuando se configura correctamente, Cloudflare Worker intercepta una solicitud a su dominio (por ejemplo, `www.example.com/page.html`) desde un agente de usuario agéntico y la enruta al back-end de Edge Optimize. La solicitud de back-end incluye los encabezados necesarios.
 
-### Prueba de la solicitud de servidor
+### Prueba de la solicitud de back-end
 
 Puede verificar el enrutamiento realizando una solicitud directa al back-end de Edge Optimize.
 
@@ -72,33 +72,33 @@ Se deben configurar los siguientes encabezados en las solicitudes dirigidas al b
 
 Existen dos formas de configurar Cloudflare para Optimizar en Edge:
 
-* [**Opción 1: configuración guiada en Adobe Brand Visibility (recomendada)**](#option-1-guided-setup-in-adobe-brand-visibility): utiliza Adobe Brand Visibility para implementar el elemento Worker, agregar la ruta y comprobar la configuración.
-* [**Opción 2: configuración manual**](#option-2-manual-setup) — Proporciona instrucciones paso a paso para crear y configurar el trabajador. Utilice esta opción si ya tiene un Cloudflare Worker para el dominio y necesita combinar el código de Edge Optimize en él o si prefiere un control total sobre la implementación.
+* [**Opción 1: configuración guiada en Adobe Brand Visibility (recomendada)**](#option-1-guided-setup-in-adobe-brand-visibility): utiliza Adobe Brand Visibility para implementar el elemento Worker, añadir la ruta y comprobar la configuración.
+* [**Opción 2: configuración manual**](#option-2-manual-setup): proporciona instrucciones paso a paso para que cree y configure Worker usted mismo. Utilice esta opción si ya dispone de un Cloudflare Worker para el dominio y desea combinar el código de Edge Optimize con él, o si prefiere tener control total sobre la implementación.
 
-Para realizar la configuración manual, debe vincular manualmente el Worker al dominio. Consulte [Agregar una ruta a su dominio](#add-a-route-to-your-domain).
+Para realizar la configuración manual, debe vincular manualmente el Worker a su dominio. Consulte [Añadir una ruta a su dominio](#add-a-route-to-your-domain).
 
 ## Opción 1: configuración guiada en Adobe Brand Visibility
 
 >[!VIDEO](https://video.tv.adobe.com/v/3502227/?captions=spa&quality=12&learn=on){transcript=true}
 
 1. Abra **Configuración de CDN** para la dirección URL que desee configurar.
-2. En **Implementar optimizaciones en agentes de IA**, seleccione **Habilitar** si es necesario.
-3. Seleccione **Implementar enrutamiento en Cloudflare**.
-4. Seleccione **Conectar con OAuth de Cloudflare**. Inicie sesión con un usuario de Cloudflare que pueda administrar las rutas Trabajadores y Trabajadores y, a continuación, apruebe el acceso a la cuenta y zona correctas. No es necesario que introduzca un token de API en Adobe Brand Visibility.
-5. Seleccione la zona de Cloudflare para el sitio. Asegúrese de que el nombre de host de destino tiene un registro DNS proxy y que no lo administra una ruta de trabajo personalizada existente o una ruta de trabajo superpuesta.
-6. Siga los pasos guiados para implementar el Worker dedicado, agregar la ruta y comprobar la configuración.
+2. En **Implementar optimizaciones en agentes de IA**, seleccione **Habilitar**, si fuera necesario.
+3. Seleccione **Implementación del enrutamiento en Cloudflare**.
+4. Seleccione **Conectar con Cloudflare OAuth**. Inicie sesión con un usuario de Cloudflare que pueda administrar trabajadores y rutas de Worker y, a continuación, apruebe el acceso a la cuenta y zona correctas. No es necesario que introduzca un token API en Adobe Brand Visibility.
+5. Seleccione la zona de Cloudflare para el sitio. Asegúrese de que el nombre de host de destino tiene un registro DNS procesado como proxy y que no lo gestiona una ruta de Worker personalizada existente, ni una ruta de Worker superpuesta.
+6. Siga los pasos guiados para implementar el Worker dedicado, añadir la ruta y comprobar la configuración.
 
-![Implementar enrutamiento en Cloudflare desde Adobe Brand Visibility](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)
+![Implementación del enrutamiento en Cloudflare desde Adobe Brand Visibility](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >
->La configuración guiada está disponible como función de acceso anticipado para cuentas de elegibles. Para obtener ayuda para la incorporación, comuníquese con el equipo de cuenta de Adobe o envíe un correo electrónico a [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
+>La configuración guiada está disponible como función de acceso anticipado para las cuentas elegibles. Para obtener ayuda para la incorporación, comuníquese con el equipo de cuenta de Adobe o envíe un correo electrónico a [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Opción 2: configuración manual
 
 Siga estos pasos para crear y configurar el trabajador manualmente.
 
-### Paso 1: Creación del trabajador de Cloudflare
+### Paso 1: crear Cloudflare Worker
 
 1. Inicie sesión en su panel de control de Cloudflare.
 2. Vaya a **Trabajadores y páginas** en la barra lateral.
@@ -108,13 +108,13 @@ Siga estos pasos para crear y configurar el trabajador manualmente.
 
 ![Panel control de Cloudflare Workers](/help/assets/optimize-at-edge/cloudflare-workers-dashboard.png)
 
-### Paso 2: Añadir el código de Worker
+### Paso 2: añadir el código del trabajador
 
 Después de crear el trabajador, haga clic en **Editar código** y reemplace el código predeterminado por el código de [worker.js](https://github.com/adobe/llmo-code-samples/blob/main/optimize-at-edge/cloudflare/automation/src/worker.js). Si ya tiene un Cloudflare Worker, combine el código con el código de trabajador existente en lugar de reemplazarlo por completo.
 
 Haga clic en **Guardar e implementar** para publicar el trabajador.
 
-### Paso 3: Configurar las variables y los secretos de entorno
+### Paso 3: configurar variables de entorno y secretos
 
 Las variables del entorno almacenan la configuración confidencial como su clave de API de forma segura.
 
@@ -134,7 +134,7 @@ Las variables del entorno almacenan la configuración confidencial como su clave
 
 ## Añadir una ruta a su dominio {#add-a-route-to-your-domain}
 
-Si ha utilizado la configuración manual, vincule manualmente el Worker a su dominio. Este paso activa el trabajador en su tráfico.
+Si ha utilizado la configuración manual, vincule manualmente el trabajador a su dominio. Este paso activa el trabajador en su tráfico.
 
 1. Vaya a la **Configuración** del trabajador > **Activadores**.
 2. En **Rutas**, haga clic en **Añadir ruta**.
@@ -150,7 +150,7 @@ También puede configurar rutas en el nivel de zona:
 
 ![Rutas de Cloudflare Worker](/help/assets/optimize-at-edge/cloudflare-worker-routes.png)
 
-### Verificación del comportamiento de failover
+### Comprobación del comportamiento de la conmutación por error
 
 Si Edge Optimize no está disponible o devuelve un error, el trabajador conmuta automáticamente por error a su origen. Las respuestas de la conmutación por error incluyen el encabezado `x-edgeoptimize-fo`:
 
@@ -161,7 +161,7 @@ Si Edge Optimize no está disponible o devuelve un error, el trabajador conmuta 
 
 Puede supervisar los eventos de conmutación por error en los registros de Cloudflare Workers para solucionar problemas.
 
-### Explicación de la lógica de trabajo
+### Explicación de la lógica de Worker
 
 Cloudflare Worker implementa la siguiente lógica:
 
@@ -183,7 +183,7 @@ Cloudflare Worker implementa la siguiente lógica:
 
 7. **Administración de redireccionamiento:** la opción `redirect: "manual"` garantiza que las respuestas de redireccionamiento de Edge Optimize se pasen al cliente sin que el trabajador las siga.
 
-## Personalizar la configuración
+## Personalización de la configuración
 
 Puede personalizar el comportamiento del trabajador modificando las constantes de configuración en la parte superior del código:
 
@@ -263,7 +263,7 @@ const FAILOVER_ON_5XX = false;
 | Las solicitudes fallan con un host no válido | `EDGE_OPTIMIZE_TARGET_HOST` incluye un protocolo (por ejemplo, `https://`). | Use solamente el nombre del dominio sin protocolo (por ejemplo, `example.com`, no `https://example.com`). |
 | Error 530 durante la conmutación por error | Cloudflare no se puede conectar al origen o la solicitud de conmutación por error tiene encabezados no válidos. | Asegúrese de que la función de conmutación por error elimine los encabezados de Edge Optimize. Compruebe que su origen sea accesible y que el DNS esté configurado correctamente. |
 
-## Permitir Optimize en Edge mediante reglas de cortafuegos (opcional)
+## Permitir Optimizar en Edge mediante reglas de cortafuegos (opcional)
 
 {{waf-allowlist-setup}}
 
@@ -305,7 +305,7 @@ La respuesta **no** debe contener el encabezado `x-edgeoptimize-request-id`. El 
 | `x-edgeoptimize-request-id` | Presente: contiene un ID de solicitud único | Ausente |
 | `x-edgeoptimize-fo` | Solo está presente si se produjo la conmutación por error (valor: `1`) | Ausente |
 
-El estado del enrutamiento de tráfico también se puede comprobar en la interfaz de usuario de Adobe Brand Visibility. Vaya a **Configuración del cliente** y seleccione la pestaña **Configuración de CDN**.
+El estado del enrutamiento de tráfico también se puede comprobar en la IU de Adobe Brand Visibility. Vaya a **Configuración del cliente** y seleccione la pestaña **Configuración de la CDN**.
 
 ![Implementar optimizaciones en agentes de IA: completado](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-cloudflare.png)
 

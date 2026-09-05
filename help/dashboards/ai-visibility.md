@@ -1,9 +1,19 @@
 ---
 title: Visibilidad de IA
 description: En Adobe Brand Visibility (anteriormente LLM Optimizer), aprenda a utilizar el panel de control Visibilidad de IA para comparar cómo aparece su marca en las experiencias de búsqueda y descubrimiento con tecnología de IA, con tecnología de Semrush Enterprise AIO.
-source-git-commit: 193065aab85f970c9627476b2b9be92db06dba8d
-workflow-type: ht
-source-wordcount: '2476'
+autotag-review: '2026-09-04T18:56:45.224Z'
+TQID: 'https://experienceleague.adobe.com/hkyfOtcPOAd4O3JZ5skQoaPPgx-HRVqUWFi9ihiI0t4'
+product_v2:
+  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2:
+  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+topic_v2:
+  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
+workflow-type: tm+mt
+source-wordcount: 2476
 ht-degree: 100%
 
 ---
@@ -11,11 +21,11 @@ ht-degree: 100%
 
 # Visibilidad de IA {#ai-visibility}
 
-Visibilidad de IA le ayuda a comprender cómo aparecen las marcas en las experiencias de búsqueda y descubrimiento con tecnología de IA.A medida que más personas confían en los asistentes de IA y en los resultados de búsqueda generados por la IA para investigar, comparar y decidir, la forma en que su marca se muestra en esas respuestas se ha convertido en un canal diferenciado y medible, independiente de las clasificaciones de búsqueda orgánica tradicionales.Visibilidad de IA le ofrece una ventana clara a ese canal.
+Visibilidad de IA le ayuda a comprender cómo aparecen las marcas en las experiencias de búsqueda y descubrimiento con tecnología de IA. A medida que más personas confían en los asistentes de IA y en los resultados de búsqueda generados por la IA para investigar, comparar y decidir, la forma en que su marca se muestra en esas respuestas se ha convertido en un canal diferenciado y medible, independiente de las clasificaciones de búsqueda orgánica tradicionales. Visibilidad de IA le ofrece una ventana clara a ese canal.
 
-Con la tecnología Semrush Enterprise AIO, Visibilidad de IA utiliza el conjunto de datos de IA de Semrush, incluida una base de datos de más de 289 millones de indicaciones, para proporcionar datos inmediatos sobre cómo se representan las marcas en las respuestas generadas por IA.Esto le permite evaluar la visibilidad, descubrir indicaciones y temas relevantes, y comparar el rendimiento entre marcas sin configurar primero una estrategia de indicaciones personalizada.No hay nada que configurar: obtiene una línea de base en el momento en que abre la sección y más tarde puede incorporar los temas y las indicaciones más relevantes a su propio conjunto de indicaciones monitorizados.
+Con la tecnología Semrush Enterprise AIO, Visibilidad de IA utiliza el conjunto de datos de IA de Semrush, incluida una base de datos de más de 289 millones de indicaciones, para proporcionar datos inmediatos sobre cómo se representan las marcas en las respuestas generadas por IA. Esto le permite evaluar la visibilidad, descubrir indicaciones y temas relevantes, y comparar el rendimiento entre marcas sin configurar primero una estrategia de indicaciones personalizada. No hay nada que configurar: obtiene una línea de base en el momento en que abre la sección y más tarde puede incorporar los temas y las indicaciones más relevantes a su propio conjunto de indicaciones monitorizados.
 
-Actualmente, Visibilidad de IA admite el análisis en ChatGPT, Información general sobre Google AI, Modo Google AI y Gemini.Puede filtrar por motor de IA y mercado para centrarse en los segmentos que le importan y, en Información general de visibilidad, también puede configurar el periodo de creación de informes para descubrir cómo cambia la visibilidad a lo largo del tiempo.
+Actualmente, Visibilidad de IA admite el análisis en ChatGPT, Información general sobre Google AI, Modo Google AI y Gemini. Puede filtrar por motor de IA y mercado para centrarse en los segmentos que le importan y, en Información general de visibilidad, también puede configurar el periodo de creación de informes para descubrir cómo cambia la visibilidad a lo largo del tiempo.
 
 ## De un vistazo {#at-a-glance}
 
@@ -136,7 +146,7 @@ Utilice Investigación de indicaciones para responder a preguntas como las sigui
 
 ### Introducción: introducir un tema {#prompt-research-getting-started}
 
-Investigación de indicaciones depende de los temas, por lo que la página permanece vacía hasta que se le indica qué analizar.Escriba un asunto en el campo **Tema** de la barra de filtros (por ejemplo, una categoría de producto, un servicio o un tema de pregunta) y pulse Intro. Los resultados se cargan para ese tema y se recuerda el tema más reciente, por lo que volverá a aparecer la próxima vez que abra la sección.
+Investigación de indicaciones depende de los temas, por lo que la página permanece vacía hasta que se le indica qué analizar. Escriba un asunto en el campo **Tema** de la barra de filtros (por ejemplo, una categoría de producto, un servicio o un tema de pregunta) y pulse Intro. Los resultados se cargan para ese tema y se recuerda el tema más reciente, por lo que volverá a aparecer la próxima vez que abra la sección.
 
 ![Campo de tema de Investigación de indicaciones](/help/dashboards/assets/ai-visibility-prompt-research-topic.png)
 

@@ -2,14 +2,18 @@
 title: 'Optimizar en Edge: servidor HTTP de Apache'
 description: Obtenga información sobre cómo configurar el servidor HTTP de Apache (proxy inverso autoalojado) BYOCDN para Optimizar en Edge en Adobe Brand Visibility.
 feature: Opportunities
+autotag-review: '2026-09-04T18:58:13.878Z'
+TQID: 'https://experienceleague.adobe.com/aLGE49Om5xzB82qKeyhnRJADw5uCiKpV2ZQgPXH4Rqg'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
+topic_v2:
+  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
+workflow-type: tm+mt
 source-wordcount: 588
 ht-degree: 100%
 
@@ -18,7 +22,7 @@ ht-degree: 100%
 
 # Apache HTTP Server
 
-Esta configuración se aplica cuando el servidor HTTP Apache actúa como proxy inverso delante de su origen (una configuración autoalojada, **sin** AEM Dispatcher). Enruta el tráfico agéntico (solicitudes de bots de IA y agentes de usuario LLM) al servicio de back-end de Edge Optimize (`live.edgeoptimize.net`). Los visitantes humanos y los bots de SEO se siguen sirviendo desde su origen como de costumbre. Para probar la configuración, una vez completados los ajustes, busque el encabezado `x-edgeoptimize-request-id` en la respuesta.
+Esta configuración se aplica cuando el servidor HTTP Apache actúa como proxy inverso delante de su origen (una configuración autoalojada, **sin** AEM Dispatcher). Enruta el tráfico agéntico (solicitudes de bots de IA y agentes de usuario LLM) al servicio de back-end de Edge Optimize (`live.edgeoptimize.net`). Los visitantes humanos y los bots de SEO se siguen sirviendo desde su origen como de costumbre. Para probar la configuración, una vez completados los ajustes, busque el encabezado `x-edgeoptimize-request-id` en la respuesta.
 
 La integración es un conjunto de archivos Apache `Include` nativos; no hay código ni trabajador que implementar. Descarga tres archivos, establece su clave de API y añade dos líneas de `Include` a su host virtual.
 
@@ -47,7 +51,7 @@ No necesita modificar `oae-routing.conf` o `oae-failover.conf`; utilícelos tal 
 
 **2. Habilite su dominio y establezca la clave de API (`domains.conf`)**
 
-Edite `domains.conf` y añada una línea por cada dominio que habilite. Reemplace el host por su dominio y `YOUR_API_KEY` por la clave de la IU de Adobe Brand Visibility.Los dominios no enumerados se dirigen al origen sin cambios, por lo que puede habilitar un dominio a la vez.
+Edite `domains.conf` y añada una línea por cada dominio que habilite. Reemplace el host por su dominio y `YOUR_API_KEY` por la clave de la IU de Adobe Brand Visibility. Los dominios no enumerados se dirigen al origen sin cambios, por lo que puede habilitar un dominio a la vez.
 
 ```
 SetEnvIfExpr "%{HTTP_HOST} =~ m#(?i)^(www\.)?example\.com(:\d+)?$#" OAE_DOMAIN_ENABLED=1 OAE_API_KEY=YOUR_API_KEY
@@ -55,7 +59,7 @@ SetEnvIfExpr "%{HTTP_HOST} =~ m#(?i)^(www\.)?example\.com(:\d+)?$#" OAE_DOMAIN_E
 
 **3. Incluya los archivos en el host virtual**
 
-Incluya las dos líneas de `Include` a su `<VirtualHost *:443>` existente. El archivo de enrutamiento va **antes** de la reescritura y las reglas de `ProxyPass`; el archivo de conmutación por error va **después** de ellas.En el ejemplo siguiente, las líneas marcadas como `#NEWLINE` son las únicas que incluye para Optimizar en Edge; todo lo demás (`ServerName`, `ProxyPass` y el resto) es la configuración existente sin modificar.
+Incluya las dos líneas de `Include` a su `<VirtualHost *:443>` existente. El archivo de enrutamiento va **antes** de la reescritura y las reglas de `ProxyPass`; el archivo de conmutación por error va **después** de ellas. En el ejemplo siguiente, las líneas marcadas como `#NEWLINE` son las únicas que incluye para Optimizar en Edge; todo lo demás (`ServerName`, `ProxyPass` y el resto) es la configuración existente sin modificar.
 
 ```
 Define OAE_CONF_DIR conf/oae                       #NEWLINE  directory holding the OAE include files
@@ -73,7 +77,7 @@ Define OAE_CONF_DIR conf/oae                       #NEWLINE  directory holding t
 </VirtualHost>
 ```
 
-**4.Vuelva a cargar Apache**
+**4. Vuelva a cargar Apache**
 
 Valide la configuración y vuelva a cargar Apache para aplicar los cambios.
 

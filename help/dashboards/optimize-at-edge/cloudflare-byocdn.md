@@ -21,9 +21,9 @@ topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: be8055daa845f59d08726a067200614b5e1656cd
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1738
-ht-degree: 99%
+ht-degree: 100%
 
 ---
 
@@ -92,7 +92,7 @@ Para realizar la configuración manual, debe vincular manualmente el Worker a su
 
 >[!NOTE]
 >
->La configuración guiada está disponible como función de acceso anticipado para las cuentas elegibles. Para obtener ayuda para la incorporación, comuníquese con el equipo de cuenta de Adobe o envíe un correo electrónico a [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
+>La configuración guiada está disponible como función de acceso anticipado para las cuentas elegibles. Para obtener ayuda sobre la incorporación, contacte con el equipo de cuentas de Adobe o envíe un correo electrónico a [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Opción 2: configuración manual
 

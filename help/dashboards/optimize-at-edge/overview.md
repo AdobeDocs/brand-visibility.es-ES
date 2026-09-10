@@ -25,9 +25,9 @@ topic_v2:
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 3288
-ht-degree: 96%
+ht-degree: 100%
 
 ---
 
@@ -42,7 +42,7 @@ Optimizar en Edge es una capacidad de implementación basada en Edge en Adobe Br
 
 Optimizar en Edge es una alternativa más rápida y sencilla que las correcciones tradicionales que requieren esfuerzos de ingeniería complejos. Como se ha mencionado, una vez que complete una configuración única, no se requieren cambios de plataforma ni ciclos de desarrollo largos para aplicar los cambios. Puede publicar mejoras en minutos sin necesidad de participación del desarrollador. Es una forma sin código de optimizar el sitio web para los agentes de IA.
 
-Optimizar en Edge está concebido para usuarios empresariales en equipos de marketing, SEO, contenido y estrategia digital. Permite a los usuarios empresariales completar el recorrido completo en Adobe Brand Visibility, como identificar oportunidades, comprender sugerencias e implementar fácilmente las correcciones. Con Optimizar en Edge, los usuarios obtienen una vista previa de los cambios que se implementan rápidamente en CDN, también validan que las optimizaciones estén activas. Se puede realizar un seguimiento del rendimiento en el ecosistema de Adobe Brand Visibility.
+Optimizar en Edge está concebido para usuarios empresariales en equipos de marketing, SEO, contenido y estrategia digital. Permite a los usuarios empresariales completar el recorrido completo en Adobe Brand Visibility, como identificar oportunidades, comprender sugerencias e implementar fácilmente las correcciones. Con Optimizar en Edge, los usuarios pueden obtener una vista previa de los cambios, implementarlos rápidamente en el perímetro de CDN y validar que las optimizaciones estén activas. Se puede realizar un seguimiento del rendimiento en el ecosistema de Adobe Brand Visibility.
 
 ### Ventajas principales
 
@@ -243,12 +243,12 @@ Si hace clic en **Implementar optimizaciones** antes de completar la configuraci
 
 P: ¿Qué sucede cuando el contenido se actualiza en la fuente?
 
-Servimos la versión optimizada de su página desde la caché siempre y cuando la página fuente subyacente no haya cambiado. Sin embargo, cuando la fuente cambia en **Recuperar la visibilidad del contenido**, nuestro sistema se actualiza automáticamente para que los agentes de IA siempre reciban el contenido más actualizado. Esto se debe a que utilizamos una configuración de tiempo de vida (TTL) de la caché baja (del orden de minutos) de modo que cualquier actualización de contenido en su sitio activa una nueva optimización dentro de ese intervalo. Para oportunidades de contenido como **Añadir resúmenes compatibles con LLM**, Adobe Brand Visibility monitoriza la página de origen en busca de cambios. Si se detecta un cambio, detenemos la optimización y lo marcamos para que sea analizado por personas a fin de evitar discrepancias entre la página visible para el agente y la página visible para las personas. Para detectar actualizaciones, Adobe Brand Visibility se basa en el encabezado de respuesta HTTP `Last-Modified` de la página de origen. Cada vez que se sirve una optimización para una página, se comprueba este encabezado para determinar si el contenido de origen ha cambiado desde que se implementó la sugerencia. Si el encabezado `Last-Modified` está ausente, se omite la optimización, ya que no hay ninguna señal fiable que detecte que la página se ha actualizado.
+Servimos la versión optimizada de su página desde la caché siempre y cuando la página fuente subyacente no haya cambiado. Sin embargo, cuando la fuente cambia en **Recuperar la visibilidad del contenido**, nuestro sistema se actualiza automáticamente para que los agentes de IA siempre reciban el contenido más actualizado. Esto se debe a que utilizamos una configuración de tiempo de vida (TTL) de la caché baja (del orden de minutos) de modo que cualquier actualización de contenido en su sitio activa una nueva optimización dentro de ese intervalo. Para oportunidades de contenido como **Añadir resúmenes compatibles con LLM**, Adobe Brand Visibility monitoriza la página de origen en busca de cambios. Si se detecta un cambio, detenemos la optimización y lo marcamos para que sea analizado por personas a fin de evitar discrepancias entre la página visible para el agente y la página visible para las personas. Para detectar actualizaciones, Adobe Brand Visibility se basa en el encabezado de respuesta HTTP `Last-Modified` de la página de origen. Cada vez que se aplica una optimización a una página, se comprueba este encabezado para determinar si el contenido de origen ha cambiado desde que se implementó la sugerencia. Si el encabezado `Last-Modified` no está, se omite la optimización, ya que no hay ninguna señal fiable que detecte que la página se ha actualizado.
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
 
-P: ¿Debo purgar la caché de CDN para permitir optimizaciones?
+P: ¿Debo purgar la caché de la CDN para permitir optimizaciones?
 
-En general, no. La depuración solo es necesaria si una directiva de caché en el nivel de CDN obliga a proporcionar contenido obsoleto, omitiendo el servicio Optimizar en Edge. En ese caso, una vez implementada la sugerencia, depure la caché de CDN solo para el tráfico LLM.
+En general, no. La purga solo es necesaria si una directiva de caché en el nivel de la CDN obliga a proporcionar contenido obsoleto y omite el servicio Optimizar en Edge. En ese caso, una vez implementada la sugerencia, depure la caché de CDN solo para el tráfico de LLM.
 
 P. ¿Optimize at Edge solo es para sitios que utilizan Adobe Edge Delivery Service (EDS)?
 

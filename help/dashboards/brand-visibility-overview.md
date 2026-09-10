@@ -2,9 +2,9 @@
 title: Información general sobre Brand Visibility
 description: Descubra cómo Brand Visibility mide la visibilidad de la IA de su organización en relación con la estrategia de indicaciones que ha configurado.
 source-git-commit: 996d3f49558b5955667946722be051805039634f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '771'
-ht-degree: 96%
+ht-degree: 100%
 
 ---
 
@@ -93,4 +93,4 @@ La organización de indicaciones también se ha actualizado en la experiencia me
 
 >[!NOTE]
 >
->Algunas métricas de la experiencia mejorada utilizan metodologías actualizadas y fuentes de datos adicionales. Como resultado, los valores pueden diferir de los mostrados durante la experiencia de la versión de prueba. Cuando compare el rendimiento histórico, use **Menciones** y **Citas** para obtener la comparación más cercana a las métricas de prueba, y céntrese en las tendencias generales en lugar de hacer comparaciones directas de métricas uno a uno.
+>Algunas métricas de la experiencia mejorada utilizan metodologías actualizadas y fuentes de datos adicionales. Como resultado, los valores pueden diferir de los mostrados durante la experiencia de la versión de prueba. Cuando compare el rendimiento histórico, use **Menciones** y **Citas** para obtener la comparación más cercana a las métricas de versión de prueba y céntrese en las tendencias generales, en lugar de hacer comparaciones directas de métricas una a una.

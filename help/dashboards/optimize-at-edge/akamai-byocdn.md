@@ -4,24 +4,15 @@ description: Obtenga información sobre cómo configurar Akamai BYOCDN para Opti
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1252
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -47,7 +38,7 @@ Existen dos formas de configurar Akamai para Optimizar en Edge:
 
 ## Opción 1: configuración guiada en Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3497590/?captions=spa&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3497578/?quality=12&learn=on){transcript=true}
 
 La configuración guiada requiere un cliente de API de Akamai EdgeGrid en su cuenta de Akamai, con acceso del **Administrador de propiedades (PAPI): LECTURA Y ESCRITURA** al grupo de la propiedad de destino y contrato y permiso para activar versiones de propiedad en los entornos de Ensayo y Producción de Akamai. Adobe Brand Visibility utiliza estas credenciales solo para la configuración y no las almacena.
 
@@ -80,7 +71,7 @@ Si todavía no tiene un cliente de API adecuado, cree uno en el Centro de contro
 
 >[!NOTE]
 >
->La configuración guiada está disponible como función de acceso anticipado para las cuentas elegibles. Para obtener ayuda para la incorporación, comuníquese con el equipo de cuenta de Adobe o envíe un correo electrónico a [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
+>La configuración guiada está disponible como función de acceso anticipado para las cuentas elegibles. Para obtener ayuda sobre la incorporación, contacte con el equipo de cuentas de Adobe o envíe un correo electrónico a [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Opción 2: configuración manual
 
@@ -92,7 +83,7 @@ La siguiente regla del Administrador de propiedades de Akamai dirige el tráfico
 
 ### &#x200B;1. Establecimiento de criterios de enrutamiento (coincidencia de usuario-agente y tráfico de HTML)
 
-Establecer el enrutamiento de los siguientes agentes de usuario:
+Establezca el enrutamiento de los siguientes agentes de usuario:
 
 ```
  *AdobeEdgeOptimize-AI*
@@ -135,7 +126,7 @@ Establecer la variable de la clave de caché `PMUSER_EDGE_OPTIMIZE_CACHE_KEY` e
 ### &#x200B;5. Modificar encabezados de solicitudes entrantes
 
 Establezca los siguientes encabezados de solicitud entrantes:
-`x-edgeoptimize-api-key` a la clave de API recuperada de Adobe Brand Visibility
+`x-edgeoptimize-api-key` para la clave de API recuperada de Adobe Brand Visibility
 `x-edgeoptimize-config` a `LLMCLIENT=TRUE;`
 `x-edgeoptimize-url` a `{{builtin.AK_URL}}`
 
@@ -157,7 +148,7 @@ Establezca los siguientes encabezados de solicitud entrantes:
 
 ### &#x200B;7. Modificación de ID de caché
 
-![Modificación de ID de caché](/help/assets/optimize-at-edge/akamai-step7-cacheid.png)
+![Modificación del ID de caché](/help/assets/optimize-at-edge/akamai-step7-cacheid.png)
 
 ### &#x200B;8. Modificar encabezados de solicitudes salientes
 
@@ -169,14 +160,14 @@ Establecer el encabezado `x-forwarded-host` en `{{builtin.AK_HOST}}`
 
 La configuración de la conmutación por error del sitio consta de dos partes: el comportamiento de la conmutación por error (configurado dentro de la regla de enrutamiento principal de Optimizar en Edge) y una regla de encabezado de prueba de conmutación por error independiente.
 
-#### 9a. Comportamiento de conmutación por error del sitio (dentro de la regla principal de enrutamiento de optimización en el perímetro)
+#### 9a. Comportamiento de conmutación por error del sitio (dentro de la regla de enrutamiento principal de Optimizar en Edge)
 
 Dentro de la regla de enrutamiento principal de Optimize en Edge, cree una regla secundaria llamada **Comportamiento de conmutación por error del sitio**. Configúrela en **Coincidir con cualquiera** y agregue estos criterios:
 
 * **El código de estado de respuesta** está en el intervalo de `400` a `599`.
 * **El tiempo de espera de origen** es `Yes`.
 
-Agregue el comportamiento Conmutación por error del sitio y el fragmento XML avanzado a esa regla secundaria.
+Añada el comportamiento de conmutación por error del sitio y el fragmento XML avanzado a esa regla secundaria.
 
 >[!IMPORTANT]
 >
@@ -198,7 +189,7 @@ Añada el encabezado de la solicitud `x-edgeoptimize-request` con el valor `fo` 
 
 ![Comportamientos de conmutación por error](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
 
-#### 9b. Regla de encabezado de prueba de conmutación por error (regla del mismo nivel)
+#### 9b. Regla del encabezado de la prueba de conmutación por error (regla del mismo nivel)
 
 >[!IMPORTANT]
 >

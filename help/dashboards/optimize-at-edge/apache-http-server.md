@@ -6,21 +6,23 @@ autotag-review: '2026-09-04T18:58:13.878Z'
 TQID: 'https://experienceleague.adobe.com/aLGE49Om5xzB82qKeyhnRJADw5uCiKpV2ZQgPXH4Rqg'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+    internal-label: CDN log forwarding
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
 workflow-type: tm+mt
-source-wordcount: 588
+source-wordcount: '588'
 ht-degree: 100%
-
 ---
 
-
-# Apache HTTP Server
+# Servidor HTTP Apache
 
 Esta configuración se aplica cuando el servidor HTTP Apache actúa como proxy inverso delante de su origen (una configuración autoalojada, **sin** AEM Dispatcher). Enruta el tráfico agéntico (solicitudes de bots de IA y agentes de usuario LLM) al servicio de back-end de Edge Optimize (`live.edgeoptimize.net`). Los visitantes humanos y los bots de SEO se siguen sirviendo desde su origen como de costumbre. Para probar la configuración, una vez completados los ajustes, busque el encabezado `x-edgeoptimize-request-id` en la respuesta.
 

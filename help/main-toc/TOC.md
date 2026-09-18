@@ -7,9 +7,7 @@ source-git-commit: 7758252b2bbb4acd1b95595996008c348df310a7
 workflow-type: tm+mt
 source-wordcount: '225'
 ht-degree: 100%
-
 ---
-
 
 # Adobe Brand Visibility {#using}
 
@@ -72,7 +70,7 @@ ht-degree: 100%
     + [Cloudflare (BYOCDN)](/help/dashboards/optimize-at-edge/cloudflare-byocdn.md)
     + [CloudFront (BYOCDN)](/help/dashboards/optimize-at-edge/cloudfront-byocdn.md)
     + [Azure Front Door (BYOCDN)](/help/dashboards/optimize-at-edge/azure-front-door-byocdn.md)
-    + [Apache HTTP Server](/help/dashboards/optimize-at-edge/apache-http-server.md)
+    + [Servidor HTTP Apache](/help/dashboards/optimize-at-edge/apache-http-server.md)
   + [Motor de medición de impacto](/help/dashboards/opportunities/impact-measurement-engine.md)
   + [Control de acceso](/help/dashboards/access-control.md)
   + [Integración de Adobe Analytics](/help/dashboards/adobe-analytics-integration.md)

@@ -715,8 +715,8 @@
 <target xml:lang="en-XX"><ph id="1" ctype="x-STRONG_EMPHASIS">**</ph>Llevar seguimiento<ph id="2" ctype="x-STRONG_EMPHASIS">**</ph>: añade un tema (todas sus indicaciones) o una única indicación a las indicaciones que monitoriza activamente en LLM Optimizer, para convertir una brecha competitiva en parte de su estrategia de indicaciones continuada.</target>
 </trans-unit>
 <trans-unit id="tu178" xml:space="preserve">
-<source xml:lang="en-US">For additional information about the underlying AI visibility methodology and data sources, see the <ph id="1" ctype="x-LINK">[</ph>Semrush Enterprise AIO product overview<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</source>
-<target xml:lang="en-XX">Para obtener información adicional sobre la metodología de visibilidad de IA subyacente y las fuentes de datos, consulte <ph id="1" ctype="x-LINK">[</ph>Información general del producto de Semrush Enterprise AIO<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</target>
+<source xml:lang="en-US">For additional information about the underlying AI visibility methodology and data sources, see the <ph id="1" ctype="x-LINK">&lbrack;</ph>Semrush Enterprise AIO product overview<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</source>
+<target xml:lang="en-XX">Para obtener información adicional sobre la metodología de visibilidad de IA subyacente y las fuentes de datos, consulte <ph id="1" ctype="x-LINK">&lbrack;</ph>Información general del producto de Semrush Enterprise AIO<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</target>
 </trans-unit>
 </body>
 </file>

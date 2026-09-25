@@ -1,33 +1,37 @@
 ---
-title: Análisis de opinión en citas
+title: Análisis de visibilidad y reputación de fuentes web citadas
 description: Descubra cómo Adobe Brand Visibility analiza las URL más citadas para ofrecer recomendaciones que mejoren la percepción y visibilidad de su marca en los resultados de Búsqueda por IA.
 feature: Opportunities
 autotag-review: '2026-07-15T17:45:11.828Z'
 TQID: 'https://experienceleague.adobe.com/B-gDBklZ7XjMCQx-HaYx8H8yr9eZbXBvuRTAUfqJ-QU'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+    internal-label: Brand intelligence
 subfeature_v2:
   - id: cd42f7fa-7c4e-41cf-ba86-6e0de16ed456
+    internal-label: Market intelligence
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1032
-ht-degree: 100%
-
+    internal-label: Insights
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+workflow-type: tm+mt
+source-wordcount: '1041'
+ht-degree: 83%
 ---
 
-
-# Análisis de opinión en citas
+# Análisis de visibilidad y reputación de fuentes web citadas
 
 Cuando los sistemas de IA responden preguntas sobre su marca, dependen de un conjunto de URL más citadas anteriormente: páginas web de terceros a las que se hace referencia con frecuencia en las respuestas generadas por IA. La forma en que se representa su marca en esas páginas determina directamente cómo los sistemas de IA la representa a los usuarios.
 
-La oportunidad de Análisis de opinión en citas analiza las direcciones URL más citadas detectadas para buscar solicitudes en el conjunto de solicitudes del panel Presencia de marca. Evalúa menciones de la marca, opinión, cuota de voz y temas recurrentes en esas páginas. Después, aparecen recomendaciones priorizadas para mejorar la forma en que se percibe su marca en los sistemas de IA de contenido en los que más se basan.
+La oportunidad de Análisis de visibilidad y reputación de fuentes web citadas analiza las principales URL citadas detectadas para buscar indicadores en el conjunto de mensajes del panel de Presencia de marca. Evalúa menciones de la marca, opinión, cuota de voz y temas recurrentes en esas páginas. Después, aparecen recomendaciones priorizadas para mejorar la forma en que se percibe su marca en los sistemas de IA de contenido en los que más se basan.
 
 Se muestran cuatro métricas clave:
 
@@ -36,14 +40,11 @@ Se muestran cuatro métricas clave:
 - **Menciones de la marca (páginas)**: la frecuencia con la que se menciona su marca en las páginas analizadas.
 - **Opinión general (páginas)**: la opinión acumulada hacia su marca en las páginas analizadas.
 
->[!NOTE]
->El análisis de opinión en citas está actualmente en fase beta. Las funciones y la disponibilidad pueden cambiar a medida que la funcionalidad sigue desarrollándose.
-
-![Panel de Análisis de opinión en citas](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
+![Panel de análisis de visibilidad y reputación de fuentes web citadas](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
 
 ## Funcionamiento
 
-Adobe Brand Visibility identifica las URL más citadas que aparecen en las respuestas generadas por IA para las indicaciones del conjunto de indicaciones del panel de control Presencia de marca. Analiza esas páginas en busca de menciones de la marca, opinión, cuota de voz y citas de IA. Compara el rendimiento de su marca con los competidores del mercado, identifica temas recurrentes y genera recomendaciones para abordar las brechas de percepción en las páginas más importantes para los sistemas de IA.
+Adobe Brand Visibility identifica las URL más citadas que aparecen en las respuestas generadas por IA para las indicaciones del conjunto de indicaciones del panel de control Presencia de marca. Analiza esas páginas en busca de menciones de la marca, opinión, cuota de voz y citas de IA. Compara el rendimiento de su marca con otras marcas del mercado, identifica temas recurrentes y genera recomendaciones para abordar las lagunas de percepción en las páginas más importantes para los sistemas de IA.
 
 Si no se detectan direcciones URL citadas en el conjunto de solicitudes, esta oportunidad no aparecerá en el panel.
 
@@ -73,14 +74,14 @@ La ficha **Rendimiento** incluye un desglose detallado del rendimiento de su mar
 
 ### Panorama del mercado
 
-Compara el rendimiento de su marca con las marcas asociadas y con los competidores del mercado en función de las menciones de las páginas citadas.
+Evaluación comparativa con otras marcas del mercado basada en la frecuencia de co-mención.
 
 ![Panorama del mercado](/help/dashboards/opportunities/assets/cited-sentiment-landscape.png)
 
 Incluye lo siguiente:
 
-- **Menciones de la marca en páginas**: su cuota de voz frente a marcas asociadas y competidores del mercado.
-- **Seguimiento del mercado**: un gráfico al que se pueden aplicar filtros donde puede seleccionar hasta cinco marcas de la competencia para comparar la cuota de voz en las páginas analizadas.
+- **Menciones de la marca en páginas**: su cuota de voz frente a marcas asociadas y otras marcas del mercado.
+- **Seguimiento del mercado**: Un gráfico que se puede filtrar donde puede seleccionar hasta cinco marcas más para comparar la cuota de voz en las páginas analizadas.
 
 ### Análisis de opinión
 
@@ -111,7 +112,7 @@ Al hacer clic en **Detalles** en cualquier tema, se abre un desglose con un resu
 
 ## Probar en la demostración
 
-Vea en acción la oportunidad de Análisis de opinión de citas usando el entorno de demostración de Frescopa: [ver Análisis de opinión de citas en la demostración de Frescopa](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo).
+Vea la oportunidad de Análisis de Visibilidad y Reputación de Fuentes Web Citadas en acción usando el entorno de demostración de Frescopa - [Ver Análisis de Visibilidad y Reputación de Fuentes Web Citadas en la demostración de Frescopa](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo).
 
 ## Preguntas frecuentes
 
@@ -135,9 +136,9 @@ La cuota de voz es el porcentaje de menciones de la marca totales de su marca en
 
 Las citas de IA muestran cuántas respuestas de IA citaron una página determinada. Los recuentos más altos de citas de IA indican que los sistemas de IA están utilizando activamente la página al generar respuestas sobre temas relacionados, lo que hace que la opinión en esas páginas sea especialmente importante para la representación que hace la IA de su marca.
 
-**¿Cómo se identifican los competidores del mercado?**
+**¿Cómo se identifican otras marcas en el mercado?**
 
-Los competidores se identifican automáticamente en función del sector de su marca y de las marcas que se mencionan conjuntamente con más frecuencia en las páginas analizadas. También puede seleccionar manualmente hasta cinco marcas para comparar en el gráfico Seguimiento del mercado.
+Otras marcas del mercado se identifican automáticamente en función del sector de su marca y de las marcas que se mencionan conjuntamente con más frecuencia en las páginas analizadas. También puede seleccionar manualmente hasta cinco marcas para comparar en el gráfico Seguimiento del mercado.
 
 **¿Con qué frecuencia se actualiza el análisis?**
 

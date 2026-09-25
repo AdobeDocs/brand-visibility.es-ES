@@ -1,32 +1,35 @@
 ---
-title: Análisis de opinión de Reddit
+title: Análisis de visibilidad y reputación de Reddit citado
 description: Descubra cómo Adobe Brand Visibility analiza los hilos de Reddit para mostrar recomendaciones que mejoren la percepción y visibilidad de su marca en los resultados de la búsqueda por IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
 TQID: 'https://experienceleague.adobe.com/trt7J6hxXtRdGat8Ohhd32JkwwIAJ26G8M98pBrN1CY'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
 subfeature_v2:
   - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+    internal-label: Offsite
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1165
-ht-degree: 100%
-
+    internal-label: Insights
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+workflow-type: tm+mt
+source-wordcount: '1138'
+ht-degree: 84%
 ---
 
-
-# Análisis de opinión de Reddit
+# Análisis de visibilidad y reputación de Reddit citado
 
 Reddit es una fuente de datos vital para los LLM (Large Language Models) Cuando los usuarios preguntan a los asistentes de IA sobre su marca, las respuestas se ven influidas por la opinión de contenido de Reddit. El modo en que se habla de la marca en los subreddits determina directamente cómo los sistemas de IA la comprenden y la representan en las respuestas generadas.
 
-La oportunidad de Análisis de opinión de Reddit aparece cuando los hilos de Reddit se detectan como citas para las indicaciones en el conjunto de indicaciones del panel de control Presencia de marca. Analiza esos hilos citados y sus comentarios en busca de opinión, cuota de voz y temas recurrentes. A continuación, muestra recomendaciones priorizadas para mejorar la forma en que los sistemas de IA perciben y citan su marca.
+La oportunidad de Análisis de Reputación y Visibilidad de Reddit aparece cuando los hilos de Reddit se detectan como citas para mensajes en el conjunto de mensajes del panel de Presencia de marca. Analiza esos hilos citados y sus comentarios en busca de opinión, cuota de voz y temas recurrentes. A continuación, muestra recomendaciones priorizadas para mejorar la forma en que los sistemas de IA perciben y citan su marca.
 
 Analiza su marca en cuatro dimensiones:
 
@@ -35,14 +38,11 @@ Analiza su marca en cuatro dimensiones:
 - **Menciones de marca (hilos)**: la frecuencia con la que se menciona su marca en los hilos analizados.
 - **Opinión general (hilos)**: opinión agregada sobre su marca en todos los hilos analizados.
 
->[!NOTE]
->El Análisis de opinión de Reddit está actualmente en fase Beta. Las funciones y la disponibilidad pueden cambiar a medida que la funcionalidad sigue desarrollándose.
-
-![Panel de control Análisis de opinión de Reddit](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
+![Panel de análisis de visibilidad y reputación de Reddit citado](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
 
 ## Funcionamiento
 
-Adobe Brand Visibility supervisa los hilos de Reddit citados por los sistemas de IA para buscar indicaciones en el conjunto de indicaciones del panel de control Presencia de marca.Cuando se detectan hilos citados, analiza esos hilos y sus comentarios en busca de menciones de marca, opinión, cuota de voz y citas de IA. Compara el rendimiento de su marca con el de la competencia del mercado, identifica los temas recurrentes que influyen en la opinión y ofrece recomendaciones para subsanar las diferencias de percepción.
+Adobe Brand Visibility supervisa los hilos de Reddit citados por los sistemas de IA para buscar indicaciones en el conjunto de indicaciones del panel de control Presencia de marca. Cuando se detectan hilos citados, analiza esos hilos y sus comentarios en busca de menciones de marca, opinión, cuota de voz y citas de IA. Compara el rendimiento de la marca con otras marcas del mercado e identifica a los impulsores de la opinión.
 
 Si no se citan los hilos de Reddit para las indicaciones del conjunto de indicaciones, esta oportunidad no aparecerá en el panel de control.
 
@@ -71,7 +71,6 @@ La tabla **Fuentes** muestra los hilos de Reddit que generan la sugerencia, con 
 
 - **Hilo**: título y vínculo al hilo de Reddit.
 - **Subreddit**: el subreddit donde se publicó el hilo.
-- **Participación**: el nivel de participación (bajo, medio, alto).
 - **Menciones de marca**: número de menciones de su marca en comparación con el total de menciones en el hilo.
 - **Cuota de voz**: la proporción de menciones de su marca en comparación con todas las marcas mencionadas.
 - **Cinco marcas principales**: las marcas más mencionadas en el hilo.
@@ -84,14 +83,14 @@ La pestaña **Rendimiento** proporciona un desglose detallado del rendimiento de
 
 ### Panorama del mercado
 
-Compare el rendimiento de su marca con las marcas asociadas y la competencia del mercado en función de las menciones en los hilos.
+Market Landscape: compara las menciones de la marca con otras marcas del mercado
 
 ![Panorama del mercado](/help/dashboards/opportunities/assets/reddit-sentiment-landscape.png)
 
 Incluye lo siguiente:
 
-- **Menciones de marca en hilos**: su cuota de voz frente a las marcas asociadas y la competencia del mercado.
-- **Seguimiento del mercado**: un gráfico filtrable donde puede seleccionar hasta cinco marcas de la competencia para comparar la cuota de voz en los hilos.
+- **Menciones de la marca en subprocesos**: su cuota de voz frente a las marcas asociadas y otras marcas del mercado.
+- **Seguimiento del mercado**: Un gráfico filtrable en el que puede seleccionar hasta cinco marcas más para comparar la cuota de voz entre subprocesos.
 
 ### Análisis de opinión
 
@@ -105,7 +104,6 @@ Una tabla detallada de los hilos de Reddit analizados con las siguientes columna
 
 - **Hilo**: título y vínculo al hilo de Reddit.
 - **Subreddit**: el subreddit donde se publicó el hilo.
-- **Participación**: el nivel de participación (bajo, medio, alto).
 - **Menciones de marca**: número de menciones de su marca en comparación con el total de menciones en el hilo.
 - **Cuota de voz**: la proporción de menciones de su marca en comparación con todas las marcas mencionadas.
 - **Cinco marcas principales**: las marcas más mencionadas en el hilo.
@@ -127,9 +125,9 @@ Al hacer clic en **Detalles** en cualquier tema, se abre un panel desplegable co
 
 ## Probar en la demostración
 
-Vea la oportunidad de Análisis de opinión de Reddit en acción usando el entorno de demostración de Frescopa.
+Vea la oportunidad de análisis de visibilidad y reputación de Reddit en acción usando el entorno de demostración de Frescopa.
 
-[Ver Análisis de opinión de Reddit en la demostración de Frescopa](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
+[Ver Reddit Análisis de visibilidad y reputación en la demo de Frescopa](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
 
 ## Preguntas frecuentes
 
@@ -147,15 +145,15 @@ La opinión general refleja el tono agregado de los hilos donde se menciona su m
 
 **¿Qué es la Cuota de voz?**
 
-La cuota de voz es el porcentaje que representa su marca respecto al total de menciones de marcas en un hilo determinado o en todo los hilos analizados, en comparación con todas las demás marcas mencionadas.
+El porcentaje de menciones de la marca totales de su marca dentro de un hilo en relación con otras marcas del mercado.
 
 **¿Qué son las citas de IA?**
 
 Las citas de IA muestran cuántas respuestas de IA citaron un hilo determinado. Un mayor número de citas de IA indica que los sistemas de IA utilizan activamente el hilo a la hora de generar respuestas sobre temas relacionados, lo que hace que la opinión de esos hilos sea especialmente importante para la representación de IA de su marca.
 
-**¿Cómo se identifican los competidores del mercado?**
+**¿Cómo se identifican otras marcas en el mercado?**
 
-Los competidores se identifican automáticamente en función del sector de su marca y de las marcas que se mencionan conjuntamente con más frecuencia en los hilos analizados. También puede seleccionar manualmente hasta cinco marcas para comparar en el gráfico Seguimiento del mercado.
+Otras marcas del mercado se identifican automáticamente en función del sector de su marca y de las marcas que se mencionan con más frecuencia en los hilos analizados. También puede seleccionar manualmente hasta cinco marcas para comparar en el gráfico Seguimiento del mercado.
 
 **¿Con qué frecuencia se actualiza el análisis?**
 

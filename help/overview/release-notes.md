@@ -26,15 +26,111 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
+source-git-commit: e5eb682ddb7bb727bd04cbdc91888e541f63b220
 workflow-type: tm+mt
-source-wordcount: '2044'
-ht-degree: 100%
+source-wordcount: '2969'
+ht-degree: 69%
 ---
 
 # Notas de la versión
 
 Adobe Brand Visibility se actualiza regularmente con nuevas funciones, mejoras y correcciones de errores. Revise las notas de la versión que se muestran a continuación para conocer los cambios realizados en cada versión.
+
+## 2026-09-26
+
+**Novedades:**
+
+* **Reclamaciones de marca**
+
+  * Comentarios de nivel de informe: en un informe de reclamaciones de marca, un grupo de reclamaciones o en línea desde las listas Principales reclamaciones / Todas las reclamaciones, ahora puede clasificar una reclamación en miniatura/descendente con un comentario, de modo que las reclamaciones que aparecen sean más precisas con el tiempo.
+
+* **Visibilidad de IA**
+
+  * Selección de modelos persistentes: el modelo de IA elegido ahora lleva las pestañas Visibilidad de IA, Investigación rápida e Investigación de la competencia, por lo que no se vuelve a seleccionar cada vez que se cambia de vista.
+
+  * Indicador de datos del dominio raíz: en Visibilidad de IA y Audiencia mensual, aparece un distintivo de &quot;datos del dominio raíz&quot; cuando ha seleccionado un subdominio o una subcarpeta, de modo que no confunda números del nivel raíz con datos con ámbitos de su selección.
+
+* **Inspector de URL**
+
+  * Filtro de plataforma de varios modelos: El filtro de plataforma ahora admite la selección múltiple con una vista de &quot;Todos los modelos&quot; para que pueda comparar el comportamiento de las citas en todos los modelos.
+
+  * Logotipos de plataforma en los detalles de las citas: las vistas de detalles de citas muestran el logotipo de cada plataforma de IA en lugar de una lista de códigos, para que pueda identificar la fuente de una cita de un vistazo.
+
+  * Oportunidades fuera del sitio desde URL citadas: las URL de terceros citadas por las plataformas de IA, que se muestran en la lista de citas del Inspector de URL, ahora muestran un distintivo de optimización que se vincula a la oportunidad fuera del sitio coincidente, por lo que puede actuar sobre la brecha directamente en lugar de rastrearla por separado.
+
+* **Tráfico agéntico**
+
+  * Plataformas copiloto de Meta AI y GitHub: ambas ahora se pueden seleccionar en el filtro de plataforma de tráfico agéntico, por lo que su tráfico se atribuye correctamente en lugar de plegarse en un bloque &quot;otro&quot;.
+
+* **Estrategia de mensajes**
+
+  * Razón de descarte opcional: al descartar un mensaje sugerido en Sugerencias de mensajes, ahora puede observar por qué, de modo que las sugerencias futuras se calibran mejor en lugar de repetir las mismas sugerencias rechazadas.
+
+  * Actualización de la consola de búsqueda bajo demanda: en Sugerencias del sistema, extraiga un nuevo conjunto de datos de GSC bajo demanda en lugar de esperar la programación, con un temporizador de reutilización preciso en lugar de un &quot;10 minutos&quot; codificado.
+
+* **Biblioteca de mensajes**
+
+  * Anidado ilimitado de etiquetas: en el selector y filtro de etiquetas de la biblioteca de mensajes (incluida la importación/exportación de etiquetas CSV), las etiquetas personalizadas ahora admiten el anidamiento arbitrario profundo, por lo que la taxonomía no está limitada por la estructura de la herramienta.
+
+* **Oportunidades y oportunidad Workspace**
+
+  * Agregar indicadores de experimento a la biblioteca: a partir del informe de rendimiento de un experimento, promocione indicadores con un alza de tasa de citas comprobada directamente en la biblioteca de indicadores, de modo que los indicadores ganadores se reutilicen en lugar de permanecer enterrados en un informe único.
+
+  * Cancelar una optimización en curso: desde un experimento geográfico en ejecución, cancelarlo en mitad de vuelo con un cuadro de diálogo de confirmación que muestre lo que se revierte, de modo que un experimento incorrecto no tenga que ejecutarse hasta su finalización antes de que pueda detenerlo.
+
+  * Exportación de CSV de oportunidades de contenido: las secciones de preguntas frecuentes, Legibilidad, Resumen y oportunidades de índice ahora exportan CSV a nivel de sugerencia, para que pueda analizar o compartir recomendaciones fuera de la aplicación.
+
+**Correcciones de errores:**
+
+* Se ha corregido un caso en el cual al cambiar de organización se podían mostrar brevemente los datos de la organización incorrecta.
+
+* Se ha corregido la ventana emergente de filtro Aplicar procesamiento de botones fuera de pantalla en ventanas cortas/de altura móvil.
+
+* Varias correcciones de localización.
+
+* Se han corregido las tarjetas de oportunidad con puerta de prueba que mostraban borrosas en lugar de visibles pero bloqueadas, de modo que los clientes de prueba pueden ver lo que desbloquearían antes de la actualización.
+
+* La creación, el cambio de nombre y la eliminación de etiquetas ahora se reintentan automáticamente en un hipo transitorio del servidor en lugar de mostrar un error que tenía que reintentar manualmente.
+
+* Se ha corregido la carga de recomendaciones rápidas de hueco de cobertura desde la fuente de datos incorrecta y se muestran vacías.
+
+* Se han corregido marcas rastreadas en subcarpetas que creaban ámbitos incorrectos de los datos del dominio principal, lo que sobrecargaba o atribuía incorrectamente la visibilidad de marcas específicas de líneas de productos.
+
+## 2026-09-19
+
+**Novedades:**
+
+* **Etiquetas personalizadas en el acceso anticipado para clientes de pago**: las etiquetas personalizadas con operaciones masivas permiten a los clientes de pago organizar bibliotecas de mensajes grandes en función de su propia taxonomía en lugar de las categorías predeterminadas de la herramienta.
+* **Filtro de plataforma de selección múltiple en Agentic y Tráfico de referencia** - Filtre por más de una plataforma a la vez en ambos paneles.
+
+**Correcciones de errores:**
+
+* Se han corregido problemas de localización de reclamaciones de marca.
+
+## 2026-09-12
+
+**Novedades:**
+
+* **Reclamaciones de marca a petición para clientes de prueba**: los clientes de prueba pueden almacenar en déclencheur una solicitud de marca por sí mismos.
+* **Columna Source en las exportaciones CSV de la biblioteca de mensajes**: las exportaciones de mensajes ahora incluyen directamente el valor de origen subyacente, por lo que los clientes que realizan análisis descendentes no tienen que hacer referencia a la aplicación para saber de dónde proviene un mensaje.
+* **Clasificación de bots agénticos ampliada**: varios bots recién identificados ahora se clasifican, con &quot;Investigación&quot; combinado en &quot;Bots de chat&quot;, por lo que los informes de tráfico agéntico atribuyen las visitas correctamente en lugar de agruparlos en un bloque de captador global.
+
+**Correcciones de errores:**
+
+* Se ha corregido la columna Comparación de mercado &quot;Mencionada&quot; que siempre mostraba un recuento estático en lugar de marcas con menciones reales: los clientes veían datos de competidores engañosos.
+* Se ha corregido el gráfico de opinión de descripción general trazando por recuento de mensajes en lugar de recuento de menciones.
+* Se han corregido las tarjetas de solicitud de GSC que se perdían silenciosamente después de la migración de taxonomía; a algunos clientes les faltaban indicaciones sin indicación de por qué.
+* Se ha corregido el filtro de país de página de error que muestra códigos sin procesar en lugar de nombres de país completos.
+* Se ha corregido la repetición de sitios de subrutas para la configuración de CDN/Analytics en lugar de heredarla de la raíz del dominio y un error de giro atascado relacionado.
+* Se ha corregido el KPI de citas de Presencia de marca que mostraba 0 a pesar de las citas subyacentes válidas: es probable que los clientes supusieran que su contenido no se estaba citando en absoluto.
+
+* Se ha corregido la descripción de Ejecutantes de URL principales que siempre mostraba un recuento codificado de 10 en lugar del número real.
+
+## 2026-09-02
+
+**Novedades:**
+
+* **Argumentos de marca**: vaya más allá de comprender si su marca aparece en las respuestas generadas por IA para descubrir qué dicen realmente los sistemas de IA al respecto. Las notificaciones de marcas muestran las percepciones que cobran forma en torno a su marca, resaltan las que más importan y revelan las fuentes que las influyen. A partir de ahí, puede comprender qué es lo que impulsa la narrativa y convertir esas perspectivas en estrategias y oportunidades para fortalecer cómo su marca se representa en las experiencias de IA.
 
 ## 20-08-2026
 

@@ -31,9 +31,9 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: 3876c8fade2e1123a73f90109855030c929df4f9
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '719'
-ht-degree: 95%
+ht-degree: 100%
 ---
 # Adobe Brand Visibility
 
@@ -230,7 +230,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./dashboards/dashboards-overview.md" target="_blank" rel="referrer" title="Información general sobre los paneles de control">Información general sobre los paneles de control</a>
                     </p>
-                    <p class="is-size-6">Obtenga información sobre cómo obtener datos y recomendaciones para su sitio con los paneles de control.</p>
+                    <p class="is-size-6">Aprenda a obtener información y recomendaciones para su sitio con los paneles de control.</p>
                 </div>
                 <a href="./dashboards/dashboards-overview.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Más información</span>
@@ -283,4 +283,4 @@ CARDS
 
 ## Más recursos
 
-Para ver tutoriales cortos y prácticos sobre Búsqueda por IA y obtener visibilidad de la marca en las respuestas de IA, visite la [Universidad de Adobe Brand Visibility](https://experienceleague.adobe.com/es/docs/brand-visibility-learn/tutorials/overview).
+Para ver tutoriales cortos y prácticos sobre búsqueda por IA y obtener visibilidad de la marca en las respuestas de IA, visite la [Universidad de Adobe Brand Visibility](https://experienceleague.adobe.com/es/docs/brand-visibility-learn/tutorials/overview).

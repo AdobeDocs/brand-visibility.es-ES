@@ -26,15 +26,35 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: e5eb682ddb7bb727bd04cbdc91888e541f63b220
+source-git-commit: 99bb63d46a9547ddca48f1c90ccf47b02cf2dcbe
 workflow-type: tm+mt
-source-wordcount: '2969'
-ht-degree: 69%
+source-wordcount: '3195'
+ht-degree: 65%
 ---
 
 # Notas de la versión
 
 Adobe Brand Visibility se actualiza regularmente con nuevas funciones, mejoras y correcciones de errores. Revise las notas de la versión que se muestran a continuación para conocer los cambios realizados en cada versión.
+
+## 2026-10-03
+
+**Novedades:**
+
+* **Visibilidad de IA**
+  * **Instantáneas mensuales explícitas**: un selector de mes reemplaza los intervalos de fechas móviles, con comparaciones de KPI mes tras mes y un indicador &quot;Datos seguidos&quot; para el mes actual, de modo que lo que seleccione coincida con la forma en que se calculan los datos subyacentes.
+* **Tráfico y Tráfico de referencia de agente**
+  * **Intervalos de fechas personalizados persistentes**: las selecciones de semanas personalizadas, incluidas las semanas parciales, ahora permanecen intactas en las actualizaciones y las direcciones URL compartidas, por lo que se abre un vínculo compartido a las fechas exactas que haya elegido.
+* **Oportunidades y oportunidad Workspace**
+  * **Comprobaciones de optimización más claras**: en la lista de direcciones URL de un experimento, las páginas optimizadas ahora muestran una marca de verificación verde y las páginas no confirmadas como optimizadas muestran una advertencia naranja con el código de estado HTTP, para que pueda ver qué páginas siguen necesitando atención.
+
+### Corrección de errores
+
+* Se ha corregido la persistencia de competidores eliminados en Visibilidad de IA; ahora desaparecen inmediatamente de Comparación de mercado y Comparación histórica, con una superposición de carga mientras se actualizan las métricas.
+* Se han corregido los paneles Tráfico del agente y Tráfico de referencia que volvían a semanas antiguas y seleccionaban de forma inesperada Semanas personalizadas en lugar de utilizar los datos disponibles actuales.
+* Se ha corregido un error de Prompt Strategy que se bloqueaba por completo cuando faltaba un dominio de la competencia.
+* Se ha corregido un error en las previsualizaciones de diferencia de contenido de Workspace de oportunidad en vínculos de descarga obsoletos. Ahora informan de archivos de origen que faltan.
+* Se ha corregido que las optimizaciones implementadas se etiquetaran como &quot;No optimizadas&quot; cuando su contenido de origen cambiaba o faltaban encabezados de Última modificación; ahora permanecen &quot;Optimizadas&quot; con una advertencia explicativa.
+* Varias correcciones de localización
 
 ## 2026-09-26
 

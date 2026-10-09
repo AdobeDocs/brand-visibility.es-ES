@@ -1,5 +1,5 @@
 ---
-title: Análisis de visibilidad y reputación de Reddit citado
+title: Análisis de visibilidad y reputación de Reddit con citas
 description: Descubra cómo Adobe Brand Visibility analiza los hilos de Reddit para mostrar recomendaciones que mejoren la percepción y visibilidad de su marca en los resultados de la búsqueda por IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
@@ -20,16 +20,16 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1138'
-ht-degree: 84%
+ht-degree: 100%
 ---
 
-# Análisis de visibilidad y reputación de Reddit citado
+# Análisis de visibilidad y reputación de Reddit con citas
 
 Reddit es una fuente de datos vital para los LLM (Large Language Models) Cuando los usuarios preguntan a los asistentes de IA sobre su marca, las respuestas se ven influidas por la opinión de contenido de Reddit. El modo en que se habla de la marca en los subreddits determina directamente cómo los sistemas de IA la comprenden y la representan en las respuestas generadas.
 
-La oportunidad de Análisis de Reputación y Visibilidad de Reddit aparece cuando los hilos de Reddit se detectan como citas para mensajes en el conjunto de mensajes del panel de Presencia de marca. Analiza esos hilos citados y sus comentarios en busca de opinión, cuota de voz y temas recurrentes. A continuación, muestra recomendaciones priorizadas para mejorar la forma en que los sistemas de IA perciben y citan su marca.
+La oportunidad Análisis de visibilidad y reputación de Reddit con citas aparece cuando los hilos de Reddit se detectan como citas para las indicaciones en el conjunto de indicaciones del panel de control Presencia de marca. Analiza esos hilos citados y sus comentarios en busca de opinión, cuota de voz y temas recurrentes. A continuación, muestra recomendaciones priorizadas para mejorar la forma en que los sistemas de IA perciben y citan su marca.
 
 Analiza su marca en cuatro dimensiones:
 
@@ -38,7 +38,7 @@ Analiza su marca en cuatro dimensiones:
 - **Menciones de marca (hilos)**: la frecuencia con la que se menciona su marca en los hilos analizados.
 - **Opinión general (hilos)**: opinión agregada sobre su marca en todos los hilos analizados.
 
-![Panel de análisis de visibilidad y reputación de Reddit citado](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
+![Panel de control de Análisis de visibilidad y reputación de Reddit con citas](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
 
 ## Funcionamiento
 
@@ -83,14 +83,14 @@ La pestaña **Rendimiento** proporciona un desglose detallado del rendimiento de
 
 ### Panorama del mercado
 
-Market Landscape: compara las menciones de la marca con otras marcas del mercado
+Panorama del mercado: compara las menciones de la marca con otras marcas del mercado
 
 ![Panorama del mercado](/help/dashboards/opportunities/assets/reddit-sentiment-landscape.png)
 
 Incluye lo siguiente:
 
-- **Menciones de la marca en subprocesos**: su cuota de voz frente a las marcas asociadas y otras marcas del mercado.
-- **Seguimiento del mercado**: Un gráfico filtrable en el que puede seleccionar hasta cinco marcas más para comparar la cuota de voz entre subprocesos.
+- **Menciones de la marca en hilos**: su cuota de voz frente a marcas asociadas y otras marcas del mercado.
+- **Seguimiento del mercado**: un gráfico filtrable donde puede seleccionar hasta cinco otras marcas para comparar la cuota de voz en los hilos.
 
 ### Análisis de opinión
 
@@ -125,9 +125,9 @@ Al hacer clic en **Detalles** en cualquier tema, se abre un panel desplegable co
 
 ## Probar en la demostración
 
-Vea la oportunidad de análisis de visibilidad y reputación de Reddit en acción usando el entorno de demostración de Frescopa.
+Vea en acción la oportunidad Análisis de visibilidad y reputación de Reddit con citas usando el entorno de demostración de Frescopa.
 
-[Ver Reddit Análisis de visibilidad y reputación en la demo de Frescopa](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
+[Vea Análisis de visibilidad y reputación de Reddit con citas en la demostración de Frescopa](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
 
 ## Preguntas frecuentes
 
@@ -151,9 +151,9 @@ El porcentaje de menciones de la marca totales de su marca dentro de un hilo en 
 
 Las citas de IA muestran cuántas respuestas de IA citaron un hilo determinado. Un mayor número de citas de IA indica que los sistemas de IA utilizan activamente el hilo a la hora de generar respuestas sobre temas relacionados, lo que hace que la opinión de esos hilos sea especialmente importante para la representación de IA de su marca.
 
-**¿Cómo se identifican otras marcas en el mercado?**
+**¿Cómo se identifican otras marcas del mercado?**
 
-Otras marcas del mercado se identifican automáticamente en función del sector de su marca y de las marcas que se mencionan con más frecuencia en los hilos analizados. También puede seleccionar manualmente hasta cinco marcas para comparar en el gráfico Seguimiento del mercado.
+Otras marcas del mercado se identifican automáticamente en función del sector de su marca y de las marcas que se mencionan conjuntamente con más frecuencia en los hilos analizados. También puede seleccionar manualmente hasta cinco marcas para comparar en el gráfico Seguimiento del mercado.
 
 **¿Con qué frecuencia se actualiza el análisis?**
 

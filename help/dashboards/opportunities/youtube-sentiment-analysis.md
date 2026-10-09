@@ -1,5 +1,5 @@
 ---
-title: Citado análisis de visibilidad y reputación de YouTube
+title: Análisis de visibilidad y reputación de YouTube con citas
 description: Descubra cómo Adobe Brand Visibility analiza los vídeos y comentarios de YouTube para mostrar recomendaciones que mejoran la percepción y visibilidad de su marca en los resultados de la búsqueda por IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:20.630Z'
@@ -22,16 +22,16 @@ topic_v2:
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
     internal-label: Content strategy
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1251'
-ht-degree: 85%
+ht-degree: 100%
 ---
 
-# Citado análisis de visibilidad y reputación de YouTube
+# Análisis de visibilidad y reputación de YouTube con citas
 
 YouTube es una de las plataformas más influyentes a la hora de moldear la percepción de los consumidores y la reputación de las marcas. Cuando los sistemas de IA responden a preguntas sobre su marca, citan cada vez más los vídeos de YouTube como fuentes, lo que hace que la forma en que se habla de su marca en ese contenido sea una entrada directa en las respuestas generadas por IA.
 
-La oportunidad de Análisis de visibilidad y reputación de YouTube citada aparece cuando los vídeos de YouTube se detectan como citas para mensajes en el conjunto de mensajes del panel de Presencia de marca. Analiza esos videos mencionados y sus comentarios para determinar la opinión general, la cuota de voz y los temas recurrentes. A continuación, muestra las recomendaciones priorizadas para mejorar la forma en que se percibe y representa su marca en las respuestas generadas por IA.
+La oportunidad Análisis de visibilidad y reputación de YouTube con citas aparece cuando los vídeos de YouTube se detectan como citas para las indicaciones en el conjunto de indicaciones del panel de control Presencia de marca. Analiza esos videos mencionados y sus comentarios para determinar la opinión general, la cuota de voz y los temas recurrentes. A continuación, muestra las recomendaciones priorizadas para mejorar la forma en que se percibe y representa su marca en las respuestas generadas por IA.
 
 Analiza su marca en seis dimensiones:
 
@@ -42,11 +42,11 @@ Analiza su marca en seis dimensiones:
 - **Opinión general (vídeos)**: opinión añadida sobre su marca en el contenido del vídeo.
 - **Opinión general (comentarios)**: opinión agregada sobre su marca en los comentarios.
 
-![Panel de análisis de visibilidad y reputación de YouTube citado](/help/dashboards/opportunities/assets/youtube-sentiment-overview.png)
+![Panel de control de Análisis de visibilidad y reputación de YouTube con citas](/help/dashboards/opportunities/assets/youtube-sentiment-overview.png)
 
 ## Funcionamiento
 
-Adobe Brand Visibility supervisa los vídeos de YouTube citados por los sistemas de IA para buscar indicaciones en el conjunto de indicaciones del panel de control Presencia de marca. Cuando se detectan vídeos citados, analiza esos vídeos y sus comentarios en busca de menciones a la marca, opiniones, la cuota de voz y las citas de IA. Compara el rendimiento de su marca con otras marcas del mercado y marcas asociadas, identifica temas recurrentes que impulsan la opinión y genera recomendaciones para abordar las brechas de percepción.
+Adobe Brand Visibility supervisa los vídeos de YouTube citados por los sistemas de IA para buscar indicaciones en el conjunto de indicaciones del panel de control Presencia de marca. Cuando se detectan vídeos citados, analiza esos vídeos y sus comentarios en busca de menciones a la marca, opiniones, la cuota de voz y las citas de IA. Compara el rendimiento de su marca con el de otras marcas del mercado y las marcas asociadas, identifica los temas recurrentes que influyen en la opinión y ofrece recomendaciones para subsanar las diferencias de percepción.
 
 Si no se citan vídeos de YouTube para las indicaciones del conjunto de indicaciones, esta oportunidad no aparecerá en el panel de control.
 
@@ -87,15 +87,15 @@ La pestaña **Rendimiento** ofrece un desglose detallado del rendimiento de su m
 
 ### Panorama del mercado
 
-Paisaje del mercado: comparación con otras marcas del mercado basada en menciones
+Panorama del mercado: comparación con otras marcas del mercado basada en menciones
 
 ![Panorama del mercado](/help/dashboards/opportunities/assets/youtube-sentiment-market-landscape.png)
 
 Incluye lo siguiente:
 
-- **Menciones de la marca en vídeos**: su cuota de voz frente a las marcas asociadas y otras marcas del mercado.
+- **Menciones de la marca en vídeos**: su cuota de voz frente a marcas asociadas y otras marcas del mercado.
 - **Menciones de marca en comentarios**: la misma comparación aplicada al contenido de los comentarios.
-- **Seguimiento del mercado**: Un gráfico filtrable donde puedes seleccionar hasta cinco otras marcas para comparar la cuota de voz entre vídeos y comentarios.
+- **Seguimiento del mercado**: un gráfico filtrable donde puede seleccionar hasta cinco otras marcas para comparar la cuota de voz en vídeos y comentarios.
 
 ### Análisis de opinión
 
@@ -135,9 +135,9 @@ La tabla **Temas** aparece en la misma vista Rendimiento que la tabla Vídeos; c
 
 ## Probar en la demostración
 
-Vea la oportunidad de análisis de visibilidad y reputación de YouTube en acción usando el entorno de demostración de Frescopa.
+Vea en acción la oportunidad Análisis de visibilidad y reputación de YouTube con citas usando el entorno de demostración de Frescopa.
 
-[Ver Análisis de visibilidad y reputación de YouTube en la demostración de Frescopa](https://play.bv.now/org/demo-org/opportunities/youtube-analysis/971280f5-6a07-4506-85bf-d7419dca9803?siteId=frescopa-demo)
+[Vea Análisis de visibilidad y reputación de YouTube con citas en la demostración de Frescopa](https://play.bv.now/org/demo-org/opportunities/youtube-analysis/971280f5-6a07-4506-85bf-d7419dca9803?siteId=frescopa-demo)
 
 ## Preguntas frecuentes
 
@@ -161,9 +161,9 @@ La cuota de voz es el porcentaje que representa su marca respecto al total de me
 
 Las citas de IA muestran cuántas respuestas de IA citaron un vídeo determinado. Un mayor número de citas de IA indica que los sistemas de IA utilizan activamente el vídeo a la hora de generar respuestas sobre temas relacionados, lo que hace que la opinión de esos vídeos sea especialmente importante para la representación de IA de su marca.
 
-**¿Cómo se identifican otras marcas en el mercado?**
+**¿Cómo se identifican otras marcas del mercado?**
 
-Otras marcas del mercado se identifican automáticamente en función del sector de su marca y de las marcas que se mencionan en el contenido analizado con mayor frecuencia. También puede seleccionar manualmente hasta cinco marcas para comparar en el gráfico Seguimiento del mercado.
+Otras marcas del mercado se identifican automáticamente en función del sector de su marca y de las marcas que se mencionan conjuntamente con más frecuencia en el contenido analizado. También puede seleccionar manualmente hasta cinco marcas para comparar en el gráfico Seguimiento del mercado.
 
 **¿Con qué frecuencia se actualiza el análisis?**
 

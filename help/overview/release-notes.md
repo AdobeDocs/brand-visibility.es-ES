@@ -26,15 +26,30 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 99bb63d46a9547ddca48f1c90ccf47b02cf2dcbe
-workflow-type: ht
-source-wordcount: '3195'
-ht-degree: 100%
+source-git-commit: 949dd9469d14fc81a231996fbec702a42bca5a18
+workflow-type: tm+mt
+source-wordcount: '3369'
+ht-degree: 95%
 ---
 
 # Notas de la versión
 
 Adobe Brand Visibility se actualiza regularmente con nuevas funciones, mejoras y correcciones de errores. Revise las notas de la versión que se muestran a continuación para conocer los cambios realizados en cada versión.
+
+## 2026-10-09
+
+**Novedades:**
+
+* **Afirmaciones de marca**
+  * **Buscar en todas las reclamaciones**: en las reclamaciones de marca, busque el texto de las reclamaciones de la lista de todas las reclamaciones, con recuentos, filtros y paginación sincronizados, para que pueda ir directamente a una reclamación específica.
+* **Visibilidad de IA**
+  * **Elija peticiones de datos antes del seguimiento**: cuando rastrea un tema en Visibilidad de IA, ahora puede elegir las peticiones de datos individuales que desea agregar en lugar de agregar cada petición de datos automáticamente, de modo que el seguimiento solo cubre las peticiones de datos que desee.
+* **Estrategia de indicaciones**
+  * **Acciones de sugerencias más seguras**: en las tarjetas de sugerencias de estrategia rápida, Rastrear todo ahora aparece antes de Descartar, por lo que es menos probable que descartes una sugerencia por accidente.
+* **Biblioteca de indicaciones**
+  * **Progreso en segundo plano más claro**: ahora las importaciones, escrituras y eliminaciones de mensajes muestran un estado más confiable mientras el trabajo continúa en segundo plano, para que pueda saber si los cambios aún se están procesando o están completados.
+  * **Eliminación más segura del mensaje**: la confirmación de eliminación ahora advierte que los datos históricos se eliminarán de forma permanente y una tarjeta de comentarios rediseñada le permite explicar opcionalmente por qué está eliminando, de modo que sepa a qué se rinde antes de confirmar
+
 
 ## 03-10-2026
 

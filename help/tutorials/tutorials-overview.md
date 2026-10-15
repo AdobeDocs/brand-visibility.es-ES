@@ -1,27 +1,33 @@
 ---
 title: Información general sobre Adobe Brand Visibility
-description: Obtenga información sobre cómo Adobe Brand Visibility aumenta la visibilidad de la marca en la búsqueda basada en la IA.Realice un seguimiento de menciones, citas y datos. Empiece a optimizar hoy mismo para mejorar la participación y la influencia.
+description: Obtenga información sobre cómo Adobe Brand Visibility aumenta la visibilidad de la marca en la búsqueda basada en la IA. Realice un seguimiento de menciones, citas y datos. Empiece a optimizar hoy mismo para mejorar la participación y la influencia.
 autotag-review: '2026-07-15T18:01:55.084Z'
 TQID: 'https://experienceleague.adobe.com/CLacB5dkUfEGpogS6f79CflqoSXpUtJmYLHmj53M2bs'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+    internal-label: Getting started
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+    internal-label: Leader
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+    internal-label: Content strategy
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 512
+workflow-type: tm+mt
+source-wordcount: '512'
 ht-degree: 100%
-
 ---
-
 
 # Información general sobre Adobe Brand Visibility
 
@@ -35,7 +41,7 @@ Esta página detalla lo siguiente:
 
 ## ¿Qué es Adobe Brand Visibility?
 
-Adobe Brand Visibility es una aplicación basada en la IA generativa para la optimización del motor generativo (también denominada optimización del motor de respuesta), diseñada para ayudar a las marcas a mejorar su visibilidad, precisión e influencia en entornos de búsqueda basados en la IA.Proporciona datos sobre la presencia de marca en las respuestas generadas por IA, ofrece recomendaciones de contenido prescriptivo y automatiza las correcciones de la optimización.
+Adobe Brand Visibility es una aplicación basada en la IA generativa para la optimización del motor generativo (también denominada optimización del motor de respuesta), diseñada para ayudar a las marcas a mejorar su visibilidad, precisión e influencia en entornos de búsqueda basados en la IA. Proporciona datos sobre la presencia de marca en las respuestas generadas por IA, ofrece recomendaciones de contenido prescriptivo y automatiza las correcciones de la optimización.
 
 ## ¿Cuáles son las capacidades de Adobe Brand Visibility?
 
@@ -67,7 +73,7 @@ La optimización del motor generativo es interfuncional por naturaleza. Adobe Br
 Con Adobe Brand Visibility, puede:
 
 **Medir la visibilidad de la marca**: realice un seguimiento de cuándo, dónde y con qué frecuencia se menciona su marca en los resultados de la búsqueda con tecnología de IA. Supere las conjeturas con una puntuación de visibilidad clara que pueda comparar a lo largo del tiempo.
-**Competidores de referencia**: descubra cómo se posiciona su marca frente a la competencia en motores generativos.Identifique las lagunas de la cuota de voz y descubra las ventajas competitivas.
+**Competidores de referencia**: descubra cómo se posiciona su marca frente a la competencia en motores generativos. Identifique las lagunas de la cuota de voz y descubra las ventajas competitivas.
 **Descubrir oportunidades procesables**: identifique oportunidades de contenido (p. ej., preguntas frecuentes, resúmenes, esquemas) y oportunidades técnicas (rastreabilidad, problemas de indexación) que aumenten directamente las menciones y citas.
 **Rastrear el impacto del tráfico de la IA**: monitorice el tráfico agéntico (de los asistentes de IA) y el tráfico de referencia (los clics de los usuarios procedentes de las citas) hacia sus propiedades. Vincule la visibilidad de GEO con la participación real.
 **Habilitar la colaboración en equipo**: comparta paneles de control, asigne propietarios para indicaciones o categorías y asegúrese de que se realice un seguimiento de los objetivos de visibilidad en las funciones de marketing, de optimización del motor de búsqueda (SEO) y de comunicaciones.

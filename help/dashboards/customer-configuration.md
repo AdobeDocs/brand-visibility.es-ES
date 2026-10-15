@@ -6,33 +6,42 @@ autotag-review: '2026-07-15T17:48:20.742Z'
 TQID: 'https://experienceleague.adobe.com/BvaFF-pMzojy1TNZvCQQRbcT5c5AQ75OqjclmDi14Z0'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: c898dfb2-0885-42fb-b2af-b2d756752646
+    internal-label: Best practices
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
 subfeature_v2:
   - id: e69d5a42-0217-4ca5-9396-a9a826a170da
+    internal-label: Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+    internal-label: Content strategy
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 3966
+workflow-type: tm+mt
+source-wordcount: '3966'
 ht-degree: 100%
-
 ---
-
 
 # Configuración del cliente {#customer-configuration}
 
 >[!WARNING]
 >
->Esta página se conserva únicamente como referencia heredada.La configuración se ha trasladado al panel [Administración de marcas](/help/dashboards/brands-management.md).
+>Esta página se conserva únicamente como referencia heredada. La configuración se ha trasladado al panel [Administración de marcas](/help/dashboards/brands-management.md).
 
 El panel de control Configuración del cliente es una potente herramienta que proporciona perspectivas sobre la visibilidad de su marca en los LLM. Al configurar correctamente categorías, temas e indicaciones, puede asegurarse de que la marca esté bien posicionada para aparecer en las respuestas generadas por LLM. Esta configuración garantiza que la plataforma adapte las perspectivas a su contexto empresarial, lo que permite una visibilidad precisa, tráfico y análisis de oportunidades.
 
@@ -47,7 +56,7 @@ Para configurar cómo Adobe Brand Visibility monitoriza y analiza su presencia d
 * [Otras marcas](#other-brands)
 * [Alias de marca](#brand-aliases)
 * [Configuración de CDN](#agentic-cdn)
-* [Google Search Console](#google-console)
+* [Consola de búsqueda de Google](#google-console)
 * [Sugerencias de indicaciones basadas en intentos de citas y tráfico de referencia](#prompt-suggestions)
 
 Si se encuentra en la [experiencia centrada en la marca](/help/overview/quick-start.md#brand-centric-experience), vaya a **Administración de marcas** para configurar marcas, alias de marcas y definir los competidores de los cuales desea realizar un seguimiento. **Administración de marcas** también se usa para configurar integraciones como Google Search Console, Adobe Analytics y el reenvío de registros de CDN en relación con las direcciones URL asociadas con las marcas. Para ello, haga clic en las pestañas correspondientes: GSC, CDN, etc.
@@ -131,7 +140,7 @@ Para eliminar un alias de marca, haga clic en el icono **Eliminar** en la lista 
 
 ## Configuración de CDN {#cdn-configuration}
 
-Desde esta pestaña, puede configurar los flujos de CDN para permitir que Adobe Brand Visibility analice los datos de CDN.Estos datos se utilizarán para impulsar los paneles de control (como el tráfico agéntico), lo que proporcionará perspectivas sobre los patrones de tráfico, las métricas de rendimiento y las oportunidades de optimización. Para incorporar su proveedor de CDN, haga clic en **Incorporar CDN**.
+Desde esta pestaña, puede configurar los flujos de CDN para permitir que Adobe Brand Visibility analice los datos de CDN. Estos datos se utilizarán para impulsar los paneles de control (como el tráfico agéntico), lo que proporcionará perspectivas sobre los patrones de tráfico, las métricas de rendimiento y las oportunidades de optimización. Para incorporar su proveedor de CDN, haga clic en **Incorporar CDN**.
 
 ![CDN de configuración de cliente](/help/overview/assets/cc-cdn.png)
 
@@ -142,9 +151,9 @@ En la ventana **Incorporar proveedor de CDN**, haga lo siguiente:
 
 Si selecciona **Otro**, tendrá que ponerse en contacto con llmo-now@adobe.com para obtener ayuda.
 
-## Google Search Console {#google-console}
+## Consola de búsqueda de Google {#google-console}
 
-Adobe Brand Visibility le permite integrar su cuenta de Google Search Console para incorporar consultas de búsqueda reales directamente en la interfaz.Al mostrar consultas reales de Google Search Console, puede crear conjuntos de indicaciones basados en el comportamiento de búsqueda real y en patrones de detección con alta intención. Esto le ayuda a priorizar las indicaciones en función de la demanda comprobada y adapta los esfuerzos de optimización de LLM a la forma en que los usuarios realizan búsquedas actualmente. Además, tendrá control total porque las consultas nunca se añaden automáticamente y deben seleccionarse explícitamente antes de convertirse en indicaciones activas.
+Adobe Brand Visibility le permite integrar su cuenta de Google Search Console para incorporar consultas de búsqueda reales directamente en la interfaz. Al mostrar consultas reales de Google Search Console, puede crear conjuntos de indicaciones basados en el comportamiento de búsqueda real y en patrones de detección con alta intención. Esto le ayuda a priorizar las indicaciones en función de la demanda comprobada y adapta los esfuerzos de optimización de LLM a la forma en que los usuarios realizan búsquedas actualmente. Además, tendrá control total porque las consultas nunca se añaden automáticamente y deben seleccionarse explícitamente antes de convertirse en indicaciones activas.
 
 ### Funcionamiento {#how-it-works}
 
@@ -164,7 +173,7 @@ Cada consulta se analiza para determinar su significado semántico (lo que el us
 
 #### Paso 3: Agrupar en categorías y temas {#gsc-three}
 
-Las consultas relacionadas se agrupan automáticamente en **categorías** (temas empresariales generales) y **temas** (subtemas centrados dentro de cada categoría). El sistema prioriza las categorías que ya están configuradas en la configuración de Adobe Brand Visibility.Además, también pueden surgir nuevas categorías que los datos de búsqueda revelen, pero que aún no se estén monitorizando. En el siguiente diagrama se muestra un ejemplo de categorías y temas para una marca de muebles:
+Las consultas relacionadas se agrupan automáticamente en **categorías** (temas empresariales generales) y **temas** (subtemas centrados dentro de cada categoría). El sistema prioriza las categorías que ya están configuradas en la configuración de Adobe Brand Visibility. Además, también pueden surgir nuevas categorías que los datos de búsqueda revelen, pero que aún no se estén monitorizando. En el siguiente diagrama se muestra un ejemplo de categorías y temas para una marca de muebles:
 
 ![Marca de muebles](/help/dashboards/assets/diagram-example.png)
 
@@ -281,7 +290,7 @@ Los datos de Presencia de marca de las indicaciones recién añadidas aparecerá
 
 En lugar de adivinar qué indicaciones importan, **Sugerencias de indicaciones** empiezan por lo que los agentes de IA y los usuarios ya están accediendo o a lo que se hace referencia en el sitio.
 
-Adobe Brand Visibility analiza sus datos de CDN para identificar a qué páginas acceden ya de forma coherente los agentes de IA (intentos de cita) y los usuarios de referencia (tráfico de referencia de LLM).Después, genera automáticamente sugerencias de indicaciones en función de los huecos en la cobertura de mensajes actual. En lugar de adivinar qué direcciones URL priorizar y qué indicaciones crear, el flujo de trabajo comienza a partir de señales de tráfico reales: páginas a las que los agentes ya están buscando y, a continuación, definiendo el tipo de indicaciones de los usuarios que esas páginas deben responder.
+Adobe Brand Visibility analiza sus datos de CDN para identificar a qué páginas acceden ya de forma coherente los agentes de IA (intentos de cita) y los usuarios de referencia (tráfico de referencia de LLM). Después, genera automáticamente sugerencias de indicaciones en función de los huecos en la cobertura de mensajes actual. En lugar de adivinar qué direcciones URL priorizar y qué indicaciones crear, el flujo de trabajo comienza a partir de señales de tráfico reales: páginas a las que los agentes ya están buscando y, a continuación, definiendo el tipo de indicaciones de los usuarios que esas páginas deben responder.
 
 Cuando los agentes de IA ya acceden de forma constante a una página, la pregunta no es cómo hacer que los agentes conozcan la página, sino qué preguntas podrían responder sobre el contenido de la página. Si no hay mensajes configurados para estas páginas, no tendrá visibilidad de cómo se muestra su marca en las respuestas de IA sobre los temas más importantes. Las sugerencias de indicaciones del tráfico agéntico cierran esa brecha para que pueda iniciar el seguimiento y mejorar la visibilidad de la marca de las páginas en las que los agentes ya están más activos.
 

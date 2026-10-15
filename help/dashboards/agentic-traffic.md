@@ -6,22 +6,26 @@ autotag-review: '2026-07-15T17:38:14.233Z'
 TQID: 'https://experienceleague.adobe.com/4pvsCwqZXkX7xOJWqKge6rkJYaAq27cSjLeTxaA4ysM'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
 subfeature_v2:
   - id: e06fae5f-830b-4222-a469-b5e148d36465
+    internal-label: Agentic traffic
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1253
+workflow-type: tm+mt
+source-wordcount: '1253'
 ht-degree: 100%
-
 ---
-
 
 # Tráfico agéntico {#agentic-traffic}
 
@@ -48,7 +52,7 @@ Puede añadir información de reenvío de registros de CDN accediendo a **Admini
 
 Para obtener más información sobre el reenvío de registros al utilizar una CDN administrada por el cliente (BYOCDN), consulte [Información general sobre el reenvío de registros BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md)
 
-Adobe Brand Visibility procesa un subconjunto de campos de los registros de CDN.Aunque los nombres de los campos de registro sin procesar varían según el proveedor de CDN, se normalizan y presentan de la siguiente manera:
+Adobe Brand Visibility procesa un subconjunto de campos de los registros de CDN. Aunque los nombres de los campos de registro sin procesar varían según el proveedor de CDN, se normalizan y presentan de la siguiente manera:
 
 * URL (parámetros de ruta y consulta)
 * Agente de usuario

@@ -1,15 +1,14 @@
 ---
 source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '159'
 ht-degree: 100%
-
 ---
 # Fragmentos
 
 ## Comprobación del estado del enrutamiento en Adobe Brand Visibility {#verify-routing-status-in-ui}
 
-El estado del enrutamiento de tráfico también se puede comprobar en la IU de Adobe Brand Visibility.Vaya a **Configuración del cliente** y seleccione la pestaña **Configuración de la CDN**.
+El estado del enrutamiento de tráfico también se puede comprobar en la IU de Adobe Brand Visibility. Vaya a **Configuración del cliente** y seleccione la pestaña **Configuración de la CDN**.
 
 ![Implementar optimizaciones en agentes de IA: completado](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick.png)
 

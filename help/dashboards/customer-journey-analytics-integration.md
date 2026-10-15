@@ -3,16 +3,14 @@ title: Integración de Customer Journey Analytics
 description: Aprenda a conectar Customer Journey Analytics (CJA) con Adobe Brand Visibility para medir el descubrimiento basado en la IA, la participación en el sitio y los resultados comerciales en el panel de control de Tráfico de referencia.
 feature: Referral Traffic
 source-git-commit: 5fbf99d1003739eb239cd7ad725c858ba5d7c853
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1534'
 ht-degree: 100%
-
 ---
-
 
 # Integración de Customer Journey Analytics
 
-La integración de Customer Journey Analytics (CJA) conecta Adobe Brand Visibility con los datos CJA de su organización para que pueda medir cómo el descubrimiento basado en la IA se traduce en una participación real en el sitio web, conversiones y resultados comerciales.Una vez finalizada la integración, los datos estarán disponibles en el panel de control **Tráfico de referencia** en la pestaña **Impacto comercial**.
+La integración de Customer Journey Analytics (CJA) conecta Adobe Brand Visibility con los datos CJA de su organización para que pueda medir cómo el descubrimiento basado en la IA se traduce en una participación real en el sitio web, conversiones y resultados comerciales. Una vez finalizada la integración, los datos estarán disponibles en el panel de control **Tráfico de referencia** en la pestaña **Impacto comercial**.
 
 La conexión con CJA le permite conocer lo siguiente:
 
@@ -25,7 +23,7 @@ La conexión con CJA le permite conocer lo siguiente:
 
 La integración de CJA está disponible una vez que se haya habilitado para su organización. Cuando está disponible, **Customer Journey Analytics** aparece junto con Adobe Analytics y GA4 en el selector de proveedor de análisis en **Administración de marcas > Analytics**.
 
-El acceso de CJA es independiente al acceso de Adobe Brand Visibility.El usuario de Adobe que haya iniciado la sesión debe tener un derecho de CJA activo y acceso a la vista de datos necesaria en la misma organización de IMS que el sitio de Adobe Brand Visibility seleccionado.
+El acceso de CJA es independiente al acceso de Adobe Brand Visibility. El usuario de Adobe que haya iniciado la sesión debe tener un derecho de CJA activo y acceso a la vista de datos necesaria en la misma organización de IMS que el sitio de Adobe Brand Visibility seleccionado.
 
 ## Antes de empezar {#before-you-begin}
 
@@ -68,7 +66,7 @@ El flujo de conexión empieza desde el panel de control [Tráfico de referencia]
 
    ![Asignación de campos obligatoria entre los campos de Impacto comercial y los componentes de CJA](/help/dashboards/assets/brands-management-cja-review-required-mapping.png)
 
-1. Seleccione **Guardar y habilitar**. Después de guardar, la configuración muestra el estado **Conectado**.Seleccione **Ir al panel de control de tráfico de referencia** para regresar a **Tráfico de referencia > Impacto comercial**.
+1. Seleccione **Guardar y habilitar**. Después de guardar, la configuración muestra el estado **Conectado**. Seleccione **Ir al panel de control de tráfico de referencia** para regresar a **Tráfico de referencia > Impacto comercial**.
 
    ![Configuración de Adobe Brand Visibility mostrando el estado Conectado para Customer Journey Analytics](/help/dashboards/assets/brands-management-cja-connected.png)
 
@@ -102,7 +100,7 @@ Las vistas de datos de CJA pueden exponer el mismo concepto empresarial en difer
 | Dominio de referencia | Dimensión que contiene el host o dominio de referencia |
 | País | Dimensión que contiene el país del visitante |
 | Tipo de dispositivo | Dimensión que contiene la categoría o el tipo de dispositivo |
-| Vistas de la página | Métrica que representa las vistas de página |
+| Vistas de página | Métrica que representa las vistas de página |
 | Visitas | Métrica que representa visitas o sesiones |
 | Visitantes | Métrica que representa a los visitantes |
 
@@ -161,11 +159,11 @@ Este conjunto de datos favorece la información de Impacto comercial para:
 
 P: ¿Necesito una cuenta técnica, un ID de cliente o un Secreto de cliente?
 
-No.Utilice su inicio de sesión de Adobe existente. Adobe Brand Visibility administra las credenciales utilizadas para las lecturas programadas de la API de CJA.
+No. Utilice su inicio de sesión de Adobe existente. Adobe Brand Visibility administra las credenciales utilizadas para las lecturas programadas de la API de CJA.
 
 P: ¿Abre la conexión una ventana de OAuth independiente?
 
-No.La incorporación de CJA utiliza la sesión de Adobe que ya está activa en Adobe Brand Visibility.
+No. La incorporación de CJA utiliza la sesión de Adobe que ya está activa en Adobe Brand Visibility.
 
 P: ¿Por qué falta Customer Journey Analytics en el selector de proveedores?
 
@@ -189,7 +187,7 @@ Consulte [Datos ingeridos](#data-ingested) más arriba. Adobe Brand Visibility r
 
 P: ¿Se ingieren los identificadores de usuario?
 
-No.Adobe Brand Visibility no solicita ECID, dirección IP, ID de cookie ni ID de dispositivo en esta integración.
+No. Adobe Brand Visibility no solicita ECID, dirección IP, ID de cookie ni ID de dispositivo en esta integración.
 
 P: ¿Se ingieren direcciones URL completas, cadenas de consulta o el contenido de página?
 

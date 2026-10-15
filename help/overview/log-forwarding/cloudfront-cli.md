@@ -6,31 +6,40 @@ autotag-review: '2026-07-15T17:46:48.888Z'
 TQID: 'https://experienceleague.adobe.com/g3et1xycA6wCBl6hZ8CPVG9i0IppDN-SashlekY6pNM'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+    internal-label: CDN log forwarding
   - id: e69d5a42-0217-4ca5-9396-a9a826a170da
+    internal-label: Configuration
   - id: e06fae5f-830b-4222-a469-b5e148d36465
+    internal-label: Agentic traffic
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
+    internal-label: Security
   - id: d3cdead0-685a-4489-9250-4bb709942f66
+    internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 381
+workflow-type: tm+mt
+source-wordcount: '381'
 ht-degree: 100%
-
 ---
-
 
 # Reenvío de registros: CloudFront (CLI de AWS) {#log-forwarding-cloudfront-cli}
 
-En esta página se explica con detalle cómo reenviar registros de CDN de CloudFront al bloque S3 de Adobe para la recopilación de datos de tráfico agéntico. Utilizará la página de configuración de CDN de Adobe Brand Visibility para incorporarse a Adobe Brand Visibility.Una vez completado el proceso de incorporación, siga los pasos que se indican en esta página para configurar el reenvío de registros mediante la [Interfaz de línea de comandos de AWS](https://aws.amazon.com/cli/) en el [Paso 2](#step-2-cli).
+En esta página se explica con detalle cómo reenviar registros de CDN de CloudFront al bloque S3 de Adobe para la recopilación de datos de tráfico agéntico. Utilizará la página de configuración de CDN de Adobe Brand Visibility para incorporarse a Adobe Brand Visibility. Una vez completado el proceso de incorporación, siga los pasos que se indican en esta página para configurar el reenvío de registros mediante la [Interfaz de línea de comandos de AWS](https://aws.amazon.com/cli/) en el [Paso 2](#step-2-cli).
 
 >[!NOTE]
 >
@@ -38,7 +47,7 @@ En esta página se explica con detalle cómo reenviar registros de CDN de CloudF
 
 ## Paso 1: Incorporación en Adobe Brand Visibility {#step-1}
 
-En la página Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/):
+En la página de Adobe Brand Visibility, [https://abv.adobe.com/](https://abv.adobe.com/):
 
 1. Vaya a **Administración de marcas**.
 

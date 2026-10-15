@@ -6,26 +6,34 @@ autotag-review: '2026-07-15T17:28:13.287Z'
 TQID: 'https://experienceleague.adobe.com/PWMllnv-p7VBlmv6bZ8jUQtLPSGW3jMH3RuikgyRKKw'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
 subfeature_v2:
   - id: e06fae5f-830b-4222-a469-b5e148d36465
+    internal-label: Agentic traffic
   - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
+    internal-label: Technical GEO
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
+    internal-label: Troubleshooting
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
+    internal-label: Accessibility
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
+    internal-label: Security
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1052
+workflow-type: tm+mt
+source-wordcount: '1052'
 ht-degree: 100%
-
 ---
-
 
 # Errores del tráfico agéntico
 
@@ -52,7 +60,7 @@ Adobe Brand Visibility consulta los registros de CDN a través de Athena para id
 
 Las direcciones URL se validan antes de mostrarse para filtrar los falsos positivos y los datos obsoletos. Adobe Brand Visibility vuelve a probar cada URL para confirmar su estado actual y compara las respuestas del agente de IA con las respuestas del explorador humano para identificar problemas específicos del rastreador.
 
-Para los **errores 404**, las sugerencias funcionan con tecnología de IA.Como tal, Adobe Brand Visibility analiza la estructura y el contenido de la URL dañada para recomendar URL alternativas que preserven la intención del usuario, junto con una puntuación de confianza y un motivo que explique la recomendación.
+Para los **errores 404**, las sugerencias funcionan con tecnología de IA. Como tal, Adobe Brand Visibility analiza la estructura y el contenido de la URL dañada para recomendar URL alternativas que preserven la intención del usuario, junto con una puntuación de confianza y un motivo que explique la recomendación.
 
 Para los errores **403 y 5xx**, las sugerencias se basan en plantillas y ofrecen directrices específicas para cada tipo de error.
 
@@ -118,7 +126,7 @@ Algunas configuraciones de seguridad o de control de acceso pueden bloquear el a
 
 **¿Cómo se filtran los falsos positivos?**
 
-Adobe Brand Visibility vuelve a probar las URL para confirmar su estado actual antes de mostrarlas como sugerencias y compara las respuestas del agente de IA con las respuestas del explorador humano para identificar problemas específicos del rastreador.No se muestran las direcciones URL que ya no devuelven errores.
+Adobe Brand Visibility vuelve a probar las URL para confirmar su estado actual antes de mostrarlas como sugerencias y compara las respuestas del agente de IA con las respuestas del explorador humano para identificar problemas específicos del rastreador. No se muestran las direcciones URL que ya no devuelven errores.
 
 **¿Con qué frecuencia se actualiza el análisis?**
 

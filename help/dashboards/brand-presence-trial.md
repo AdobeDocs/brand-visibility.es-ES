@@ -6,23 +6,28 @@ autotag-review: '2026-07-15T17:44:10.254Z'
 TQID: 'https://experienceleague.adobe.com/XBRLNcs-1flf9qdYI93NAwqusTP8i8-1ulTfz-iLD-4'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+    internal-label: Brand intelligence
 subfeature_v2:
   - id: f718ad75-b1df-4dc1-89bf-0c3167e83b33
+    internal-label: Brand presence
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1364
+workflow-type: tm+mt
+source-wordcount: '1364'
 ht-degree: 100%
-
 ---
-
 
 # Presencia de marca {#brand-presence}
 
@@ -80,7 +85,7 @@ Los indicadores de tendencia de cada métrica clave muestran cómo cambian estos
 
 ## Seguimiento del mercado {#market-tracking}
 
-En la sección de Seguimiento del mercado puede seleccionar hasta cinco marcas más y comparar sus menciones y citas con las de su marca.De este modo, puede ver y comparar su rendimiento en relación con otras marcas.
+En la sección de Seguimiento del mercado puede seleccionar hasta cinco marcas más y comparar sus menciones y citas con las de su marca. De este modo, puede ver y comparar su rendimiento en relación con otras marcas.
 
 ![Seguimiento del mercado](/help/dashboards/assets/other-comparison.png)
 
@@ -88,7 +93,7 @@ Las otras marcas se seleccionan en la lista desplegable y los gráficos se actua
 
 ## Análisis de opinión {#sentiment-analysis}
 
-En la sección de Análisis de opinión puede realizar un seguimiento de cómo se percibe su marca en las respuestas de IA muestreadas.La métrica de opinión puede ser positiva, neutra o negativa.Por ejemplo, puede ser positivo si las respuestas resaltan la calidad del producto o negativo si mencionan un servicio deficiente. El gráfico de tendencias muestra los cambios en la percepción de marca de una semana a otra. Esta sección se rellena solo después de mencionar su marca.
+En la sección de Análisis de opinión puede realizar un seguimiento de cómo se percibe su marca en las respuestas de IA muestreadas. La métrica de opinión puede ser positiva, neutra o negativa. Por ejemplo, puede ser positivo si las respuestas resaltan la calidad del producto o negativo si mencionan un servicio deficiente. El gráfico de tendencias muestra los cambios en la percepción de marca de una semana a otra. Esta sección se rellena solo después de mencionar su marca.
 
 ![Análisis de opinión](/help/dashboards/assets/sentiment-trend.png)
 

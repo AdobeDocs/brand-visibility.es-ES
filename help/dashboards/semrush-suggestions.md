@@ -2,20 +2,18 @@
 title: Sugerencias de Semrush
 description: Descubra cómo las sugerencias de Semrush en la estrategia de indicaciones convierten los datos de visibilidad de IA de Semrush en un conjunto depurado de temas que merecen ser rastreados.
 source-git-commit: 7dc90f58c399218153bd1014b9d058998b0bd6a6
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '767'
 ht-degree: 100%
-
 ---
-
 
 # Sugerencias de Semrush
 
 Las sugerencias de Semrush son recomendaciones de indicaciones en la Estrategia de indicaciones que convierten los datos de visibilidad de IA de Semrush en un conjunto depurado de temas que merecen ser rastreados, personalizados para su marca y su competencia, y organizados por el tipo de oportunidad que cada uno representa.
 
-Semrush analiza cómo aparecen las marcas en las respuestas generadas por IA en ChatGPT, Gemini, Información general sobre Google AI y Modo Google AI.Las sugerencias de Semrush utilizan esos datos para presentar los temas en los que su marca puede mejorar más, o defender, su visibilidad, de modo que no tenga que adivinar qué indicaciones añadir a su monitorización.
+Semrush analiza cómo aparecen las marcas en las respuestas generadas por IA en ChatGPT, Gemini, Información general sobre Google AI y Modo Google AI. Las sugerencias de Semrush utilizan esos datos para presentar los temas en los que su marca puede mejorar más, o defender, su visibilidad, de modo que no tenga que adivinar qué indicaciones añadir a su monitorización.
 
-Encontrará sugerencias de Semrush en **Estrategia de indicaciones**. Filtre la cola de sugerencias por origen para ver únicamente las recomendaciones de Semrush; cada tarjeta de Semrush está marcada con el distintivo **Semrush**.A partir de ahí, revise los temas de cada sugerencia y añada los que desee a la Biblioteca de indicaciones.
+Encontrará sugerencias de Semrush en **Estrategia de indicaciones**. Filtre la cola de sugerencias por origen para ver únicamente las recomendaciones de Semrush; cada tarjeta de Semrush está marcada con el distintivo **Semrush**. A partir de ahí, revise los temas de cada sugerencia y añada los que desee a la Biblioteca de indicaciones.
 
 ## Utilice las sugerencias de Semrush para lo siguiente: {#use-semrush-suggestions-to}
 

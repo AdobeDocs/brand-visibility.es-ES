@@ -2,7 +2,7 @@
 title: Afirmaciones de marca
 description: Descubra cómo las afirmaciones de marca en Adobe Brand Visibility revelan lo que los sistemas de IA dicen sobre su marca, para que pueda identificar percepciones, priorizar afirmaciones y actuar.
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1236'
 ht-degree: 100%
 ---

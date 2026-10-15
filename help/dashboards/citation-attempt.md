@@ -2,12 +2,10 @@
 title: Intento de cita
 description: Descubra cómo Intento de cita le ayuda a identificar lagunas en la biblioteca de indicaciones al recomendar indicaciones para páginas que los sistemas de IA ya están citando.
 source-git-commit: ec95f76ba93fe891f748a03772e2bda206c3fd6a
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '433'
 ht-degree: 100%
-
 ---
-
 
 # Intento de cita
 

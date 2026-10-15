@@ -6,24 +6,30 @@ autotag-review: '2026-07-15T16:46:49.693Z'
 TQID: 'https://experienceleague.adobe.com/H0p8HV2bf1KuKYqF1ByAF2BpGlb4YScsWDQU5mMkTRY'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
 subfeature_v2:
   - id: e69d5a42-0217-4ca5-9396-a9a826a170da
+    internal-label: Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
+    internal-label: Measurement
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 080ca6ca28d213a151ce524f7fb4056ea0e57c9e
-workflow-type: ht
-source-wordcount: 1175
+workflow-type: tm+mt
+source-wordcount: '1175'
 ht-degree: 100%
-
 ---
-
 
 # Integración de Adobe Analytics
 
@@ -41,7 +47,7 @@ Esta integración tiende un puente entre la medición de la visibilidad de la IA
 
 >[!IMPORTANT]
 >
->La integración de Adobe Analytics está incluida en la oferta de pago de Adobe Brand Visibility.Los clientes que utilicen la versión de prueba gratuita no podrán conectar Adobe Analytics hasta que actualicen a una oferta de pago.
+>La integración de Adobe Analytics está incluida en la oferta de pago de Adobe Brand Visibility. Los clientes que utilicen la versión de prueba gratuita no podrán conectar Adobe Analytics hasta que actualicen a una oferta de pago.
 
 ## Conectar Adobe Analytics con el panel de control de tráfico de referencia {#connect}
 
@@ -62,7 +68,7 @@ No es necesario crear un proyecto de Adobe Developer Console ni proporcionar una
 
    ![Tráfico de referencia, pestaña Impacto comercial con el banner Conéctese para ver el impacto comercial](/help/dashboards/assets/referral-traffic-business-impact-connect.png)
 
-1. Seleccione **Conectarse a Analytics**, que le dirigirá automáticamente a **Administración de marcas > Analytics**.En el selector de proveedores de Analytics, seleccione **Conectar Adobe Analytics**.
+1. Seleccione **Conectarse a Analytics**, que le dirigirá automáticamente a **Administración de marcas > Analytics**. En el selector de proveedores de Analytics, seleccione **Conectar Adobe Analytics**.
 
    ![Selector de proveedor de Analytics en Administración de marcas, con Adobe Analytics, Google Analytics 4 y Customer Journey Analytics](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
@@ -82,7 +88,7 @@ No es necesario crear un proyecto de Adobe Developer Console ni proporcionar una
 
    ![Pantalla de revisión de Grupo de informes y Dimensión de URL de página, con la opción Guardar y habilitar](/help/dashboards/assets/brands-management-analytics-review-settings.png)
 
-1. Después de guardar, la configuración muestra el estado **Conectado**.Puede volver al panel de control de tráfico de referencia con **Ir al panel de control de tráfico de referencia**. En **Tráfico de referencia** en la pestaña **Impacto en la empresa**, el estado debería aparecer como **Conectado a Adobe Analytics**.
+1. Después de guardar, la configuración muestra el estado **Conectado**. Puede volver al panel de control de tráfico de referencia con **Ir al panel de control de tráfico de referencia**. En **Tráfico de referencia** en la pestaña **Impacto en la empresa**, el estado debería aparecer como **Conectado a Adobe Analytics**.
 
    ![Configuración de Adobe Analytics mostrando el estado Conectado, el grupo de informes y la dimensión de URL de página](/help/dashboards/assets/brands-management-analytics-connected.png)
 
@@ -165,7 +171,7 @@ Este conjunto de datos alimenta la información de Adobe Brand Visibility para:
 
 P: ¿Está disponible la integración de Adobe Analytics durante la versión de prueba?
 
-No.Esta integración solo está disponible para los clientes de pago de Adobe Brand Visibility.
+No. Esta integración solo está disponible para los clientes de pago de Adobe Brand Visibility.
 
 P: ¿Qué datos se recopilan o almacenan?
 
@@ -173,7 +179,7 @@ Consulte el capítulo [Datos ingeridos](#data-ingested) anterior. Adobe Brand Vi
 
 P: ¿Cómo se ingieren los datos?
 
-Su organización autoriza a Adobe Brand Visibility a consultar las API de Adobe Analytics.El tráfico de referencia alineado con las fuentes de LLM se consume a través de esas API.
+Su organización autoriza a Adobe Brand Visibility a consultar las API de Adobe Analytics. El tráfico de referencia alineado con las fuentes de LLM se consume a través de esas API.
 
 P: ¿Con qué frecuencia se actualizan los datos?
 
@@ -181,7 +187,7 @@ Los datos se actualizan **diariamente** (día anterior completo después de que 
 
 P: ¿Se almacenan los datos sin procesar a nivel de visita en Adobe Brand Visibility?
 
-No.Solo se utilizan métricas **agregadas** para comprender los patrones y tendencias del tráfico.
+No. Solo se utilizan métricas **agregadas** para comprender los patrones y tendencias del tráfico.
 
 P: ¿Se almacenan direcciones URL completas, cadenas de consulta o el contenido de página?
 

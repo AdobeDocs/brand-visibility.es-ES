@@ -2,18 +2,16 @@
 title: Motor de medición de impacto
 description: Descubra cómo el Motor de medición de impacto valida el impacto en el mundo real de las optimizaciones implementadas a través de Opportunity Workspace.
 source-git-commit: d06acac997675bce05c7e314f9a5a3916343f065
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '769'
 ht-degree: 100%
-
 ---
-
 
 # Motor de medición de impacto
 
 El Motor de medición de impacto valida si una optimización implementada mediante Opportunity Workspace mejoró realmente la visibilidad de su IA y convirtió una recomendación implementada en un resultado medible y verificado.
 
-Para los tipos de oportunidad admitidos, como **Recuperar visibilidad del contenido**, el Motor de medición de impacto mide automáticamente el rendimiento de la optimización y muestra los resultados clave en Opportunity Workspace.Cuando se implementa una optimización elegible, Adobe Brand Visibility hace lo siguiente:
+Para los tipos de oportunidad admitidos, como **Recuperar visibilidad del contenido**, el Motor de medición de impacto mide automáticamente el rendimiento de la optimización y muestra los resultados clave en Opportunity Workspace. Cuando se implementa una optimización elegible, Adobe Brand Visibility hace lo siguiente:
 
 1. Registra el rendimiento de línea de base antes de implementar la optimización.
 1. Implementa la optimización en las URL seleccionadas.
@@ -45,7 +43,7 @@ Un tamaño de muestra mayor ayuda a tener en cuenta la variabilidad natural de l
 
 **¿Tengo que usar el filtro de URL de alto impacto para implementar optimizaciones?**
 
-No.Puede optimizar cualquier página. Sin embargo, es más probable que las implementaciones que incluyen *URL de alto impacto* califiquen para la medición de impacto y produzcan resultados significativos.
+No. Puede optimizar cualquier página. Sin embargo, es más probable que las implementaciones que incluyen *URL de alto impacto* califiquen para la medición de impacto y produzcan resultados significativos.
 
 **¿Cómo mide el Motor de medición de impacto el impacto en la optimización?**
 
@@ -63,11 +61,11 @@ Para implementaciones de Recuperar visibilidad del contenido, el Motor de medici
 
 **¿El análisis de impacto proporciona información sobre cada URL en la implementación?**
 
-No.Todas las páginas seleccionadas están optimizadas, pero el Motor de medición de impacto solo puede medir páginas con datos suficientes para producir resultados fiables. El análisis utiliza un subconjunto representativo de las URL implementadas para reflejar el impacto general en la optimización.
+No. Todas las páginas seleccionadas están optimizadas, pero el Motor de medición de impacto solo puede medir páginas con datos suficientes para producir resultados fiables. El análisis utiliza un subconjunto representativo de las URL implementadas para reflejar el impacto general en la optimización.
 
 **¿Podría afectar la estacionalidad a los resultados del análisis?**
 
-No.El Motor de medición de impacto evalúa un conjunto fijo de indicaciones de medición antes y después de la implementación, lo que garantiza una comparación equitativa. Aunque la estacionalidad puede influir en métricas como el tráfico del sitio web o la popularidad de la página, no afecta a las mejoras en la Tasa de citas o en la Visibilidad del contenido notificadas por el análisis de impacto.
+No. El Motor de medición de impacto evalúa un conjunto fijo de indicaciones de medición antes y después de la implementación, lo que garantiza una comparación equitativa. Aunque la estacionalidad puede influir en métricas como el tráfico del sitio web o la popularidad de la página, no afecta a las mejoras en la Tasa de citas o en la Visibilidad del contenido notificadas por el análisis de impacto.
 
 **¿Por qué no veo un análisis de impacto para mi implementación?**
 

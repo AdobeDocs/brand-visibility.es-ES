@@ -2,12 +2,10 @@
 title: Personas sintéticas
 description: Descubra cómo las sugerencias de Persona sintética le ayudan a expandir la Biblioteca de indicaciones con indicaciones que reflejan cómo los distintos segmentos de audiencia interactúan con la búsqueda por IA.
 source-git-commit: bef16c314ff90f929b2510f781d186bcc24299fe
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '434'
 ht-degree: 100%
-
 ---
-
 
 # Personas sintéticas
 

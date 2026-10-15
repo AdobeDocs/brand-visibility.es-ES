@@ -6,24 +6,27 @@ autotag-review: '2026-07-15T17:51:53.586Z'
 TQID: 'https://experienceleague.adobe.com/SvWn3W6hpVsWNzfWdJFvPs94lwlKX4ufjjcXKM-6xIc'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
 subfeature_v2:
   - id: f5a6cbd1-8a9a-4c79-a6db-ba46537f516e
+    internal-label: Integrations
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1205
+workflow-type: tm+mt
+source-wordcount: '1205'
 ht-degree: 100%
-
 ---
-
 
 # Integración de Google Analytics
 
-La integración de Google Analytics 4 (GA4) conecta Adobe Brand Visibility con los datos de GA4 de su organización para que pueda medir cómo el descubrimiento impulsado por IA en plataformas como ChatGPT, Gemini, Copilot, Claude y Perplexity se traduce en participación real en el sitio web y resultados comerciales.Después de conectar una propiedad de GA4, Adobe Brand Visibility extrae las métricas de tráfico de referencia, participación y conversión que GA4 atribuye a esas fuentes y las muestra en el panel de control **Tráfico de referencia** en la pestaña **Impacto en la empresa**.
+La integración de Google Analytics 4 (GA4) conecta Adobe Brand Visibility con los datos de GA4 de su organización para que pueda medir cómo el descubrimiento impulsado por IA en plataformas como ChatGPT, Gemini, Copilot, Claude y Perplexity se traduce en participación real en el sitio web y resultados comerciales. Después de conectar una propiedad de GA4, Adobe Brand Visibility extrae las métricas de tráfico de referencia, participación y conversión que GA4 atribuye a esas fuentes y las muestra en el panel de control **Tráfico de referencia** en la pestaña **Impacto en la empresa**.
 
 >[!IMPORTANT]
 >
@@ -37,7 +40,7 @@ Para completar la conexión, necesita lo siguiente:
 * Permiso para administrar la configuración en Adobe Brand Visibility (de lo contrario, el botón Conectar está visible pero deshabilitado).
 * Un explorador que permite elementos emergentes del origen de Adobe Brand Visibility: el paso de inicio de sesión de Google se abre en una nueva pestaña.
 
-**No** tiene que crear un proyecto de Google Cloud, generar una cuenta de servicio, cargar una clave JSON o ingresar un ID de propiedad.Adobe Brand Visibility intercambia la conexión a través de la pantalla de consentimiento estándar de OAuth de Google.
+**No** tiene que crear un proyecto de Google Cloud, generar una cuenta de servicio, cargar una clave JSON o ingresar un ID de propiedad. Adobe Brand Visibility intercambia la conexión a través de la pantalla de consentimiento estándar de OAuth de Google.
 
 ## Conectar GA4 con el panel de control de tráfico de referencia {#connect}
 
@@ -49,7 +52,7 @@ El flujo de conexión empieza desde el panel de control [Tráfico de referencia]
 
    ![Tráfico de referencia, pestaña Impacto comercial con el banner Conéctese para ver el impacto comercial](/help/dashboards/assets/referral-traffic-business-impact-connect.png)
 
-1. Seleccione **Conectarse a Analytics**, que le dirigirá automáticamente a **Administración de marcas > Analytics**.En el selector de proveedores de Analytics, seleccione **Conectar Google Analytics 4**.
+1. Seleccione **Conectarse a Analytics**, que le dirigirá automáticamente a **Administración de marcas > Analytics**. En el selector de proveedores de Analytics, seleccione **Conectar Google Analytics 4**.
 
    ![Selector de proveedor de Analytics en Administración de marcas, con Adobe Analytics, Google Analytics 4 y Customer Journey Analytics](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
@@ -112,7 +115,7 @@ Cada extracción diaria recupera un informe agregado que contiene lo siguiente:
 
 ### Cómo utiliza Adobe Brand Visibility estos datos
 
-Adobe Brand Visibility utiliza estos datos para rellenar el rendimiento de nivel de página, los desgloses de origen, las divisiones de país y dispositivo y las tendencias temporales del panel de Impacto en la empresa.No se utilizan datos para entrenar modelos ni se comparten fuera del inquilino.
+Adobe Brand Visibility utiliza estos datos para rellenar el rendimiento de nivel de página, los desgloses de origen, las divisiones de país y dispositivo y las tendencias temporales del panel de Impacto en la empresa. No se utilizan datos para entrenar modelos ni se comparten fuera del inquilino.
 
 ### Qué no se ingiere
 
@@ -122,11 +125,11 @@ Sin identificadores de usuario (ID de cliente de Google, dirección IP, ID de di
 
 P: ¿Está disponible la integración de GA4 durante la versión de prueba?
 
-No.Esta integración solo está disponible para los clientes de pago de Adobe Brand Visibility.
+No. Esta integración solo está disponible para los clientes de pago de Adobe Brand Visibility.
 
 P: ¿Debo crear un proyecto o una cuenta de servicio de Google Cloud?
 
-No.La conexión es un inicio de sesión estándar de Google. Adobe Brand Visibility administra el cliente OAuth de Google del lado de Adobe; solo necesita una cuenta de Google con acceso de visor en la propiedad GA4.
+No. La conexión es un inicio de sesión estándar de Google. Adobe Brand Visibility administra el cliente OAuth de Google del lado de Adobe; solo necesita una cuenta de Google con acceso de visor en la propiedad GA4.
 
 P: ¿Qué datos se recopilan o almacenan?
 
@@ -142,7 +145,7 @@ Los datos se actualizan **diariamente** (día anterior completo después de que 
 
 P: ¿Los datos sin procesar de nivel de evento se almacenan en Adobe Brand Visibility?
 
-No.Solo se utilizan métricas **agregadas** para comprender los patrones y tendencias del tráfico.
+No. Solo se utilizan métricas **agregadas** para comprender los patrones y tendencias del tráfico.
 
 P: ¿Se almacenan direcciones URL completas, cadenas de consulta o el contenido de página?
 
@@ -166,8 +169,8 @@ Sí. Una vez completada correctamente la configuración, se rellenarán los dato
 
 P: ¿Puedo desconectar o revocar el acceso?
 
-Sí, en cualquier momento. Puede volver a conectarse a una cuenta o propiedad diferente desde la tarjeta GA4 en Adobe Brand Visibility o revocar el acceso de Adobe Brand Visibility por completo desde su cuenta de Google en [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions). La revocación del acceso detiene los nuevos datos extraídos; los datos agregados ingeridos anteriormente permanecen en Adobe Brand Visibility.
+Sí, en cualquier momento. Puede volver a conectarse a una cuenta o propiedad diferente desde la tarjeta GA4 en Adobe Brand Visibility o revocar el acceso de Adobe Brand Visibility por completo desde su cuenta de Google en [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions). La revocación del acceso detiene los nuevos datos extraídos; los datos agregados ingeridos anteriormente permanecen en Adobe Brand Visibility.
 
 P: Mi propiedad de GA4 está conectada, pero Impacto en la empresa está vacío. ¿Por qué?
 
-Adobe Brand Visibility solo extrae sesiones que el propio GA4 atribuye a una fuente o medio LLM admitido (en la actualidad: ChatGPT, Gemini, Copilot, Claude, Perplexity).Si la propiedad de GA4 aún no ha registrado sesiones de referencia de cualquiera de estas fuentes en la ventana de tiempo que se muestra, el panel estará vacío aunque la conexión esté en buen estado.
+Adobe Brand Visibility solo extrae sesiones que el propio GA4 atribuye a una fuente o medio LLM admitido (en la actualidad: ChatGPT, Gemini, Copilot, Claude, Perplexity). Si la propiedad de GA4 aún no ha registrado sesiones de referencia de cualquiera de estas fuentes en la ventana de tiempo que se muestra, el panel estará vacío aunque la conexión esté en buen estado.

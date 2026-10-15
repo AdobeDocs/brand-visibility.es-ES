@@ -2,12 +2,10 @@
 title: Administración de indicaciones
 description: En Adobe Brand Visibility (antes LLM Optimizer), aprenda a utilizar Administración de indicaciones para definir, organizar y mantener las indicaciones utilizadas para medir la visibilidad de su marca en las plataformas de IA.
 source-git-commit: 63b6d18ba7584e9a822aabeabe6f3f21c2c7a4fe
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1249'
 ht-degree: 100%
-
 ---
-
 
 # Administración de indicaciones {#prompt-management}
 
@@ -15,7 +13,7 @@ Administración de indicaciones le ayuda a definir, organizar y mantener las ind
 
 Administración de indicaciones le permite crear una estrategia de indicaciones completa, descubrir nuevas oportunidades de visibilidad y administrar la Biblioteca de indicaciones que se utiliza para monitorizar la Presencia de marca.
 
-Es allí donde pasa de descubrir oportunidades a monitorizarlas activamente: revisa las indicaciones y los temas sugeridos y, a continuación, añade los que importan a la Biblioteca de indicaciones que LLM Optimizer ejecuta de forma recurrente para medir la visibilidad de su marca a lo largo del tiempo.A diferencia de Visibilidad de IA, que proporciona perspectivas inmediatas desde la base de datos de indicaciones de IA compartidas de Semrush Enterprise AIO, Administración de indicaciones trata sobre el conjunto depurado de indicaciones que su organización monitoriza activamente.
+Es allí donde pasa de descubrir oportunidades a monitorizarlas activamente: revisa las indicaciones y los temas sugeridos y, a continuación, añade los que importan a la Biblioteca de indicaciones que LLM Optimizer ejecuta de forma recurrente para medir la visibilidad de su marca a lo largo del tiempo. A diferencia de Visibilidad de IA, que proporciona perspectivas inmediatas desde la base de datos de indicaciones de IA compartidas de Semrush Enterprise AIO, Administración de indicaciones trata sobre el conjunto depurado de indicaciones que su organización monitoriza activamente.
 
 Use Administración de indicaciones para lo siguiente: {#use-prompt-management-to}
 

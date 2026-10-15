@@ -6,24 +6,30 @@ autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+    internal-label: Content optimization
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 933
+workflow-type: tm+mt
+source-wordcount: '933'
 ht-degree: 100%
-
 ---
-
 
 # Recuperar visibilidad del contenido
 
@@ -95,15 +101,15 @@ La mayoría de los sitios web modernos utilizan JavaScript para cargar el conten
 
 **¿Esta optimización afectará a mis visitantes humanos o a los bots de SEO?**
 
-No.Optimizar en Edge está pensado únicamente para los agentes de usuario de IA. Los visitantes humanos y los bots de SEO reciben la página original exactamente como antes, sin cambios en su experiencia ni en el rendimiento.
+No. Optimizar en Edge está pensado únicamente para los agentes de usuario de IA. Los visitantes humanos y los bots de SEO reciben la página original exactamente como antes, sin cambios en su experiencia ni en el rendimiento.
 
 **¿Necesito cambiar mi CMS o involucrar a los desarrolladores?**
 
-No.La optimización se aplica en el perímetro de la CDN y no requiere cambios de creación, despliegues de código ni la participación de desarrolladores. Una vez que se haya incorporado a Optimizar en Edge, podrá implementar y restablecer cambios en cuestión de minutos directamente desde la interfaz de Adobe Brand Visibility.
+No. La optimización se aplica en el perímetro de la CDN y no requiere cambios de creación, despliegues de código ni la participación de desarrolladores. Una vez que se haya incorporado a Optimizar en Edge, podrá implementar y restablecer cambios en cuestión de minutos directamente desde la interfaz de Adobe Brand Visibility.
 
 **¿Qué sucede si el contenido de mi página cambia después de la implementación?**
 
-Para recuperar la visibilidad del contenido de recuperación, Adobe Brand Visibility utiliza una configuración de TTL de la caché bajo para que cualquier actualización del contenido en el sitio desencadene una actualización en cuestión de minutos.Los agentes de IA siempre recibirán la versión más actualizada de su contenido.
+Para recuperar la visibilidad del contenido de recuperación, Adobe Brand Visibility utiliza una configuración de TTL de la caché bajo para que cualquier actualización del contenido en el sitio desencadene una actualización en cuestión de minutos. Los agentes de IA siempre recibirán la versión más actualizada de su contenido.
 
 **¿Cómo empiezo a utilizar Optimizar en Edge?**
 

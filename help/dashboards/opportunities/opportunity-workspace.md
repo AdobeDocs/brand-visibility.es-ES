@@ -1,19 +1,17 @@
 ---
-title: Espacio de trabajo de oportunidad
+title: Opportunity Workspace
 description: Aprenda a utilizar Opportunity Workspace para planificar, ejecutar y llevar el seguimiento de las iniciativas de optimización de visibilidad de IA y medir resultados con el motor de medición de impacto.
 source-git-commit: d06acac997675bce05c7e314f9a5a3916343f065
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '492'
 ht-degree: 100%
-
 ---
 
-
-# Espacio de trabajo de oportunidad
+# Opportunity Workspace
 
 Opportunity Workspace es el emplazamiento central para planificar, ejecutar y llevar el seguimiento de las iniciativas de optimización de visibilidad de IA.
 
-Una iniciativa de optimización se representa como una **Estrategia**, que agrupa oportunidades relacionadas en torno a un objetivo de optimización común.Las estrategias proporcionan un único espacio de trabajo para organizar el trabajo, asignar la propiedad, monitorizar el progreso y medir los resultados.
+Una iniciativa de optimización se representa como una **Estrategia**, que agrupa oportunidades relacionadas en torno a un objetivo de optimización común. Las estrategias proporcionan un único espacio de trabajo para organizar el trabajo, asignar la propiedad, monitorizar el progreso y medir los resultados.
 
 Opportunity Workspace admite flujos de trabajo de optimización automatizados y manuales, lo que permite a los equipos administrar los esfuerzos de optimización en oportunidades in situ y fuera del sitio.
 
@@ -82,4 +80,4 @@ Opportunity Workspace también se puede usar para coordinar los esfuerzos de opt
 
 Cree una estrategia en torno a una afirmación o recomendación específicas y utilice Opportunity Workspace para organizar el trabajo, asignar la propiedad y monitorizar la finalización entre los equipos.
 
-Dado que estas optimizaciones se producen fuera de las propiedades digitales, Adobe Brand Visibility no mide automáticamente los resultados de la optimización.Opportunity Workspace proporciona un lugar centralizado para coordinar la ejecución y rastrear manualmente el progreso.
+Dado que estas optimizaciones se producen fuera de las propiedades digitales, Adobe Brand Visibility no mide automáticamente los resultados de la optimización. Opportunity Workspace proporciona un lugar centralizado para coordinar la ejecución y rastrear manualmente el progreso.

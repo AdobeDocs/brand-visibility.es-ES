@@ -6,24 +6,30 @@ autotag-review: '2026-07-15T17:50:18.330Z'
 TQID: 'https://experienceleague.adobe.com/UINqU57uqqbNJE3cV6zK56hxCcAmRrMMv-esNEfxqKI'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: a6256a78-8814-462c-9627-86699b39cee1
+    internal-label: Commerce
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
+    internal-label: Metadata
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1216
+workflow-type: tm+mt
+source-wordcount: '1216'
 ht-degree: 100%
-
 ---
-
 
 # Enriquecimiento de páginas de detalles del producto
 
@@ -96,12 +102,12 @@ El agente de catálogo recupera toda la información de producto disponible en s
 
 **¿Esta optimización afectará a mis visitantes humanos o al rendimiento del escaparate**?
 
-No.Optimizar en Edge está pensado únicamente para los agentes de usuario de IA. Los visitantes humanos y los bots de SEO reciben la página original de producto exactamente como antes, sin cambios en su experiencia ni en el rendimiento de carga de la página o en el diseño del escaparate.
+No. Optimizar en Edge está pensado únicamente para los agentes de usuario de IA. Los visitantes humanos y los bots de SEO reciben la página original de producto exactamente como antes, sin cambios en su experiencia ni en el rendimiento de carga de la página o en el diseño del escaparate.
 
 **¿Necesito cambiar mi catálogo de Commerce, CMS o involucrar a los desarrolladores**?
 
-No.La optimización se aplica en la capa de extremo de la CDN y no requiere cambios en su catálogo de Adobe Commerce, ni implementaciones de código, ni la intervención de desarrolladores. Una vez que se haya incorporado a Optimizar en Edge, podrá implementar y restablecer enriquecimientos en cuestión de minutos directamente desde la interfaz de Adobe Brand Visibility.
+No. La optimización se aplica en la capa de extremo de la CDN y no requiere cambios en su catálogo de Adobe Commerce, ni implementaciones de código, ni la intervención de desarrolladores. Una vez que se haya incorporado a Optimizar en Edge, podrá implementar y restablecer enriquecimientos en cuestión de minutos directamente desde la interfaz de Adobe Brand Visibility.
 
 **¿Qué sucede si los datos de mi producto cambian después de la implementación**?
 
-Para la oportunidad Enriquecer páginas de detalles del producto, Adobe Brand Visibility utiliza la configuración de TTL de caché baja para que cualquier actualización de producto de su catálogo de Commerce active una actualización en cuestión de minutos.Los agentes de IA siempre recibirán los datos de producto más actualizados disponibles.
+Para la oportunidad Enriquecer páginas de detalles del producto, Adobe Brand Visibility utiliza la configuración de TTL de caché baja para que cualquier actualización de producto de su catálogo de Commerce active una actualización en cuestión de minutos. Los agentes de IA siempre recibirán los datos de producto más actualizados disponibles.

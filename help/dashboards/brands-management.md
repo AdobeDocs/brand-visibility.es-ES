@@ -2,16 +2,14 @@
 title: Administración de marcas
 description: Aprenda a utilizar la administración de marcas para crear marcas, configurar mercados, administrar direcciones URL y conexiones, y organizar indicaciones.
 source-git-commit: 298beffb28570abcd06cc760fa624826d8a6809d
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1121'
 ht-degree: 100%
-
 ---
-
 
 # Administración de marcas
 
-La administración de marcas es el lugar central para configurar y administrar las marcas que monitoriza en Adobe Brand Visibility.Desde ahí puede crear marcas, configurar los mercados donde se monitoriza su marca, administrar sitios web y alias, organizar indicaciones y rastrear otras marcas en su mercado.
+La administración de marcas es el lugar central para configurar y administrar las marcas que monitoriza en Adobe Brand Visibility. Desde ahí puede crear marcas, configurar los mercados donde se monitoriza su marca, administrar sitios web y alias, organizar indicaciones y rastrear otras marcas en su mercado.
 
 Cada Presencia de marca, Estrategia de indicaciones, Biblioteca de indicaciones y Oportunidad en Adobe Brand Visibility está asociada a una marca.
 
@@ -70,7 +68,7 @@ Cada URL tiene uno de los siguientes estados:
 
 Añada una URL para asociar un sitio web adicional con su marca.
 
-Añadir una dirección URL permite a Adobe Brand Visibility reconocer las citas y menciones de ese sitio web como parte de su Presencia de marca.Sin embargo, la adición de una sola dirección URL **no** incorpora el dominio para el análisis de contenido.
+Añadir una dirección URL permite a Adobe Brand Visibility reconocer las citas y menciones de ese sitio web como parte de su Presencia de marca. Sin embargo, la adición de una sola dirección URL **no** incorpora el dominio para el análisis de contenido.
 
 Algunos ejemplos son:
 
@@ -130,7 +128,7 @@ En la pestaña Configuración de CDN, puede:
 
 El estado de la conexión y el progreso de la configuración se muestran para cada capacidad. Para obtener más información, consulte [Reenvío de registros BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md).
 
-### Google Search Console {#google-search-console}
+### Consola de búsqueda de Google {#google-search-console}
 
 Conecte Google Search Console para enriquecer Adobe Brand Visibility con datos de rendimiento de búsqueda.
 

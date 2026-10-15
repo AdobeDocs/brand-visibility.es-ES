@@ -1,26 +1,31 @@
 ---
 title: Información general sobre Adobe Brand Visibility
-description: Obtenga información sobre cómo Adobe Brand Visibility (anteriormente LLM Optimizer) aumenta la visibilidad de la marca en la búsqueda basada en la IA.Realice un seguimiento de menciones, citas y datos. Empiece a optimizar hoy mismo para mejorar la participación y la influencia.
+description: Obtenga información sobre cómo Adobe Brand Visibility (anteriormente LLM Optimizer) aumenta la visibilidad de la marca en la búsqueda basada en la IA. Realice un seguimiento de menciones, citas y datos. Empiece a optimizar hoy mismo para mejorar la participación y la influencia.
 feature: Onboarding
 autotag-review: '2026-07-15T18:10:25.350Z'
 TQID: 'https://experienceleague.adobe.com/C-54mDBaDgmIWPOrLhkeUHlK1cXMbX0kRNrJZTC--4c'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: c898dfb2-0885-42fb-b2af-b2d756752646
+    internal-label: Best practices
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+    internal-label: Getting started
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+    internal-label: Content strategy
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 671
+workflow-type: tm+mt
+source-wordcount: '681'
 ht-degree: 100%
-
 ---
-
 
 # Información general sobre Adobe Brand Visibility
 
@@ -39,11 +44,11 @@ En esta página se describe todo lo que necesita saber sobre Adobe Brand Visibil
 
 >[!NOTE]
 >
-> LLM Optimizer ha evolucionado hasta convertirse en Adobe Brand Visibility, donde combina las capacidades de optimización de Adobe con el conocimiento de mercado de Semrush en un único flujo de trabajo.Los clientes ahora pueden pasar sin problemas de comprender dónde tienen brechas de visibilidad de IA para priorizar oportunidades e implementar optimizaciones que mejoren la visibilidad de su marca.
+> LLM Optimizer ha evolucionado hasta convertirse en Adobe Brand Visibility, donde combina las capacidades de optimización de Adobe con el conocimiento de mercado de Semrush en un único flujo de trabajo. Los clientes ahora pueden pasar sin problemas de comprender dónde tienen brechas de visibilidad de IA para priorizar oportunidades e implementar optimizaciones que mejoren la visibilidad de su marca.
 
 ## ¿Qué es Adobe Brand Visibility?
 
-Adobe Brand Visibility es una aplicación basada en la IA generativa para la optimización del motor generativo (también denominada optimización del motor de respuesta), diseñada para ayudar a las marcas a mejorar su visibilidad, precisión e influencia en entornos de búsqueda basados en la IA.Proporciona datos sobre la presencia de marca en las respuestas generadas por IA, ofrece recomendaciones de contenido prescriptivo y automatiza las correcciones de la optimización.
+Adobe Brand Visibility es una aplicación basada en la IA generativa para la optimización del motor generativo (también denominada optimización del motor de respuesta), diseñada para ayudar a las marcas a mejorar su visibilidad, precisión e influencia en entornos de búsqueda basados en la IA. Proporciona datos sobre la presencia de marca en las respuestas generadas por IA, ofrece recomendaciones de contenido prescriptivo y automatiza las correcciones de la optimización.
 
 ## ¿Cuáles son las capacidades de Adobe Brand Visibility?
 

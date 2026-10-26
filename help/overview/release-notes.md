@@ -26,15 +26,33 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 949dd9469d14fc81a231996fbec702a42bca5a18
-workflow-type: ht
-source-wordcount: '3369'
-ht-degree: 100%
+source-git-commit: 8e3bbe89acd73a3ae67b81b39c44d53e326222ec
+workflow-type: tm+mt
+source-wordcount: '3516'
+ht-degree: 96%
 ---
 
 # Notas de la versión
 
 Adobe Brand Visibility se actualiza regularmente con nuevas funciones, mejoras y correcciones de errores. Revise las notas de la versión que se muestran a continuación para conocer los cambios realizados en cada versión.
+
+## 2026-10-23
+
+**Novedades:**
+
+* **Biblioteca de indicaciones**
+  * **Etiquetas personalizadas para clientes de pago**: las etiquetas personalizadas de la biblioteca de mensajes ya están disponibles para todos los clientes de Adobe Brand Visibility de pago, por lo que puede etiquetar mensajes para organizar grandes bibliotecas de mensajes en función de su propia taxonomía.
+* **Oportunidades y Opportunity Workspace**
+  * **Notificaciones de finalización de experimento**: en Opportunity Workspace, ahora se le notifica cuando se completa un experimento, con un vínculo directo a sus resultados, para que no tenga que volver a consultar.
+
+## Correcciones de errores
+
+* Se han corregido las jerarquías de etiquetas anidadas en los archivos CSV de la biblioteca de mensajes que se dañaban con la codificación de hoja de cálculo.
+* Se ha corregido el error del Inspector de URL que usaba una marca incorrecta en las solicitudes de sitios regionales que comparten un nombre de host.
+* Se corrigieron las oportunidades de resumen que mostraban recuentos y filtros de URL de alto potencial incorrectos, y se eliminó el límite de visualización de la lista. Los límites de implementación y reversión ahora cuentan direcciones URL únicas.
+* Se han corregido sugerencias de reversión en el Workspace de oportunidades que volvían al estado Fijo incorrectamente.
+* Varias correcciones de localización.
+
 
 ## 09-10-2026
 

@@ -19,7 +19,7 @@ Para los tipos de oportunidad admitidos, como **Recuperar Visibilidad del conten
 1. Compara los resultados antes y después de la optimización.
 1. Genera un análisis de impacto en Opportunity Workspace.
 
-Este flujo de trabajo proporciona una experiencia de optimización completa, desde la recomendación hasta el impacto medible, con un esfuerzo manual mínimo. [Ver el tutorial de demostración](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work).
+Este flujo de trabajo proporciona una experiencia de optimización completa, desde la recomendación hasta el impacto medible, con un esfuerzo manual mínimo. [Ver el tutorial de demostración](https://experienceleague.adobe.com/es/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work).
 
 ![Tarjeta de estrategia en Opportunity Workspace que muestra resultados clave y proceso de optimización para una estrategia Recuperar visibilidad del contenido completada](/help/dashboards/opportunities/assets/impact-measurement-engine-overview.png)
 

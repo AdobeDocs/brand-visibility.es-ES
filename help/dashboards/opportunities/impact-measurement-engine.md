@@ -1,17 +1,17 @@
 ---
 title: Motor de medición de impacto
 description: Descubra cómo el Motor de medición de impacto valida el impacto en el mundo real de las optimizaciones implementadas a través de Opportunity Workspace.
-source-git-commit: d06acac997675bce05c7e314f9a5a3916343f065
+source-git-commit: a3f5600ea4cd3644b6210c9594eb0fa25c512f9e
 workflow-type: tm+mt
-source-wordcount: '769'
-ht-degree: 100%
+source-wordcount: '813'
+ht-degree: 69%
 ---
 
 # Motor de medición de impacto
 
 El Motor de medición de impacto valida si una optimización implementada mediante Opportunity Workspace mejoró realmente la visibilidad de su IA y convirtió una recomendación implementada en un resultado medible y verificado.
 
-Para los tipos de oportunidad admitidos, como **Recuperar visibilidad del contenido**, el Motor de medición de impacto mide automáticamente el rendimiento de la optimización y muestra los resultados clave en Opportunity Workspace. Cuando se implementa una optimización elegible, Adobe Brand Visibility hace lo siguiente:
+Para los tipos de oportunidad admitidos, como **Recuperar Visibilidad del contenido, Agregar tabla de contenido y Agregar resúmenes favorables para LLM,** el motor de medición de impacto mide automáticamente el rendimiento de la optimización y muestra los resultados clave en Opportunity Workspace. Cuando se implementa una optimización elegible, Adobe Brand Visibility hace lo siguiente:
 
 1. Registra el rendimiento de línea de base antes de implementar la optimización.
 1. Implementa la optimización en las URL seleccionadas.
@@ -19,7 +19,7 @@ Para los tipos de oportunidad admitidos, como **Recuperar visibilidad del conten
 1. Compara los resultados antes y después de la optimización.
 1. Genera un análisis de impacto en Opportunity Workspace.
 
-Este flujo de trabajo proporciona una experiencia de optimización completa, desde la recomendación hasta el impacto medible, con un esfuerzo manual mínimo.
+Este flujo de trabajo proporciona una experiencia de optimización completa, desde la recomendación hasta el impacto medible, con un esfuerzo manual mínimo. [Ver el tutorial de demostración](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work).
 
 ![Tarjeta de estrategia en Opportunity Workspace que muestra resultados clave y proceso de optimización para una estrategia Recuperar visibilidad del contenido completada](/help/dashboards/opportunities/assets/impact-measurement-engine-overview.png)
 
@@ -37,27 +37,27 @@ Los experimentos de Recuperar visibilidad del contenido suelen completarse en un
 
 **¿Cómo debo seleccionar las URL para la optimización?**
 
-Para obtener resultados significativos, recomendamos incluir al menos 20 URL del filtro *URL de alto impacto* en cada implementación. El filtro *URL de alto impacto* identifica las páginas que tienen más probabilidades de beneficiarse de la optimización. Para Recuperar visibilidad del contenido, estas son páginas que a los agentes de IA les cuesta leer y que tienen tráfico agéntico suficiente para una medición fiable.
+Para obtener resultados significativos, se recomienda incluir al menos 20 direcciones URL del filtro *URL de alto potencial* en cada implementación. El filtro *URL con alto potencial* identifica las páginas que tienen más probabilidades de beneficiarse de la optimización. Para Recuperar visibilidad del contenido, estas son páginas que a los agentes de IA les cuesta leer y que tienen tráfico agéntico suficiente para una medición fiable.
 
 Un tamaño de muestra mayor ayuda a tener en cuenta la variabilidad natural de las respuestas de IA y produce resultados más fiables. Para los clientes de prueba, recomendamos implementar un máximo de 50 URL en una sola implementación, siempre que sea posible.
 
 **¿Tengo que usar el filtro de URL de alto impacto para implementar optimizaciones?**
 
-No. Puede optimizar cualquier página. Sin embargo, es más probable que las implementaciones que incluyen *URL de alto impacto* califiquen para la medición de impacto y produzcan resultados significativos.
+No. Puede optimizar cualquier página. Sin embargo, es más probable que las implementaciones que incluyen *URL con alto potencial* califiquen para la medición de impacto y produzcan resultados significativos.
 
 **¿Cómo mide el Motor de medición de impacto el impacto en la optimización?**
 
-Al implementar una oportunidad compatible como Recuperar visibilidad del contenido, el Motor de medición de impacto genera automáticamente un conjunto específico de indicaciones de medición adaptadas a las URL seleccionadas. Estas indicaciones miden el rendimiento actual de las páginas antes de optimizarlas y luego se vuelven a ejecutar durante todo el período posterior a la optimización para cuantificar los cambios en las respuestas de IA.
+Al implementar una oportunidad compatible como Recuperar visibilidad del contenido, el Motor de medición de impacto genera automáticamente un conjunto específico de indicaciones de medición adaptadas a las URL seleccionadas. Estos indicadores miden el rendimiento actual de las páginas antes de optimizarlas y luego se vuelven a ejecutar durante todo el período posterior a la optimización para cuantificar los cambios en las respuestas de IA.
 
 **¿Dónde puedo ver las indicaciones de medición? ¿Se cuentan para mi cuota de indicaciones?**
 
 Las indicaciones de medición utilizadas para el experimento están disponibles en la estrategia correspondiente de Opportunity Workspace. Estas indicaciones se crean específicamente para el experimento y permanecen activas solo durante el periodo de medición.
 
-Para garantizar una evaluación imparcial, se mantienen separadas de la biblioteca de indicaciones, no cuentan para la cuota de indicaciones y se retiran automáticamente cuando finaliza el período de medición. Esto garantiza que las métricas de Presencia de marca en curso no se vean afectadas por los experimentos.
+Para garantizar una evaluación imparcial, se mantienen separadas de la biblioteca de mensajes, no cuentan para la cuota de mensajes y se retiran automáticamente cuando finaliza el período de medición. Esto garantiza que las métricas de Presencia de marca en curso no se vean afectadas por los experimentos.
 
 **¿Qué tipo de información proporciona el Motor de medición de impacto?**
 
-Para implementaciones de Recuperar visibilidad del contenido, el Motor de medición de impacto informa principalmente de los cambios en la tasa de citas y la Visibilidad del contenido, junto con perspectivas adicionales, como URL de alto rendimiento, URL recién citadas e indicaciones que mostraron un rendimiento mejorado. Estas perspectivas están disponibles en la estrategia correspondiente creada en Opportunity Workspace.
+Para las oportunidades admitidas, el motor de medición de impacto informa principalmente de los cambios en la tasa de citas, junto con perspectivas adicionales, como direcciones URL de alto rendimiento, direcciones URL recién citadas e indicaciones que mostraron un rendimiento mejorado. Estas perspectivas están disponibles en la estrategia correspondiente creada en Opportunity Workspace.
 
 **¿El análisis de impacto proporciona información sobre cada URL en la implementación?**
 
@@ -71,10 +71,10 @@ No. El Motor de medición de impacto evalúa un conjunto fijo de indicaciones de
 
 El análisis de impacto solo se genera para las implementaciones aptas. Para cumplir los requisitos, una implementación debe tener estas características:
 
-* Incluir al menos 20 URL del filtro *URL de alto impacto*
-* Que sea una oportunidad compatible, como Recuperar visibilidad del contenido.
+* Incluya al menos 20 URL del filtro *URL de alto potencial* en una sola implementación.
+* Busque una oportunidad compatible, como Recuperar Visibilidad del contenido, Agregar tabla de contenido y Agregar resúmenes aptos para LLM.
 
-Si no se cumplen estos criterios, las páginas se optimizarán, pero es posible que no se genere un análisis de impacto.
+Si no se cumplen estos criterios, las páginas se optimizarán, pero es posible que la Estrategia correspondiente con análisis de impacto no se genere en Opportunity Workspace.
 
 **¿Puedo editar mis páginas durante el período de medición?**
 

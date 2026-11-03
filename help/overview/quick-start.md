@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 84fb5f9c8c30ef1d8f781350e8891b17b62c46bf
 workflow-type: tm+mt
-source-wordcount: '1234'
-ht-degree: 100%
+source-wordcount: '1365'
+ht-degree: 83%
 ---
 
 # Inicio rápido
@@ -52,14 +52,50 @@ El proceso de incorporación comienza con la incorporación de su dominio y su n
 
 ### Permitir que Adobe Brand Visibility acceda a páginas públicas
 
-Para ofrecer contenido preciso y recomendaciones técnicas, Adobe Brand Visibility requiere acceso a sus páginas públicas. Esto se logra mediante un rastreador interno seguro (agente de usuario Spacecat/1.0).
+Para ofrecer contenido preciso y recomendaciones técnicas, Adobe Brand Visibility requiere acceso a sus páginas públicas. Esto se logra a través de un rastreador interno seguro (agente de usuario de Spacecat/1.0) y el servicio de inteligencia artificial aplicada al contenido.
 
-Requisitos de configuración:
+El servicio de inteligencia artificial aplicada al contenido analiza el contenido disponible públicamente para crear una base de conocimiento que potencia capacidades como oportunidades de preguntas frecuentes, verificación de datos de reclamaciones de marca y recomendaciones de contenido.
 
-* Añada el agente de usuario Spacecat/1.0 a la lista de permitidos en el archivo robots.txt del sitio o las reglas de administración de tráfico de bots
-* Asegúrese de que las páginas no estén bloqueadas a nivel de dominio o de CDN. Las páginas bloqueadas no se pueden indexar, lo que significa que no se pueden generar tareas de optimización ni información sobre ellas.
+#### Requisitos de configuración
 
-Si la visibilidad del contenido aparece baja en el panel de control, compruebe que el rastreador tenga acceso a sus dominios. El acceso restringido es una causa frecuente de una indexación incompleta.
+* Agregue el agente de usuario `Spacecat/1.0` a la lista de permitidos del archivo robots.txt del sitio o a las reglas de administración del tráfico de bots.
+* Lista de permitidos las direcciones IP y los intervalos CIDR que se enumeran a continuación en su configuración de administración de tráfico de bots, cortafuegos o CDN para permitir que los servicios de Adobe Brand Visibility accedan a sus páginas públicas.
+* Asegúrese de que las páginas públicas no estén bloqueadas en el nivel de dominio o CDN. El acceso restringido puede impedir que Adobe Brand Visibility analice el contenido y genere perspectivas y recomendaciones de optimización.
+
+#### Direcciones IP para lista de permitidos
+
+Para garantizar que Adobe Brand Visibility pueda acceder a su contenido público, haga una lista de permitidos de las siguientes direcciones IP e intervalos CIDR:
+
+* `20.14.237.169`
+* `20.14.237.68`
+* `20.14.237.145`
+* `20.14.237.180`
+* `52.138.118.227`
+* `4.152.82.80/28`
+* `4.153.64.32/28`
+* `4.152.81.16/28`
+* `4.152.81.32/28`
+* `4.152.81.48/28`
+* `4.152.81.64/28`
+* `4.152.81.80/28`
+* `4.152.81.96/28`
+* `4.152.81.112/28`
+* `4.152.81.128/28`
+* `4.152.81.144/28`
+* `4.152.81.160/28`
+* `4.152.81.176/28`
+* `4.152.81.192/28`
+* `4.152.81.208/28`
+* `4.152.81.224/28`
+* `4.152.81.240/28`
+
+#### Solución de problemas de acceso
+
+Si la visibilidad del contenido aparece baja en el panel o faltan las recomendaciones esperadas, compruebe que Adobe Brand Visibility tenga acceso a las páginas públicas.
+
+El acceso restringido es una causa común de la indexación incompleta y puede afectar a funciones como las preguntas frecuentes, las oportunidades de comprobación de datos de reclamaciones de marca y las recomendaciones de contenido.
+
+Asegúrese de que el agente de usuario `Spacecat/1.0` y las direcciones IP arriba indicadas estén permitidas por las configuraciones de control de acceso aplicables al sitio.
 
 ## Paso 1: Añadir el nombre de marca y dominio {#step-1-onboard-your-domain}
 

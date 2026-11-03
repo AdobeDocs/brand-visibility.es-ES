@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 84fb5f9c8c30ef1d8f781350e8891b17b62c46bf
+source-git-commit: ba8633ee723c87e2a36d0f6e25f9ff47fc425353
 workflow-type: tm+mt
-source-wordcount: '1365'
+source-wordcount: '1366'
 ht-degree: 83%
 ---
 
@@ -59,7 +59,7 @@ El servicio de inteligencia artificial aplicada al contenido analiza el contenid
 #### Requisitos de configuración
 
 * Agregue el agente de usuario `Spacecat/1.0` a la lista de permitidos del archivo robots.txt del sitio o a las reglas de administración del tráfico de bots.
-* Lista de permitidos las direcciones IP y los intervalos CIDR que se enumeran a continuación en su configuración de administración de tráfico de bots, cortafuegos o CDN para permitir que los servicios de Adobe Brand Visibility accedan a sus páginas públicas.
+* Lista de permitidos las direcciones IP y los intervalos CIDR que se enumeran a continuación en la configuración de su CDN, cortafuegos o administración del tráfico de bots para permitir que los servicios de Adobe Brand Visibility accedan a sus páginas públicas.
 * Asegúrese de que las páginas públicas no estén bloqueadas en el nivel de dominio o CDN. El acceso restringido puede impedir que Adobe Brand Visibility analice el contenido y genere perspectivas y recomendaciones de optimización.
 
 #### Direcciones IP para lista de permitidos
@@ -91,11 +91,9 @@ Para garantizar que Adobe Brand Visibility pueda acceder a su contenido público
 
 #### Solución de problemas de acceso
 
-Si la visibilidad del contenido aparece baja en el panel o faltan las recomendaciones esperadas, compruebe que Adobe Brand Visibility tenga acceso a las páginas públicas.
+Si la visibilidad del contenido aparece baja en el panel o faltan las recomendaciones esperadas, compruebe que Adobe Brand Visibility tenga acceso a las páginas públicas.El acceso restringido es una causa común de la indexación incompleta y puede afectar a funciones como las preguntas frecuentes, las oportunidades de comprobación de datos de reclamaciones de marca y las recomendaciones de contenido.
 
-El acceso restringido es una causa común de la indexación incompleta y puede afectar a funciones como las preguntas frecuentes, las oportunidades de comprobación de datos de reclamaciones de marca y las recomendaciones de contenido.
-
-Asegúrese de que el agente de usuario `Spacecat/1.0` y las direcciones IP arriba indicadas estén permitidas por las configuraciones de control de acceso aplicables al sitio.
+Además, asegúrese de que el agente de usuario `Spacecat/1.0` y las direcciones IP arriba indicadas estén permitidas por las configuraciones de control de acceso aplicables al sitio.
 
 ## Paso 1: Añadir el nombre de marca y dominio {#step-1-onboard-your-domain}
 

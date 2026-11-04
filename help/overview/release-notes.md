@@ -26,15 +26,37 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 8e3bbe89acd73a3ae67b81b39c44d53e326222ec
-workflow-type: ht
-source-wordcount: '3516'
-ht-degree: 100%
+source-git-commit: fa5546de3f373966eb0ec4086c2abaa2637b4974
+workflow-type: tm+mt
+source-wordcount: '3779'
+ht-degree: 93%
 ---
 
 # Notas de la versión
 
 Adobe Brand Visibility se actualiza regularmente con nuevas funciones, mejoras y correcciones de errores. Revise las notas de la versión que se muestran a continuación para conocer los cambios realizados en cada versión.
+
+## 2026-10-30
+
+**Novedades:**
+
+* **Información general**
+  * Una página de introducción dedicada ahora reúne el progreso de la configuración y la biblioteca de tutoriales, sustituyendo el banner de configuración en Información general, para que pueda rastrear la configuración y encontrar tutoriales en un solo lugar.
+* **Biblioteca de indicaciones**
+  * **Importaciones CSV rastreadas**: las importaciones CSV inmediatas ahora se ejecutan como un trabajo en segundo plano rastreado para cada organización y las importaciones aceptadas anteriormente se pueden recuperar, de modo que las importaciones aceptadas no se pierden a mitad de camino.
+  * **Categorías opcionales**: las categorías ahora son opcionales al agregar, editar e importar mensajes, por lo que puede agregar mensajes sin asignarlos primero.
+* **Estrategia de indicaciones**
+  * **Tarjeta de alineación de intención de tema rediseñada**: ahora la tarjeta muestra requisitos de datos mínimos y evaluaciones de espacios más procesables, con desgloses detallados a las indicaciones detrás de cada resultado, para que pueda ver por qué un tema puntúa de la manera que lo hace y qué agregar.
+* **Workspace de oportunidad**
+  * **Informes de experimentos extendidos**: Los informes de experimentos ahora muestran el progreso de las extensiones de medición automáticas, con informes seleccionables, resultados específicos de ventanas y exportación de PDF.
+  * **Mensajes mejorados CSV**: Ahora puede descargar todos los mensajes mejorados como CSV desde los informes de rendimiento para poder revisarlos o reutilizarlos fuera de la aplicación.
+  * **Medición de impacto para tabla de contenido y resúmenes**: en Opportunity Workspace, el motor de medición de impacto ahora mide las optimizaciones de tabla de contenido y resúmenes, y rastrea los cambios de tasa de citas después de la implementación, para que pueda ver si esas optimizaciones están mejorando la visibilidad de su IA.
+
+## Correcciones de errores
+
+* Se ha corregido la visibilidad de IA que se muestra como un porcentaje o un porcentaje de las puntuaciones de otros modelos; ahora se muestra como una puntuación de 0 a 100 con cambios en los puntos.
+* Se ha corregido un bloqueo al crear una etiqueta dentro de Agregar indicadores en la Biblioteca de mensajes.
+* Varias correcciones de localización.
 
 ## 23-10-2026
 

@@ -8,7 +8,7 @@ usetq: true
 type: Documentation
 description: Documentación de visibilidad de la marca.
 mini-toc-levels: 2
-git-repo: https://github.com/AdobeDocs/brand-visibility.en
+git-repo: https://github.com/AdobeDocs/brand-visibility.es-ES
 index: true
 recommendations: noDisplay
 source-git-commit: 5659bb14cb4d2140a780164b8583f99b6260d694

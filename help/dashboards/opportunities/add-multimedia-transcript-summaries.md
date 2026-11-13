@@ -25,17 +25,13 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 3ac176f6fb8f593a826b2bc721f8c3b0fadee327
 workflow-type: tm+mt
-source-wordcount: '779'
+source-wordcount: '744'
 ht-degree: 100%
 ---
 
 # Adición de resúmenes de transcripciones multimedia
-
->[!NOTE]
->
-> **Acceso anticipado**: añadir resúmenes de transcripciones multimedia está disponible en Acceso anticipado. La disponibilidad, la idoneidad y las partes del flujo de trabajo pueden cambiar a medida que la capacidad va madurando. Póngase en contacto con su equipo de cuentas de Adobe si tiene alguna pregunta sobre el acceso.
 
 La oportunidad de añadir resúmenes de transcripciones multimedia identifica las páginas en las que vive información importante en vídeo u otros medios sin transcripciones ni resúmenes de texto cortos que los agentes de inteligencia artificial puedan leer. Presenta **resúmenes de transcripciones generados por IA** basados en los medios y el contexto de la página adyacente. Ayuda a recuperar información clave de marca que, de lo contrario, se perdería si los agentes de IA comprendieran el contenido multimedia.
 

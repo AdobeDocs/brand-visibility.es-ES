@@ -19,19 +19,15 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 51e3a72230d690ae84e92512f4d4272d2ead5d6c
+source-git-commit: 88dec749b0c30e7f86b28209f865e5a327788033
 workflow-type: tm+mt
-source-wordcount: '1630'
+source-wordcount: '1613'
 ht-degree: 0%
 ---
 
 # Etiquetas H1 y Meta
 
 El encabezado H1, el título de la página y la metadescripción están entre las primeras cosas que leen los motores de búsqueda para comprender de qué trata una página. Las etiquetas claras y bien dirigidas ayudan a las páginas a clasificarse según las búsquedas que importan y a obtener más clics de los resultados de búsqueda. Las clasificaciones también pueden importar para las respuestas de IA: para algunas preguntas, los motores de respuesta de IA ejecutan sus propias búsquedas web para encontrar fuentes, por lo que las páginas que se clasifican bien para esas búsquedas son más fáciles de encontrar. Cuando faltan estas etiquetas o son demasiado largas y vagas, incluso las páginas valiosas se pueden pasar por alto. Etiquetas H1 y Meta encuentra las páginas con mayor margen de mejora y sugiere reescrituras para las etiquetas. Admite tanto SEO (clasificación en la búsqueda tradicional) como GEO (optimización generativa del motor: ser descubierto por los motores de respuesta de IA cuando buscan en la web).
-
->[!NOTE]
->
->Esta oportunidad está actualmente en fase beta. En Adobe Brand Visibility, aparece como **[Beta] Optimizar H1 y metaetiquetas**.
 
 ## Requisitos para utilizar etiquetas H1 y Meta
 

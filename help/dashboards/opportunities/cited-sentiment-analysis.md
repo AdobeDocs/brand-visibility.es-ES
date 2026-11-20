@@ -176,7 +176,7 @@ Abra el informe para revisar su especificación y propietario sugerido, e inspec
 
 Si tiene acceso a Coworker, puede proporcionar el informe como contexto en un chat. Seleccione **+** y **Adjuntar archivo** para cargar el archivo Markdown descargado si ese formato es compatible con su entorno; de lo contrario, pegue el texto breve copiado. Pida ayuda al colaborador con un envío, por ejemplo: &quot;Utilice este informe para redactar un mensaje de divulgación al editor&quot;. Revise su resultado y las reglas de plataforma relevantes antes de realizar una acción.
 
-Las capacidades disponibles y los formatos de archivo dependen del acceso y la configuración de su organización. Este es un envío manual: la carga de un informe no lleva a cabo el trabajo por sí solo ni actualiza su estado en Visibilidad de la marca. Ver [Introducción al chat con compañeros](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide).
+Las capacidades disponibles y los formatos de archivo dependen del acceso y la configuración de su organización. Este es un envío manual: la carga de un informe no lleva a cabo el trabajo por sí solo ni actualiza su estado en Visibilidad de la marca. Ver [Introducción al chat con compañeros](https://experienceleague.adobe.com/es/docs/coworker/content/chat/ui-guide).
 
 **¿Por qué son importantes las direcciones URL más citadas para la Búsqueda por IA?**
 

@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: ba8633ee723c87e2a36d0f6e25f9ff47fc425353
+source-git-commit: f7c00d6696d5b660bc5563a4e8d1fcfc9e534998
 workflow-type: tm+mt
 source-wordcount: '1366'
 ht-degree: 83%
@@ -66,6 +66,11 @@ El servicio de inteligencia artificial aplicada al contenido analiza el contenid
 
 Para garantizar que Adobe Brand Visibility pueda acceder a su contenido público, haga una lista de permitidos de las siguientes direcciones IP e intervalos CIDR:
 
+* `18.232.5.47`
+* `3.94.219.54`
+* `34.205.100.249`
+* `44.218.57.115`
+* `54.87.205.187`
 * `20.14.237.169`
 * `20.14.237.68`
 * `20.14.237.145`

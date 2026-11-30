@@ -1,7 +1,7 @@
 ---
 title: Afirmaciones de marca
 description: Descubra cómo las reclamaciones de marca en Adobe Brand Visibility revelan lo que los sistemas de IA dicen sobre su marca y verifican las reclamaciones con pruebas, para que pueda identificar percepciones, priorizar reclamaciones y actuar.
-source-git-commit: 32edaa22039f2ef284f9ca010d3dc890f3c12231
+source-git-commit: 986d237443f7c1abc785db0c71624825d7277a18
 workflow-type: tm+mt
 source-wordcount: '3092'
 ht-degree: 11%
@@ -54,7 +54,7 @@ Las notificaciones se pueden analizar mediante las siguientes señales:
 
 Estas señales ayudan a distinguir las declaraciones individuales de las percepciones recurrentes que pueden requerir atención.
 
-### Funcionamiento de la comprobación de datos {#how-fact-checking-works}
+## Funcionamiento de la comprobación de datos {#how-fact-checking-works}
 
 La comprobación de datos le ayuda a comprender si las afirmaciones que los sistemas de IA hacen sobre su marca están respaldadas por pruebas.
 

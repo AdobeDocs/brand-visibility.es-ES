@@ -26,15 +26,28 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: d0cf4452d13533465966189fc4593c63e7279357
+source-git-commit: 5395b0268b9387be29f2f5e0c047b1f448dcdcf3
 workflow-type: tm+mt
-source-wordcount: '4062'
-ht-degree: 87%
+source-wordcount: '4344'
+ht-degree: 81%
 ---
 
 # Notas de la versión
 
 Adobe Brand Visibility se actualiza regularmente con nuevas funciones, mejoras y correcciones de errores. Revise las notas de la versión que se muestran a continuación para conocer los cambios realizados en cada versión.
+
+## 2026-11-30
+
+**Novedades:**
+* **MCP Y PREGUNTAR SOBRE**
+  * **Servidor ABV MCP para clientes de pago**: conecte Adobe Brand Visibility con asistentes de IA externos como ChatGPT, Claude y Microsoft Copilot para acceder a perspectivas de visibilidad de la marca, analizar el rendimiento en distintas plataformas de IA, identificar oportunidades de optimización y actuar directamente dentro de su asistente de IA preferido.
+  * **Pida a ABV que pague a los clientes** - Presentamos un asistente de IA conversacional en el producto que permite a los usuarios explorar datos de visibilidad de la marca, descubrir perspectivas, comprender los controladores de rendimiento e identificar recomendaciones procesables usando lenguaje natural. Los usuarios también pueden cargar documentos, PDF e imágenes para proporcionar un contexto adicional para su análisis. Guarde los análisis utilizados con frecuencia como fórmulas privadas y reutilizables solicitando al asistente que los guarde y vuelva a ejecutarlos por su nombre para optimizar los flujos de trabajo de análisis recurrentes.
+* **Página de información general mejorada**
+  * Un panel de información general rediseñado ayuda a los clientes a comprender el rendimiento de su marca en todas las plataformas de IA, qué puede estar impulsando cambios de rendimiento y dónde centrarse a continuación. Los clientes pueden explorar las tendencias de tráfico de referencia junto con las implementaciones de optimización y los eventos de IA externos, investigar los cambios de rendimiento mediante Preguntar por VP y descubrir las acciones recomendadas en función de su última estrategia de mensajes, las afirmaciones de la marca y las oportunidades de optimización.
+* **Paneles personalizados**
+  * Los clientes pueden crear paneles personalizados que aúnen métricas de presencia de marca, opinión, rendimiento competitivo, tráfico auténtico, tráficos de referencia y oportunidades de optimización. Los clientes pueden aprovechar los paneles preconfigurados o crear los suyos propios con visualizaciones, dimensiones, filtros y anotaciones de evento personalizables para satisfacer sus necesidades únicas de análisis e informes.
+* **Comprobación de datos de notificaciones de marca**
+  * Identificar afirmaciones inexactas o engañosas hechas por ChatGPT sobre su marca. La comprobación de datos valida automáticamente las notificaciones con contenido de propiedad de la marca y fuentes de terceros autorizadas, proporciona pruebas de apoyo y muestra recomendaciones de optimización in situ y fuera del sitio para corregir imprecisiones. Disponible para clientes de pago.
 
 ## 2026-11-20
 

@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 2d7e602237eaca26edfca66190c0afac2302bcbe
 workflow-type: tm+mt
-source-wordcount: '1216'
-ht-degree: 100%
+source-wordcount: '1234'
+ht-degree: 98%
 ---
 
 # Enriquecimiento de páginas de detalles del producto
@@ -78,7 +78,7 @@ La optimización se entrega exclusivamente a los agentes de usuario de IA a trav
 >
 >La implementación de optimizaciones requiere (1) conectar Adobe Brand Visibility a Adobe Commerce y (2) completar el proceso de incorporación de Optimizar en Edge.
 
-Si la instancia de Commerce aún no está conectada a Adobe Brand Visibility, se le dirigirá a la configuración de conexión antes de que se puedan aplicar los enriquecimientos.
+Si la instancia de Commerce aún no está conectada a Adobe Brand Visibility, se le dirigirá a la configuración de conexión antes de que se puedan aplicar los enriquecimientos. [Más información](../adobe-commerce-integration.md) sobre cómo conectar Adobe Commerce en la nube o Adobe Commerce Optimizer a Adobe Brand Visibility.
 
 Si aún no ha completado el proceso de incorporación, al hacer clic en **Implementar optimizaciones** se le dirigirá al proceso de incorporación. Para obtener información completa sobre cómo funciona Optimizar en Edge, los proveedores de CDN compatibles y el proceso de incorporación, consulte la página [Optimizar en Edge](https://experienceleague.adobe.com/es/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge).
 

@@ -27,7 +27,7 @@ Use Administración de indicaciones para lo siguiente: {#use-prompt-management-t
 
 Este vídeo ilustra qué es la estrategia de mensajes, cómo apoyarse en la estrategia de mensajes de Brand Visibility en lugar de crear un conjunto de mensajes sintético desde cero y cómo utilizar la estrategia de mensajes en Adobe Brand Visibility.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507102/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507133/?captions=spa&learn=on){transcript=true}
 
 ## Capacidades en Administración de indicaciones {#capabilities}
 

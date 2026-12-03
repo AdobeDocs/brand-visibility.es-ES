@@ -1,10 +1,10 @@
 ---
 title: Administración de indicaciones
 description: En Adobe Brand Visibility (antes LLM Optimizer), aprenda a utilizar Administración de indicaciones para definir, organizar y mantener las indicaciones utilizadas para medir la visibilidad de su marca en las plataformas de IA.
-source-git-commit: 63b6d18ba7584e9a822aabeabe6f3f21c2c7a4fe
+source-git-commit: c89be284f69762d1c0c5b394bb5a87427c74c85e
 workflow-type: tm+mt
-source-wordcount: '1249'
-ht-degree: 100%
+source-wordcount: '1288'
+ht-degree: 96%
 ---
 
 # Administración de indicaciones {#prompt-management}
@@ -22,6 +22,12 @@ Use Administración de indicaciones para lo siguiente: {#use-prompt-management-t
 * Genere y perfeccione su estrategia de indicaciones.
 * Administre las indicaciones utilizadas para medir la visibilidad.
 * Monitorice la cobertura de indicaciones en categorías, intenciones y URL monitorizadas.
+
+## Estrategia rápida: omita las conjeturas
+
+Este vídeo ilustra qué es la estrategia de mensajes, cómo apoyarse en la estrategia de mensajes de Brand Visibility en lugar de crear un conjunto de mensajes sintético desde cero y cómo utilizar la estrategia de mensajes en Adobe Brand Visibility.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3507102/?learn=on){transcript=true}
 
 ## Capacidades en Administración de indicaciones {#capabilities}
 

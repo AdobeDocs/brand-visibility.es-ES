@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 6564f05c06d147d2d0535c02899bc0cd673f8866
 workflow-type: tm+mt
-source-wordcount: '1253'
-ht-degree: 100%
+source-wordcount: '1298'
+ht-degree: 96%
 ---
 
 # Tráfico agéntico {#agentic-traffic}
@@ -41,6 +41,12 @@ Esta página detalla lo siguiente:
 * [Tendencias del tráfico agéntico](#agentic-trends)
 * [Mayores y menores variaciones](#top-bottom-movers)
 * [Análisis de agente de usuario y de rendimiento de URL](#user-url-performance)
+
+## Por qué el reenvío de registros de CDN importa para los especialistas en marketing
+
+Este vídeo le ayuda a comprender por qué los bots y los agentes de IA no pueden leer una página como lo hacen los seres humanos, ver por qué el reenvío de registro de CDN desbloquea la visibilidad del tráfico de inteligencia artificial/inteligencia artificial y comprender cómo esa visibilidad permite optimizar en Edge.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3507114/?captions=spa&learn=on){transcript=true}
 
 ## Reenvío de registros de CDN {#cdn-setup}
 

@@ -2,6 +2,7 @@
 title: Recuperar visibilidad del contenido
 description: Aprenda cómo Adobe Brand Visibility identifica las páginas donde el contenido crítico está oculto a los agentes de IA y cómo recuperar esa visibilidad mediante la optimización basada en Edge.
 feature: Opportunities
+nudge: edit
 autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
 product_v2:
@@ -25,7 +26,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: b7b137f02dfeec2c57c03d8aef961b56370d71f9
+source-git-commit: 48f036b083651e9e05d7f931106306a7e50a42e0
 workflow-type: tm+mt
 source-wordcount: '971'
 ht-degree: 95%
@@ -45,7 +46,7 @@ Se muestran tres métricas clave de un vistazo:
 
 ![Panel Recuperar visibilidad del contenido](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-Para obtener una descripción general en vídeo de esta oportunidad, puede ver[Recuperar la visibilidad del contenido](https://experienceleague.adobe.com/es/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge).
+Para obtener una descripción general en vídeo de esta oportunidad, puede ver[Recuperar la visibilidad del contenido](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge).
 
 Esta oportunidad se puede optimizar utilizando[Optimizar en Edge](/help/dashboards/optimize-at-edge/overview.md). Las optimizaciones se envían exclusivamente a los agentes de IA, sin ningún impacto en los visitantes humanos (envío solo a través de bots). Posteriormente, las optimizaciones se aplican en la capa CDN sin necesidad de realizar cambios en el CMS y pueden surtir efecto en cuestión de minutos sin la intervención de un desarrollador, lo que la convierte en una implementación rápida y de bajo riesgo.
 
@@ -91,7 +92,7 @@ Cuadro de diálogo ![Implementar en Edge](/help/dashboards/opportunities/assets/
 
 En este vídeo, aprenderá por qué Recover Visibility necesita volumen (más de 20 URL) para funcionar y cómo configurarlo correctamente.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509015/?captions=spa&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
 
 ## Probar en la demostración
 

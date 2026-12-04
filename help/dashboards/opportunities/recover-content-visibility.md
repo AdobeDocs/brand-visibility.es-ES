@@ -91,7 +91,7 @@ Cuadro de diálogo ![Implementar en Edge](/help/dashboards/opportunities/assets/
 
 En este vídeo, aprenderá por qué Recover Visibility necesita volumen (más de 20 URL) para funcionar y cómo configurarlo correctamente.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509015/?captions=spa&learn=on){transcript=true}
 
 ## Probar en la demostración
 

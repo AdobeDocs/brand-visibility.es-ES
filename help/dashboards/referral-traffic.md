@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
+source-git-commit: 4a47e88d009cd24d87cd9940ca4278ec10cf7026
 workflow-type: tm+mt
-source-wordcount: '741'
-ht-degree: 100%
+source-wordcount: '743'
+ht-degree: 97%
 ---
 
 # Tráfico de referencia
@@ -90,7 +90,7 @@ Después de seleccionar el filtro deseado, haga clic en **Aplicar filtros** para
 
 El panel de control resalta el rendimiento general de la referencia al mostrar métricas clave, entre ellas, las siguientes:
 
-* **Tráfico de referencia de LLM**: tráfico total de usuarios humanos que hicieron clic en vínculos de citas en las respuestas generadas por IA.
+* **Tráficos de referencia de LLM**: El tráfico total de usuarios humanos que hicieron clic en vínculos de citas o anuncios en respuestas generadas por IA.
 * **Tasa de consentimiento**: porcentaje de visitantes que aceptan una indicación de consentimiento.
 * **Porcentaje de rechazo**: el porcentaje de sesiones de fuentes de referencia que no tuvieron evento de participación.
 

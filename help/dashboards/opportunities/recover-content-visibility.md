@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: b7b137f02dfeec2c57c03d8aef961b56370d71f9
 workflow-type: tm+mt
-source-wordcount: '933'
-ht-degree: 100%
+source-wordcount: '971'
+ht-degree: 95%
 ---
 
 # Recuperar visibilidad del contenido
@@ -45,7 +45,7 @@ Se muestran tres métricas clave de un vistazo:
 
 ![Panel Recuperar visibilidad del contenido](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-Para obtener una descripción general en vídeo de esta oportunidad, puede ver[Recuperar la visibilidad del contenido](https://www.youtube.com/watch?v=BigPyJssFCw).
+Para obtener una descripción general en vídeo de esta oportunidad, puede ver[Recuperar la visibilidad del contenido](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge).
 
 Esta oportunidad se puede optimizar utilizando[Optimizar en Edge](/help/dashboards/optimize-at-edge/overview.md). Las optimizaciones se envían exclusivamente a los agentes de IA, sin ningún impacto en los visitantes humanos (envío solo a través de bots). Posteriormente, las optimizaciones se aplican en la capa CDN sin necesidad de realizar cambios en el CMS y pueden surtir efecto en cuestión de minutos sin la intervención de un desarrollador, lo que la convierte en una implementación rápida y de bajo riesgo.
 
@@ -86,6 +86,12 @@ Una vez que haya revisado las sugerencias y seleccionado las URL que desea optim
 >Para implementar las optimizaciones, es necesario completar el proceso de incorporación de Optimizar en Edge. Si aún no ha completado el proceso de incorporación, al hacer clic en **Implementar optimizaciones** se le dirigirá al proceso de incorporación. Para obtener información completa sobre cómo funciona Optimizar en Edge, los proveedores de CDN compatibles y el proceso de incorporación, consulte la página [Optimizar en Edge](/help/dashboards/optimize-at-edge/overview.md).
 
 Cuadro de diálogo ![Implementar en Edge](/help/dashboards/opportunities/assets/recover-content-visibility-deploy.png)
+
+## Recuperación de la visibilidad del contenido: elección de las páginas adecuadas
+
+En este vídeo, aprenderá por qué Recover Visibility necesita volumen (más de 20 URL) para funcionar y cómo configurarlo correctamente.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
 
 ## Probar en la demostración
 

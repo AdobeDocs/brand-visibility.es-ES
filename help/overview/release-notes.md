@@ -26,15 +26,22 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 5395b0268b9387be29f2f5e0c047b1f448dcdcf3
+source-git-commit: a5c9d0734c65763c16d1d1db1e67323d6925e86e
 workflow-type: tm+mt
-source-wordcount: '4344'
-ht-degree: 81%
+source-wordcount: '4435'
+ht-degree: 80%
 ---
 
 # Notas de la versión
 
 Adobe Brand Visibility se actualiza regularmente con nuevas funciones, mejoras y correcciones de errores. Revise las notas de la versión que se muestran a continuación para conocer los cambios realizados en cada versión.
+
+## 2026-12-02
+
+**Novedades:**
+
+* **Límites de mensajes**
+  * Adobe Brand Visibility ahora aplica límites rápidos basados en la asignación rápida contratada del cliente, compartida entre todas las marcas y mercados dentro de su organización. Los clientes pueden ver los desgloses de uso inmediato, capacidad restante y asignación por marca y mercado directamente en la biblioteca de mensajes. Los titulares del producto de la biblioteca de mensajes avisan a los clientes cuando se acercan o han alcanzado su límite de mensajes. Una vez alcanzado el límite, los clientes deben eliminar los mensajes existentes o adquirir capacidad adicional para poder agregar o importar nuevos mensajes.
 
 ## 2026-11-30
 

@@ -22,7 +22,7 @@ topic_v2:
 source-git-commit: 88dec749b0c30e7f86b28209f865e5a327788033
 workflow-type: tm+mt
 source-wordcount: '1613'
-ht-degree: 0%
+ht-degree: 1%
 ---
 
 # Etiquetas H1 y Meta
@@ -85,7 +85,7 @@ Para cada página, la tabla de sugerencias muestra la **Página**, **Problemas**
 - La **palabra clave principal**, la **clasificación actual** de la página y el **volumen de búsqueda**.
 - El **Valor actual** y el **Valor sugerido**, marcaron **IA generada**.
 
-## Revisión e implementación
+## Revisar e implementar
 
 Para cada sugerencia, puede:
 
@@ -104,10 +104,10 @@ La implementación solo está disponible para las sugerencias aptas en sitios co
 | Adobe Experience Manager as a Cloud Service | Encabezado H1, título de página y metadescripción |
 | Edge Delivery Services con una fuente de Google Docs compatible | Título de página y metadescripción en el bloque de metadatos de la página. La implementación H1 no es compatible con este flujo de trabajo basado en documentos. |
 
-1. Seleccione las sugerencias que desee aplicar.
-2. Seleccione **Implementar optimizaciones**.
+1. Select muestra las sugerencias que desea aplicar.
+2. Select **Implementar optimizaciones**.
 3. Revise las actualizaciones seleccionadas en el cuadro de diálogo de revisión de la implementación.
-4. Seleccione **Implementar en el origen** para enviar las actualizaciones.
+4. Select **Implementar en el origen** para enviar las actualizaciones.
 
 >[!NOTE]
 >

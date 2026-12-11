@@ -62,7 +62,7 @@ Las familias con intención de recomendación agrupan las recomendaciones por ob
 
 ![Ficha Recommendations](/help/dashboards/opportunities/assets/reddit-sentiment-recommendations.png)
 
-Utilice **Intent family** para filtrar las recomendaciones y **Brief type** para centrarse en los informes coincidentes. Seleccione **Ver informes** de una recomendación para revisar sus informes. Utilice el control de justificación de recomendaciones, cuando esté disponible, para ver por qué importa.
+Utilice **Intent family** para filtrar las recomendaciones y **Brief type** para centrarse en los informes coincidentes. Select **Ver informes** sobre una recomendación para revisar sus informes. Utilice el control de justificación de recomendaciones, cuando esté disponible, para ver por qué importa.
 
 ### Revisar informes
 
@@ -77,7 +77,7 @@ Un resumen convierte una recomendación en un resultado propuesto, como una resp
 
 ![Tabla de breves](/help/dashboards/opportunities/assets/reddit-sentiment-briefs.png)
 
-Seleccione el icono **Fuentes** (**Ver fuentes para este informe**) para ver los subprocesos de Reddit detrás del informe. La tabla incluye:
+Select usa el icono **Fuentes** (**Ver fuentes para este informe**) para ver los subprocesos de Reddit detrás del informe. La tabla incluye:
 
 - **Hilo**: título y vínculo al hilo de Reddit.
 - **Subreddit**: el subreddit donde se publicó el hilo.
@@ -90,7 +90,7 @@ Seleccione el icono **Fuentes** (**Ver fuentes para este informe**) para ver los
 
 ### Trabajar con informes
 
-- Seleccione **Abrir informe** para revisar su propietario, entregables, justificación y especificación detallada.
+- **Abrir informe** de Select para revisar su propietario, entregables, justificación y especificación detallada.
 - En el informe, desplácese hacia abajo hasta **Copiar informe** o **Descargar informe**. Estas acciones también están disponibles en la tabla breve.
 - Cuando haya controles de estado disponibles, selecciona uno o más informes y usa **Cambiar estado** para moverlos entre **Pendiente**, **En curso**, **Listo** y **Descartado**.
 - Cuando se le solicite, proporcione comentarios para una destitución. Para devolver un informe descartado a **Pendiente**, selecciónelo en **Descartado** y use **Restaurar**.
@@ -124,7 +124,7 @@ Registra la percepción de la marca en los hilos analizados con un gráfico de *
 
 Una tabla detallada de los hilos de Reddit analizados con las siguientes columnas:
 
-- **Sugerencias**: el número de sugerencias vinculadas. Seleccione un recuento distinto de cero para abrir **Recommendations**.
+- **Sugerencias**: el número de sugerencias vinculadas. Select usa un recuento distinto de cero para abrir **Recommendations**.
 - **Hilo**: título y vínculo al hilo de Reddit.
 - **Subreddit**: el subreddit donde se publicó el hilo.
 - **Cuota de voz**: la cuota de menciones de tu marca en relación con todas las marcas mencionadas, que se muestra con el recuento de menciones de la marca y menciones totales.
@@ -175,13 +175,13 @@ Un informe es un tema de trabajo propuesto asociado con una recomendación. Desc
 
 **¿Cómo actúo y comparto un informe?**
 
-Abra el informe para revisar su especificación y propietario sugerido, e inspeccione sus fuentes vinculadas cuando estén disponibles. Seleccione **Descargar informe** para guardar la especificación como archivo Markdown (.md) o use **Copiar informe** para copiar el texto y compartirlo con su equipo. Cuando haya controles de estado disponibles, utilícelos para realizar un seguimiento del progreso. Su equipo es responsable de llevar a cabo el trabajo.
+Abra el informe para revisar su especificación y propietario sugerido, e inspeccione sus fuentes vinculadas cuando estén disponibles. Select **Descargue información** para guardar la especificación como archivo Markdown (.md) o use **Copiar información** para copiar el texto y compartirlo con su equipo. Cuando haya controles de estado disponibles, utilícelos para realizar un seguimiento del progreso. Su equipo es responsable de llevar a cabo el trabajo.
 
 **¿Puedo usar una descripción breve con Adobe CX Enterprise Coworker?**
 
-Si tiene acceso a Coworker, puede proporcionar el informe como contexto en un chat. Seleccione **+** y **Adjuntar archivo** para cargar el archivo Markdown descargado si ese formato es compatible con su entorno; de lo contrario, pegue el texto breve copiado. Pida a su compañero que le ayude con un envío, por ejemplo: &quot;Utilice este resumen para redactar una respuesta útil a la conversación&quot;. Revise su resultado y las reglas de plataforma relevantes antes de realizar una acción.
+Si tiene acceso a Coworker, puede proporcionar el informe como contexto en un chat. Select **+** y **Adjuntar archivo** para cargar el archivo Markdown descargado si ese formato es compatible con su entorno; de lo contrario, pegue el texto breve copiado. Pida a su compañero que le ayude con un envío, por ejemplo: &quot;Utilice este resumen para redactar una respuesta útil a la conversación&quot;. Revise su resultado y las reglas de plataforma relevantes antes de realizar una acción.
 
-Las capacidades disponibles y los formatos de archivo dependen del acceso y la configuración de su organización. Este es un envío manual: la carga de un informe no lleva a cabo el trabajo por sí solo ni actualiza su estado en Visibilidad de la marca. Ver [Introducción al chat con compañeros](https://experienceleague.adobe.com/es/docs/coworker/content/chat/ui-guide).
+Las capacidades disponibles y los formatos de archivo dependen del acceso y la configuración de su organización. Este es un envío manual: la carga de un informe no lleva a cabo el trabajo por sí solo ni actualiza su estado en Visibilidad de la marca. Ver [Introducción al chat con compañeros](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide).
 
 **¿Por qué Reddit es importante para la búsqueda por IA?**
 

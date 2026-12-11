@@ -142,7 +142,7 @@ La tarjeta muestra:
 
 Los porcentajes se basan en declaraciones evaluadas, en lugar de en todas las declaraciones identificadas de su marca.
 
-Seleccione **Ver notificaciones contradictorias** para abrir la pestaña **Notificaciones de marca** con el filtro correspondiente aplicado. Esta opción aparece cuando al menos una reclamación tiene un veredicto **Contradicted**.
+Select **Ver notificaciones contradictorias** para abrir la pestaña **Notificaciones de marca** con el filtro correspondiente aplicado. Esta opción aparece cuando al menos una reclamación tiene un veredicto **Contradicted**.
 
 Los elementos de comprobación de datos aparecen una vez que al menos una notificación de la marca seleccionada tiene un resultado de comprobación de datos.
 
@@ -158,7 +158,7 @@ Utilice esta información para comprender si los sistemas de IA dependen de su p
 
 ## Exploración de las afirmaciones de marca {#explore}
 
-Seleccione la pestaña **Reclamaciones de marca** para explorar las reclamaciones identificadas para su marca.
+Select usa la ficha **Argumentos de marca** para explorar las afirmaciones identificadas para su marca.
 
 La tabla **Todas las notificaciones** agrupa aserciones similares en clústeres de notificaciones que coinciden con los filtros seleccionados. Esto le permite explorar las percepciones de marca recurrentes sin revisar cada afirmación individual.
 
@@ -195,11 +195,11 @@ También puede seleccionar el filtro preestablecido **Notificaciones contradicto
 
 El filtro **Comprobación de datos** se puede combinar con otros filtros disponibles en la ficha **Notificaciones de marca**.
 
-Seleccione **Detalles** para investigar una reclamación individual y revisar su evidencia de comprobación de hechos.
+**Detalles** de Select para investigar una reclamación individual y revisar sus pruebas de comprobación de hechos.
 
 ## Vista de una afirmación {#view-a-claim}
 
-Seleccione **Detalles** para una notificación a fin de investigarla más a fondo.
+Select **Detalles** para una notificación a fin de investigarla más a fondo.
 
 ![Vista de detalles de la afirmación individual con las pestañas Información general, Recomendaciones y Respuestas](/help/dashboards/assets/brand-claims-claim-detail.png)
 
@@ -243,7 +243,7 @@ Cada elemento de prueba identifica su relación con la reclamación.
 
 Los elementos de prueba también identifican si la información proviene del sitio web o de una fuente externa y proporcionan un vínculo a la página de origen.
 
-Primero se muestran las pruebas que contradicen la afirmación. Los dos primeros elementos de prueba se muestran de forma predeterminada. Seleccione **Mostrar más** para revisar evidencia adicional cuando esté disponible.
+Primero se muestran las pruebas que contradicen la afirmación. Los dos primeros elementos de prueba se muestran de forma predeterminada. Select **Mostrar más** para revisar evidencia adicional cuando esté disponible.
 
 Si un elemento de evidencia está etiquetado como **resumen de Búsqueda por IA**, abra el origen citado para revisar el contenido original.
 
@@ -317,7 +317,7 @@ Utilice el resumen de comprobación de datos, la evidencia asociada y las recome
    * **Ver afirmaciones contradictorias**.
    * El filtro preestablecido **Notificaciones contradictorias**.
    * El filtro **Comprobación de hechos** establecido en **Contradicto**.
-1. Seleccione **Detalles** para una reclamación y revise la evidencia y las páginas de origen asociadas.
+1. Select **Detalles** para una reclamación y revisar la evidencia y las páginas de origen asociadas.
 1. Confirme si la evidencia contradice la afirmación. Si una fuente contiene información inexacta o desactualizada, determine si es necesario corregirla.
 1. Abra la pestaña **Recommendations** para revisar las acciones recomendadas.
 1. Cree una estrategia cuando corresponda.
@@ -379,7 +379,7 @@ Estas etiquetas representan el mismo resultado.
 
 ### ¿Qué significa Contradicted y qué debo hacer? {#faq-contradicted}
 
-**Contradicto** significa que las pruebas recuperadas refutan la afirmación. Seleccione **Detalles** para revisar la evidencia y las páginas de origen asociadas. Use la ficha **Recommendations** para revisar las acciones recomendadas para abordar la reclamación.
+**Contradicto** significa que las pruebas recuperadas refutan la afirmación. **Detalles** de Select para revisar la evidencia y las páginas de origen asociadas. Use la ficha **Recommendations** para revisar las acciones recomendadas para abordar la reclamación.
 
 ### ¿Qué fuentes se utilizan para la comprobación de datos? {#faq-sources}
 

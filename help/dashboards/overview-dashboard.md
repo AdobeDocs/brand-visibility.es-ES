@@ -52,7 +52,7 @@ Utilice el panel Información general para:
 
 1. Inicie sesión en Adobe Brand Visibility.
 1. Vaya a **Información general**.
-1. Seleccione la marca que desee analizar con el selector **Marca** de la parte superior de la página.
+1. Select muestra la marca que deseas analizar con el selector **Marca** en la parte superior de la página.
 
 El tablero Información general incluye tres secciones:
 
@@ -125,7 +125,7 @@ Utilice el panel Información general para:
 
 1. Inicie sesión en Adobe Brand Visibility.
 1. Vaya a **Información general**.
-1. Seleccione la marca que desee analizar con el selector **Marca**.
+1. Select especifica la marca que deseas analizar con el selector **Marca**.
 
 ![Tablero de información general (prueba) que muestra la visibilidad del contenido, las métricas clave de rendimiento, la distribución de opiniones, las comparaciones de mercado, las tendencias de tráfico y las últimas oportunidades](/help/dashboards/assets/overview-trial-dashboard.png)
 
@@ -135,11 +135,11 @@ Utilice los filtros disponibles en la parte superior del panel para restringir e
 
 | Filter | Descripción |
 |---|---|
-| Intervalo de fecha | Seleccione el periodo del informe. |
-| Sitio | Seleccione el sitio web que desee analizar. |
-| Plataforma | Seleccione la plataforma de IA. |
-| Categoría | Seleccione la categoría del mensaje. |
-| Mercado | Seleccione el mercado que desee analizar. |
+| Intervalo de fecha | Select el período de informe. |
+| Sitio | Select el sitio web que desea analizar. |
+| Plataforma | Select la plataforma de IA. |
+| Categoría | Select la categoría de mensajes. |
+| Mercado | Select el mercado que desea analizar. |
 
 ### Visibilidad del contenido {#content-visibility}
 
@@ -147,7 +147,7 @@ La sección Visibilidad del contenido muestra la cantidad de contenido del sitio
 
 La puntuación de Visibilidad del contenido se muestra como un porcentaje, acompañado de una evaluación de la visibilidad del contenido del sitio web.
 
-Seleccione **Ver lo que IA no puede leer** para investigar los problemas de visibilidad del contenido.
+Select **Vea lo que IA no puede leer** para investigar los problemas de visibilidad del contenido.
 
 ### Refuerce su estrategia de indicaciones {#prompting-strategy}
 
@@ -155,7 +155,7 @@ En esta sección se proporcionan instrucciones sobre los pasos siguientes recome
 
 Según el paso recomendado, puede acceder a acciones relevantes, como conectar su CDN para habilitar el análisis del tráfico de IA.
 
-Seleccione **Ver todas las fuentes** para explorar las fuentes de datos disponibles.
+Select **Ver todas las fuentes** para explorar las fuentes de datos disponibles.
 
 ### Métricas clave de rendimiento {#key-metrics}
 
@@ -171,9 +171,9 @@ Seleccione **Ver todas las fuentes** para explorar las fuentes de datos disponib
 
 El gráfico Distribución de Opiniones muestra el desglose porcentual de la opinión positiva, neutra y negativa asociada a su marca a lo largo del tiempo.
 
-Seleccione **Detalles** para explorar información adicional.
+**Detalles** de Select para explorar perspectivas adicionales.
 
-Seleccione **Exportar** para exportar los datos del gráfico.
+Select **Export** para exportar los datos del gráfico.
 
 ### Comparación de mercado {#market-comparison}
 
@@ -181,9 +181,9 @@ Market Comparison le permite comparar las menciones y citas de su marca con otra
 
 El gráfico muestra las menciones y citas semanales únicas agregadas para el período de informe.
 
-Seleccione **Detalles** para explorar perspectivas competitivas adicionales.
+**Detalles** de Select para explorar perspectivas competitivas adicionales.
 
-Seleccione **Exportar** para exportar los datos del gráfico.
+Select **Export** para exportar los datos del gráfico.
 
 ### Tendencias de tráfico {#trial-traffic-trends}
 
@@ -194,9 +194,9 @@ El gráfico incluye:
 * **Tráfico agéntico:** Tráfico de agentes de inteligencia artificial a su sitio web.
 * **Tráfico de referencia:** El tráfico a su sitio web proviene de plataformas de IA.
 
-Seleccione **Detalles** para explorar información de tráfico adicional.
+**Detalles** de Select para explorar perspectivas de tráfico adicionales.
 
-Seleccione **Exportar** para exportar los datos del gráfico.
+Select **Export** para exportar los datos del gráfico.
 
 ### Últimas oportunidades {#latest-opportunities}
 
@@ -204,6 +204,6 @@ La sección Últimas oportunidades muestra las tres oportunidades de optimizaci�
 
 Cada oportunidad incluye su nombre, categoría y una breve descripción.
 
-Seleccione una oportunidad individual para explorarla más a fondo.
+Select ofrece una oportunidad individual para explorarla más a fondo.
 
-Seleccione **Detalles** para explorar oportunidades adicionales.
+**Detalles** de Select para explorar oportunidades adicionales.

@@ -46,7 +46,7 @@ Esta página detalla lo siguiente:
 
 Este vídeo le ayuda a comprender por qué los bots y los agentes de IA no pueden leer una página como lo hacen los seres humanos, ver por qué el reenvío de registro de CDN desbloquea la visibilidad del tráfico de inteligencia artificial/inteligencia artificial y comprender cómo esa visibilidad permite optimizar en Edge.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507114/?captions=spa&learn=on){transcript=true}
 
 ## Por qué el reenvío de registros de CDN es importante para los profesionales de TI
 

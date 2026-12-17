@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6564f05c06d147d2d0535c02899bc0cd673f8866
+source-git-commit: 751fa85eedd6c8c27caeb31a084e503e0bb39368
 workflow-type: tm+mt
-source-wordcount: '1298'
-ht-degree: 96%
+source-wordcount: '1347'
+ht-degree: 93%
 ---
 
 # Tráfico agéntico {#agentic-traffic}
@@ -47,6 +47,12 @@ Esta página detalla lo siguiente:
 Este vídeo le ayuda a comprender por qué los bots y los agentes de IA no pueden leer una página como lo hacen los seres humanos, ver por qué el reenvío de registro de CDN desbloquea la visibilidad del tráfico de inteligencia artificial/inteligencia artificial y comprender cómo esa visibilidad permite optimizar en Edge.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507114/?captions=spa&learn=on){transcript=true}
+
+## Por qué el reenvío de registros de CDN es importante para los profesionales de TI
+
+Este vídeo le ayuda a comprender qué datos recopila Adobe Brand Visibility de sus registros de CDN (y qué no) y le explica cómo configurar el reenvío de registros de CDN para que pueda habilitar las perspectivas de tráfico de IA y mantener el control de sus datos.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510623/?learn=on){transcript=true}
 
 ## Reenvío de registros de CDN {#cdn-setup}
 

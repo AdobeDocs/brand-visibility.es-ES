@@ -43,18 +43,25 @@ topic_v2:
     internal-label: Administration
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 9945af6b609ca568011b6a959f583cd1ed3a6bf4
 workflow-type: tm+mt
-source-wordcount: '1488'
-ht-degree: 100%
+source-wordcount: '1642'
+ht-degree: 86%
 ---
 # Prácticas recomendadas para configurar categorías, temas, indicaciones y otras marcas que seguir
 
 En esta sección se describen las prácticas recomendadas para decidir cómo desea configurar las categorías, los temas, las indicaciones y otras marcas que seguir. Además, incluye información sobre la biblioteca de indicaciones del sector, que Adobe desarrolló con una amplia investigación con expertos del sector.
 
-Esta configuración es un primer paso fundamental. Lo que decida ahora determina cómo se adapta la información a su contexto empresarial. Cualquier cambio en las categorías en el futuro restablecerá los datos históricos.
+Esta configuración es un primer paso fundamental. Lo que decida ahora determina cómo se adapta la información a su contexto empresarial. El modo en que los cambios en las categorías afectan a los datos históricos depende de la versión de Adobe Brand Visibility que utilice:
 
-En el panel de control [[!UICONTROL Configuración de marcas]](/help/dashboards/customer-configuration.md) se define cómo se monitoriza y analiza su marca dentro de la plataforma de LLM Optimizer.
+* **Prueba:** Si cambia las categorías de solicitud, pueden perderse datos históricos.
+* **Pagado (con tecnología Semrush):** Las actualizaciones de categorías y etiquetas conservan el identificador de solicitud y los datos históricos, siempre que no elimine ni vuelva a agregar solicitudes.
+
+>[!NOTE]
+>
+>Las etiquetas personalizadas ahora están disponibles generalmente para clientes de pago (con tecnología de Semrush). Las etiquetas personalizadas son el método recomendado para organizar y agrupar indicadores, reemplazando categorías y subcategorías heredadas. Para obtener más información, consulte [Administrar etiquetas personalizadas](/help/dashboards/brands-management.md#manage-custom-tags).
+
+En el tablero [[!UICONTROL Brands Management]](/help/dashboards/brands-management.md) se define cómo se supervisa y analiza la marca en la plataforma Adobe Brand Visibility.
 
 Aquí puede personalizar categorías (como unidades de negocio o líneas de productos), realizar un seguimiento de otras marcas y añadir alias de mención de la marca para capturar todas las variaciones de su marca en las indicaciones. Esta configuración garantiza que la plataforma adapte las perspectivas a su contexto empresarial, lo que permite una visibilidad precisa, tráfico y análisis de oportunidades.
 
@@ -118,7 +125,14 @@ Al decidir cómo configurar categorías, debe tener en cuenta sus objetivos y qu
 
 >[!IMPORTANT]
 >
-> Asegúrese de que las categorías estén correctamente configuradas desde el principio, ya que los cambios en las categorías restablecen los datos históricos. Esto significa que, si las modifica, perderá datos históricos de antes del cambio.
+> Asegúrese de que las categorías estén configuradas correctamente desde el principio. El modo en que los cambios en las categorías afectan a los datos históricos depende de la versión de Adobe Brand Visibility que utilice:
+>
+> * **Prueba:** Si cambia las categorías de solicitud, pueden perderse datos históricos.
+> * **Pagado (con tecnología Semrush):** Las actualizaciones de categorías y etiquetas conservan el identificador de solicitud y los datos históricos, siempre que no elimine ni vuelva a agregar solicitudes.
+
+>[!NOTE]
+>
+>Para los clientes de pago (con tecnología de Semrush), las etiquetas personalizadas suelen estar disponibles y son el método recomendado para organizar y agrupar mensajes, sustituyendo las categorías y subcategorías heredadas. Para obtener más información, consulte [Administrar etiquetas personalizadas](/help/dashboards/brands-management.md#manage-custom-tags).
 
 A continuación se muestra una descripción general de los tipos de enfoques que puede adoptar y cuándo elegir un enfoque concreto:
 
@@ -225,7 +239,8 @@ Con el seguimiento de otras marcas, puede descubrir con qué frecuencia se menci
 
 ## Más información
 
-* [Administración de marcas](/help/dashboards/customer-configuration.md) es donde configura sus categorías y otras marcas que rastrear.
-* [Biblioteca de indicaciones](/help/dashboards/customer-configuration.md) es donde se configuran los temas y las indicaciones.
+* [Administración de marcas](/help/dashboards/brands-management.md) es donde configura sus categorías y otras marcas que rastrear.
+* [Administrar etiquetas personalizadas](/help/dashboards/brands-management.md#manage-custom-tags) describe cómo los clientes de pago crean y asignan etiquetas personalizadas para organizar y agrupar las solicitudes.
+* [Administración de mensajes](/help/dashboards/prompt-management.md) es donde se configuran los temas y mensajes.
 * [Prácticas recomendadas en Adobe Brand Visibility](/help/tutorials/best-practices.md) describe las prácticas recomendadas en la optimización de LLM
 
